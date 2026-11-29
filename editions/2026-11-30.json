@@ -1,0 +1,154 @@
+{
+ "date": "2026-11-30",
+ "date_label": "2026년 11월 30일 월요일",
+ "basis": "미국장 11월 27일(금) 마감 기준 · 주말 소식 포함 · 한국 11월 27일 종가 · 수집 자료 11월 30일 06시 기준",
+ "stamp": {"day": "11.30", "sub": "月 · 아침판"},
+ "verdict": "증시 반등에도 금리 인상 경로는 열려 있다",
+ "verdict_sub": "금요일 미국 증시와 코스피가 함께 올랐지만 미 10년물 금리도 4.936%로 올랐다. 시장은 이번 주 미국 고용보고서에서 연준의 추가 인상 경로를 가늠하려 한다. 한국에서는 금융권이 10조 원대 증안펀드 납입에 들어갔고 20조 원 확대도 거론된다. 브렌트유는 90.84달러로 내렸지만 호르무즈와 홍해의 해운 위험은 이어진다.",
+ "chain": [
+  "미 고용보고서 · 연준 인상 경로",
+  "미 10년물 4.936%",
+  "S&P 500 7,297 · 코스피 4,915",
+  "증안펀드 10조 7,600억 원 납입",
+  "브렌트유 90.84달러 · 호르무즈"
+ ],
+ "top": [
+  {
+   "kicker": "한국 · 시장 안정",
+   "path": ["증안펀드", "은행", "채권"],
+   "title": "금융권이 10조 원대 증안펀드 납입에 들어가고 20조 원 확대도 거론되며 코스피는 4,915.68로 올랐다",
+   "body": "연합뉴스는 금융권이 29일 기존에 약정한 10조 7,600억 원 규모의 증권시장안정펀드에 출자금을 내기로 했고 발동 요건도 다시 논의한다고 전했다. 연합뉴스는 5대 금융그룹이 약정액을 그룹별 최대 2조 원까지 늘리는 방안을 검토해 펀드가 20조 원까지 커질 수 있다고 전했고, 블룸버그도 20조 원 안팎으로 두 배가 될 수 있다고 현지 매체를 인용해 전했다. 매일경제는 올해 외국인이 224조 원을 팔았고 코스피가 반토막이라고 짚었다. 27일 코스피는 4,915.68(전일 4,711.21), 코스닥은 708.99(전일 655.71)로 마감했다.",
+   "why": "펀드 출자는 은행과 금융지주의 자본 여력, 그리고 채권시장의 자금 수요와 맞닿는다. 연합뉴스는 추가 출자 규모가 채권시장의 변수라고 전했고, 매일경제는 자기자본(CET1) 규제가 출자액을 가르는 변수라고 전했다. 27일 코스피 시장에서 외국인은 1조 1,625억 원을 순매수했고 개인은 1조 7,916억 원을 순매도했다.",
+   "nums": ["코스피", "코스닥", "원/달러"],
+   "src": [
+    {"name": "연합뉴스(증안펀드 자금 납입)", "url": "https://www.yna.co.kr/view/AKR20261129053400002"},
+    {"name": "연합뉴스(20조 원 확대 검토)", "url": "https://www.yna.co.kr/view/AKR20261128040900002"},
+    {"name": "블룸버그(증안펀드 두 배 가능)", "url": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin"},
+    {"name": "매일경제(외국인 224조 원 매도)", "url": "https://www.mk.co.kr/news/stock/12220735"},
+    {"name": "연합뉴스(채권시장 변수)", "url": "https://www.yna.co.kr/view/AKR20261128018400008"}
+   ]
+  },
+  {
+   "kicker": "미국 · 금리",
+   "path": ["고용", "연준", "국채"],
+   "title": "채권시장이 이번 주 미국 고용보고서로 연준의 금리 인상 경로를 가늠하며 10년물은 4.936%로 올랐다",
+   "body": "블룸버그는 채권 투자자들이 이번 주 고용보고서에서 연준이 금리를 얼마나 더 올릴지에 대한 단서를 찾는다고 전했다. 블룸버그는 11월 고용이 견조하게 늘었을 것으로 보여 연준이 물가 억제에 집중할 수 있다고 전했다. 블룸버그는 또 10월 미국 소비가 3분기의 급증 뒤 숨을 고르며 3년 만에 가장 강한 성장을 뒷받침했다고 전했다. 마켓워치는 연준이 금리를 올리는 동안의 주가 반등은 더 낮은 저점으로 이어지기 쉽다고 전했다.",
+   "why": "고용이 강하면 인상 기대가 커져 장기금리를 밀어 올리고, 이는 주식 평가와 대출 금리, 달러로 이어진다. 금요일 S&P 500은 7,297.49, 나스닥은 24,129.50으로 올랐고 공포 지수(VIX)는 23.81로 내렸다. 미 10년물은 4.936%(전일 4.848%), 30년물은 5.325%, 달러 지수는 104.01이다.",
+   "nums": ["S&P 500", "나스닥", "미국 10년", "미국 30년", "달러 지수", "공포 지수(VIX)"],
+   "src": [
+    {"name": "블룸버그(고용보고서와 인상 경로)", "url": "https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path"},
+    {"name": "블룸버그(고용과 물가)", "url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation"},
+    {"name": "블룸버그(소비)", "url": "https://www.bloomberg.com/news/articles/2026-11-28/world-economy-latest-us-consumers-temper-spending-after-recent-burst"},
+    {"name": "마켓워치(바닥과 연준)", "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories"},
+    {"name": "FT(고용 지표와 금리 인상 논쟁)", "url": "https://www.ft.com/content/567a3d79-2502-4cd3-8e28-5d57f2841261?syn-25a6b1a6=1"}
+   ]
+  },
+  {
+   "kicker": "에너지 · 해운",
+   "path": ["유가", "해운", "물가"],
+   "title": "OPEC+가 1분기 쿼터 동결에 원칙 합의했고 브렌트유는 90.84달러로 내렸다",
+   "body": "블룸버그는 대표단 2명을 인용해 OPEC+가 내년 1분기 산유 쿼터를 그대로 두기로 원칙적으로 합의했고 장기 점검을 두고 내부 갈등이 이어진다고 전했다. 연합인포맥스는 CNBC를 인용해 이라크와 카자흐스탄이 자국 생산능력 평가가 너무 낮다고 이의를 제기했다고 전했다. WSJ는 OPEC와 산유국이 산유량 점검을 2027년까지 늘렸다고 전했다. CNBC는 11월 유가가 중동 수출 회복에 따른 공급 과잉 전망으로 내렸다고 전했고, 블룸버그는 연료 가격이 위기에서 벗어났다고 전했다.",
+   "why": "유가 하락은 휘발유와 운송비를 거쳐 물가를 낮추는 쪽으로 닿아 중앙은행의 부담을 덜 수 있다. 다만 CNBC는 이란 전쟁이 공급 과잉 기대를 깰 수 있다고 전했다. 금요일 브렌트유는 90.84달러(전일 94.61달러), WTI는 83.08달러, 천연가스는 3.491달러다.",
+   "nums": ["브렌트유", "WTI 유가", "천연가스"],
+   "src": [
+    {"name": "블룸버그(OPEC+ 쿼터 동결)", "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say"},
+    {"name": "연합인포맥스(생산능력 이견)", "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447113"},
+    {"name": "WSJ(산유량 점검 2027년까지)", "url": "https://www.wsj.com/business/energy-oil/opec-allies-say-war-weakens-ability-to-stabilize-markets-411ce7ed?mod=rss_worldnews"},
+    {"name": "CNBC(공급 과잉 전망)", "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html"},
+    {"name": "블룸버그(연료 가격 하락)", "url": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks"}
+   ]
+  }
+ ],
+ "geo": {
+  "lead": "브렌트유는 내렸지만 호르무즈에서는 유조선이 기뢰에 부딪혔다는 소식이 나왔고 후티는 사우디 항구를 겨냥했다고 주장했다. 미국은 첨단 칩이 중국에 닿았다면 수출통제를 강화하겠다고 했다.",
+  "nums": ["브렌트유", "WTI 유가", "금", "구리"],
+  "items": [
+   {
+    "title": "이란 해군 \"유조선, 호르무즈 동쪽에서 기뢰에 부딪혀 불\"",
+    "body": "알자지라는 이란 해군이 유조선이 호르무즈 해협 동쪽에서 기뢰에 부딪혀 불이 났다고 밝혔다고 전했다. 연합뉴스는 이란이 호르무즈에서 같은 선박을 반복해 공격하는 일이 두 달간 최소 6척에서 있었다고 전했다.",
+    "tag": "해운·유가",
+    "by": "알자지라",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss"
+   },
+   {
+    "title": "후티 \"제다 항구와 사우디 가스 시설 타격\"… 사우디 주도 연합은 후티 표적 공습",
+    "body": "SCMP는 후티가 일요일 제다 항구와 동부 알아사의 가스 시설 등을 타격했다고 주장했다고 전했다. CNBC는 사우디 주도 연합이 후티 표적을 공습했고 후티가 주요 항구를 치겠다고 밝혔다고 전했다.",
+    "tag": "해운·가스",
+    "by": "SCMP",
+    "url": "https://www.scmp.com/news/world/middle-east/article/3376214/houthis-say-they-struck-jeddah-port-saudi-gas-and-military-targets"
+   },
+   {
+    "title": "미 경제 참모 \"첨단 칩이 중국에 들어갔다면 수출통제 강화\"",
+    "body": "블룸버그는 트럼프 대통령의 경제 참모 해싯이 가장 앞선 칩이 중국 손에 들어간 것이 확인되면 통제를 조이겠다고 말했다고 전했다. FT는 엔비디아 젠슨 황이 상원 청문회를 앞두고 워싱턴으로 향한다고 전했다.",
+    "tag": "수출통제",
+    "by": "블룸버그",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-29/us-to-tighten-controls-if-chips-reached-china-hassett-says"
+   },
+   {
+    "title": "우크라이나 \"러시아 남부 노보샤흐틴스크 정유소 타격\"",
+    "body": "블룸버그는 우크라이나가 러시아 남부 노보샤흐틴스크 정유소를 쳤다고 밝혔다고 전했다. 블룸버그는 별도로 노바크 러시아 부총리가 연료 부족이 아직 체감되지 않는다고 말했다고 전했다.",
+    "tag": "유가·제재",
+    "by": "블룸버그",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-28/ukraine-says-it-hit-novoshakhtinsk-refinery-in-southern-russia"
+   },
+   {
+    "title": "IEA 사무총장 \"혹독한 겨울이면 유럽 에너지 가격 더 오를 수 있다\"",
+    "body": "BBC는 파티흐 비롤 IEA 사무총장이 혹독한 겨울이 유럽 에너지 가격을 더 끌어올릴 수 있다고 경고했고 에너지 체계가 전쟁 전으로 돌아가기는 불가능하다고 말했다고 전했다.",
+    "tag": "유가·가스",
+    "by": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
+   }
+  ]
+ },
+ "korea": {
+  "lead": "27일 코스피는 4,915.68, 코스닥은 708.99로 마감했고 원/달러는 1,332.98원이다. 증안펀드가 움직이는 사이 금리 인상은 예금금리와 저축은행 실적으로 번지고 있다.",
+  "nums": ["코스피", "코스닥", "원/달러"],
+  "items": [
+   {
+    "title": "시중은행, 이번 주부터 예금금리 연달아 인상… 연 4%대 등장",
+    "body": "연합뉴스는 시중은행들이 기준금리 인상을 반영해 이번 주부터 예금금리를 연달아 올리며 연 4%대 상품이 속속 나온다고 전했다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261128052700002"
+   },
+   {
+    "title": "코스피 급락에 저축은행 3분기 순익 70% 넘게 감소",
+    "body": "매일경제는 저축은행업권이 3개 분기 연속 흑자를 냈지만 유가증권 수익이 줄면서 3분기 당기순이익이 70% 넘게 줄었다고 전했다.",
+    "by": "매일경제",
+    "url": "https://www.mk.co.kr/news/economy/12221096"
+   },
+   {
+    "title": "이재명 대통령 \"자본시장 대전환위에 전권… 빈말 안 한다\"",
+    "body": "매일경제는 이재명 대통령이 29일 기자간담회에서 위원장에 선임된 김용범 메리츠금융지주 부회장에게 힘을 실었다고 전했다. 매일경제는 현재 10조 원이 시가총액의 2%대에 그친다는 지적도 전했다.",
+    "by": "매일경제",
+    "url": "https://www.mk.co.kr/news/economy/12221115"
+   },
+   {
+    "title": "국민성장펀드, 5개 프로젝트에 4조 3,000억 원 승인",
+    "body": "매일경제는 금융위원회가 26일 열린 국민성장펀드 회의에서 현대차그룹의 새만금 GPU 도입 사업 등 5개 프로젝트에 약 4조 3,000억 원을 공급하기로 했다고 전했다.",
+    "by": "매일경제",
+    "url": "https://www.mk.co.kr/news/economy/12221097"
+   },
+   {
+    "title": "하위 10% 가구 여윳돈 5년 만에 가장 큰 폭 감소",
+    "body": "매일경제는 소득 하위 10% 가구가 자유롭게 쓸 수 있는 돈이 5년 만에 가장 큰 폭으로 줄었고 상위 10%는 늘었다고 전했다.",
+    "by": "매일경제",
+    "url": "https://www.mk.co.kr/news/economy/12220966"
+   }
+  ]
+ },
+ "decisions": [
+  {"who": "통화감독청(OCC)", "title": "유나이티드 피델리티 은행 폐쇄, 예금은 퍼스트 시티즌스가 인수", "body": "가디언은 올해 일곱 번째 미국 은행 파산이라고 전했고 SCMP는 2024년 이후 최대 규모라고 전했다.", "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized"},
+  {"who": "미 재무부", "title": "7년물 국채 입찰: 낙찰 금리 4.708%, 응찰률 2.43배", "body": "발행 규모는 440억 달러다.", "url": "https://www.treasurydirect.gov/auctions/announcements-data-results/"},
+  {"who": "미 무역대표부", "title": "브라질 상대 301조 조치 수정안에 대한 의견 요청", "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24231/request-for-comments-concerning-proposed-modification-of-section-301-action-on-brazils-acts-policies"},
+  {"who": "기획재정부", "title": "아세안+3 거시경제조사기구(AMRO) 2026 연례협의 실시", "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080089"}
+ ],
+ "watch": [
+  "이번 주 미국 11월 고용보고서와 국채금리 반응",
+  "12월 연준 회의를 앞둔 금리 인상 전망",
+  "증안펀드 확대 규모와 발동 요건 논의",
+  "OPEC+ 1분기 쿼터 동결의 공식 확정 여부",
+  "호르무즈 기뢰·유조선 사고와 홍해 해운, 브렌트유",
+  "엔비디아 젠슨 황의 워싱턴 청문회와 칩 수출통제",
+  "은행 예금금리 인상과 가계 이자 부담"
+ ]
+}
