@@ -592,6 +592,7 @@ def make_brief(market, now):
 
     # 1. 시장과 거시
     L += ["## 시장과 거시 지표", "", "| 무엇 | 기준일 | 값 | 하루 | 닷새 | 한 달 |", "|---|---|---|---|---|---|"]
+    raw_prices = None
     for ix in c["indices"]:
         unit = ix.get("unit")
         try:
@@ -599,6 +600,22 @@ def make_brief(market, now):
                 rows = csv_series(c, ix["csv"], ix["col"])
             elif ix.get("ecos"):
                 rows = ecos_series(*ix["ecos"])
+            elif ix.get("raw"):
+                # 경제 수집(raw.json)이 이미 받아 둔 값을 그대로 옮긴다 — 수집은 한 벌. 못 받으면 FRED 에 직접 묻는다.
+                try:
+                    if raw_prices is None:
+                        raw_prices = {p["symbol"]: p for p in get(c.get("sources", {}).get("econ_raw", ECON_RAW))["prices"] if p.get("ok")}
+                    p = raw_prices[ix["raw"]]
+                    if (today - datetime.strptime(p["date"], "%Y-%m-%d").date()).days > 10:
+                        raise ValueError("묵은 값")
+                    d, last, olds = p["date"], p["value"], (p["prev"], p["week_ago"], p["month_ago"])
+                except Exception:
+                    o = sorted(fred_obs(ix["raw"], 40).items())
+                    d, last = o[-1]
+                    olds = tuple(o[-1 - n][1] if len(o) > n else None for n in (1, 5, 21))
+                diff = lambda old: "—" if old is None else f"{last - old:+.2f}%p"
+                L.append(f"| {ix['name']} | {d[5:]} | {last:.2f}%p | {diff(olds[0])} | {diff(olds[1])} | {diff(olds[2])} |")
+                continue
             elif ix.get("front"):
                 fc = front_contract(ix["front"], today, ix.get("front_suffix", ".NYM"))
                 if fc:
@@ -622,6 +639,7 @@ def make_brief(market, now):
             missing.append(ix["name"])
     L += ["", "금리는 %p 차이, 나머지는 % 변화. 닷새·한 달은 거래일 5일·22일 전과 견준 것.",
           "유가는 선물의 가장 가까운 월물 하나의 값이고, 변화는 같은 월물끼리 견준 것이다. 월물이 바뀌면(이름의 '○월물') 값의 높이가 달라지니 앞 판의 값과 바로 견주지 않는다. '이어 붙인 값'이라고 적힌 날은 월물을 고르지 못한 날이라 하루 변화를 믿지 않는다.",
+          "신용 가산금리는 미국 회사채 금리가 같은 만기 국채보다 얼마나 높은지다(ICE BofA 지수, FRED). 하루 이틀 늦게 올라오니 기준일을 본다. 변화는 %p 차이이고 한 달은 21거래일 전과 견준 것.",
           "아직 싣지 못하는 것: 다음 연준 회의의 시장 확률.", ""]
 
     # 1-k. 한국 수급과 물가·수출 (한국장 전과 주간 회의에만) — 경제 수집 raw.json 의 kr 칸. 사실만, 해석 없음.

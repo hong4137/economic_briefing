@@ -47,6 +47,14 @@
       "unit": "%"
     },
     {
+      "raw": "BAMLC0A0CM",
+      "name": "미국 투자등급 신용 가산금리"
+    },
+    {
+      "raw": "BAMLH0A0HYM2",
+      "name": "미국 하이일드 신용 가산금리"
+    },
+    {
       "ecos": [
         "722Y001",
         "0101000"
@@ -79,11 +87,13 @@
       "name": "달러/원"
     },
     {
-      "symbol": "CL=F", "front": "CL",
+      "symbol": "CL=F",
+      "front": "CL",
       "name": "유가(WTI)"
     },
     {
-      "symbol": "BZ=F", "front": "BZ",
+      "symbol": "BZ=F",
+      "front": "BZ",
       "name": "유가(브렌트)"
     },
     {
