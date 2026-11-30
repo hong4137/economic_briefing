@@ -690,6 +690,7 @@
    "group": "원자재",
    "name": "WTI 유가",
    "symbol": "CL=F",
+   "front": "CL",
    "via": "yahoo",
    "unit": "pct"
   },
@@ -697,6 +698,7 @@
    "group": "원자재",
    "name": "브렌트유",
    "symbol": "BZ=F",
+   "front": "BZ",
    "via": "yahoo",
    "unit": "pct"
   },

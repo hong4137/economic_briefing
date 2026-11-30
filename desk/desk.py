@@ -69,6 +69,31 @@ def daily(sym, rng="3mo"):
     return rows
 
 
+MONTH_CODE = "FGHJKMNQUVXZ"
+
+
+def front_contract(root, today, suffix=".NYM", ahead=4):
+    """선물의 '가장 가까운 월물 하나'를 골라 (월물 이름, [(날짜, 종가)]) 로 돌려준다. 못 고르면 None.
+    야후의 이어 붙인 시세(BZ=F 같은 것)는 월물이 바뀌는 날 값이 뛰어 하루 변화가 가짜가 된다(2026-11-30 브렌트 −6.5%).
+    여기서는 월물 하나의 값만 쓰므로 하루·닷새·한 달 변화가 모두 같은 월물끼리의 비교다.
+    고르는 법: 이번 달부터 ahead 달 뒤까지의 월물 가운데, 가장 최근 거래일에 값이 있는 것 중 가장 이른 월물."""
+    got = []
+    for k in range(ahead + 1):
+        y, m = today.year + (today.month - 1 + k) // 12, (today.month - 1 + k) % 12 + 1
+        try:
+            rows = daily(f"{root}{MONTH_CODE[m - 1]}{y % 100:02d}{suffix}")
+            if len(rows) > 5:
+                got.append((f"{m}월물", rows))
+        except Exception:
+            continue
+    if not got:
+        return None
+    newest = max(r[-1][0] for _, r in got)
+    if (today - datetime.strptime(newest, "%Y-%m-%d").date()).days > 7:
+        return None
+    return next((g for g in got if g[1][-1][0] == newest), None)
+
+
 def move(rows):
     """(기준일, 마지막 값, 하루 변동 %, 닷새 변동 %)"""
     if len(rows) < 2:
@@ -574,6 +599,14 @@ def make_brief(market, now):
                 rows = csv_series(c, ix["csv"], ix["col"])
             elif ix.get("ecos"):
                 rows = ecos_series(*ix["ecos"])
+            elif ix.get("front"):
+                fc = front_contract(ix["front"], today, ix.get("front_suffix", ".NYM"))
+                if fc:
+                    ix = {**ix, "name": f"{ix['name']} {fc[0]}"}
+                    rows = fc[1]
+                else:                                        # 월물을 못 고르면 이어 붙인 값을 쓰되 그렇다고 적는다
+                    ix = {**ix, "name": f"{ix['name']} 이어 붙인 값"}
+                    rows = daily(ix["symbol"])
             else:
                 rows = daily(ix["symbol"])
             if not rows:
@@ -588,6 +621,7 @@ def make_brief(market, now):
             L.append(f"| {ix['name']} | — | 받지 못함 | — | — | — |")
             missing.append(ix["name"])
     L += ["", "금리는 %p 차이, 나머지는 % 변화. 닷새·한 달은 거래일 5일·22일 전과 견준 것.",
+          "유가는 선물의 가장 가까운 월물 하나의 값이고, 변화는 같은 월물끼리 견준 것이다. 월물이 바뀌면(이름의 '○월물') 값의 높이가 달라지니 앞 판의 값과 바로 견주지 않는다. '이어 붙인 값'이라고 적힌 날은 월물을 고르지 못한 날이라 하루 변화를 믿지 않는다.",
           "아직 싣지 못하는 것: 다음 연준 회의의 시장 확률.", ""]
 
     # 1-k. 한국 수급과 물가·수출 (한국장 전과 주간 회의에만) — 경제 수집 raw.json 의 kr 칸. 사실만, 해석 없음.

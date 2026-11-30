@@ -165,6 +165,26 @@ def yahoo(sym):
     return {"value": last[1], "prev": prev[1], "week_ago": wk, "month_ago": mo, "date": last[0], "fetch_note": note}
 
 
+def yahoo_front(root, cont, suffix=".NYM", ahead=4):
+    """선물은 야후의 이어 붙인 시세(BZ=F 등) 대신 '가장 가까운 월물 하나'의 값을 쓴다.
+    이어 붙인 시세는 월물이 바뀌는 날 값이 뛰어 하루 변화가 가짜가 된다(2026-11-30 브렌트 -6.5%, 실제 1월물 +0.5%).
+    이번 달부터 ahead 달 뒤까지의 월물 가운데 가장 최근 거래일에 값이 있는 것 중 가장 이른 월물을 고른다. 못 고르면 이어 붙인 시세를 쓰고 그렇다고 적는다."""
+    today = datetime.now(timezone.utc).date()
+    got = []
+    for k in range(ahead + 1):
+        y, m = today.year + (today.month - 1 + k) // 12, (today.month - 1 + k) % 12 + 1
+        try:
+            d = yahoo(f"{root}{'FGHJKMNQUVXZ'[m - 1]}{y % 100:02d}{suffix}")
+            got.append((m, d))
+        except Exception:
+            continue
+    newest = max((d["date"] for _, d in got), default=None)
+    if newest and (today - datetime.fromisoformat(newest).date()).days <= 7:
+        m, d = next(g for g in got if g[1]["date"] == newest)
+        return {**d, "contract": f"{m}월물", "basis": "같은 월물끼리 견준 값"}
+    return {**yahoo(cont), "contract": None, "basis": "이어 붙인 시세 — 월물 교체일에는 변화가 맞지 않는다"}
+
+
 def fred(sid, k):
     q = urllib.parse.urlencode({"series_id": sid, "api_key": k, "file_type": "json", "sort_order": "desc", "limit": 30})
     obs = [o for o in json.loads(fetch("https://api.stlouisfed.org/fred/series/observations?" + q))["observations"] if o["value"] != "."]
@@ -176,7 +196,10 @@ def collect_prices(specs):
     k = key("FRED_API_KEY")
     def one(p):
         try:
-            d = yahoo(p["symbol"]) if p["via"] == "yahoo" else (fred(p["symbol"], k) if k else None)
+            if p["via"] == "yahoo":
+                d = yahoo_front(p["front"], p["symbol"]) if p.get("front") else yahoo(p["symbol"])
+            else:
+                d = fred(p["symbol"], k) if k else None
             if d is None:
                 return {**p, "ok": False, "error": "열쇠 없음"}
             return {**p, "ok": True, **d}

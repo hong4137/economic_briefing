@@ -79,11 +79,11 @@
       "name": "달러/원"
     },
     {
-      "symbol": "CL=F",
+      "symbol": "CL=F", "front": "CL",
       "name": "유가(WTI)"
     },
     {
-      "symbol": "BZ=F",
+      "symbol": "BZ=F", "front": "BZ",
       "name": "유가(브렌트)"
     },
     {
