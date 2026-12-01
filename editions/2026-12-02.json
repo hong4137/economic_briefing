@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-02",
+ "date_label": "2026년 12월 2일 수요일",
+ "basis": "미국장 12월 1일(화) 마감 기준 · 한국 12월 1일 종가 · 수집 자료 12월 2일 06시 기준",
+ "stamp": {"day": "12.02", "sub": "水 · 아침판"},
+ "verdict": "미 10년물 5% 돌파, 연준 인상 부담 커졌다",
+ "verdict_sub": "미 10년물 금리가 5.054%로 올라 5%를 넘었고 브렌트유는 94.58달러로 4% 넘게 뛰었다. 블룸버그는 위험자산 회복과 유가 상승이 국채를 눌렀다고 전했고, 연준은 다음 주 회의를 앞두고 있다. 한국은 11월 수출이 1,216억 달러로 사상 최대를 기록했고 코스피는 5,284.58로 4거래일째 올랐다.",
+ "chain": [
+  "이란 유조선 공격 · 브렌트유 94.58달러",
+  "ISM 제조업 55.4 · 구인 증가",
+  "미 10년물 5.054% · 연준 12월 인상 부담",
+  "엔/달러 160.85엔 · BOJ 12월 인상 관측",
+  "코스피 5,284.58 · 11월 수출 1,216억 달러"
+ ],
+ "top": [
+  {
+   "kicker": "미국 · 금리",
+   "path": ["유가", "국채", "연준"],
+   "title": "미 10년물이 5%를 넘어 5.054%로 올랐고 연준의 다음 주 인상 부담이 이어졌다",
+   "body": "블룸버그는 투자자가 다시 주식으로 옮겨가고 유가가 오르면서 국채가 내려 10년물 금리가 5%를 넘었다고 전했다. 블룸버그는 ISM 제조업 지수가 0.1포인트 내린 55.4였고 구인 건수는 늘었다고 전했다. 블룸버그는 자금조달 비용이 월말 요인이 가신 뒤에도 높아 연준이 이르면 이달 단기 국채(T-bill) 매입을 재개할 가능성이 커졌다고 전했다. 아폴로의 슬록 이코노미스트는 다음 주 12월 인상이 성장에 부담을 주는 '큰 실수'가 될 수 있다고 말했다.",
+   "why": "장기금리가 오르면 달러, 대출 금리, 기업 조달 비용으로 이어진다. 미 10년물은 5.054%(전일 4.923%), 30년물은 5.415%, 달러 지수는 104.77이다. 2년물은 4.74%, 하이일드 스프레드는 3.60%로 30일 기준이다. S&P 500은 7,404.20, 나스닥은 24,800.05로 올랐고 공포 지수(VIX)는 19.23으로 내렸다.",
+   "nums": ["미국 10년", "미국 30년", "미국 2년", "달러 지수", "S&P 500", "나스닥", "공포 지수(VIX)", "하이일드 스프레드"],
+   "src": [
+    {"name": "블룸버그(10년물 5% 상회)", "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains"},
+    {"name": "블룸버그(ISM·구인 자료와 연준)", "url": "https://www.bloomberg.com/news/videos/2026-12-01/what-ism-manufacturing-job-openings-data-mean-for-fed-video"},
+    {"name": "블룸버그(자금조달 비용과 T-bill 매입)", "url": "https://www.bloomberg.com/news/articles/2026-12-01/stubborn-funding-costs-boost-odds-fed-will-resume-bill-purchases"},
+    {"name": "블룸버그(슬록 12월 인상 경고)", "url": "https://www.bloomberg.com/news/articles/2026-12-01/apollo-s-slok-says-fed-risks-big-mistake-with-december-hike"}
+   ]
+  },
+  {
+   "kicker": "에너지 · 중동",
+   "path": ["유가", "호르무즈", "물가"],
+   "title": "이란의 유조선 공격이 거세지며 브렌트유가 94.58달러로 올랐고 이라크는 OPEC 탈퇴설을 부인했다",
+   "body": "오일프라이스는 이란이 호르무즈 해협의 유조선 공격 수위를 높여 장기 수출 차질 우려가 커졌다고 전했다. WSJ는 사우디 에너지 시설에 대한 새 공격과 호르무즈 위협이 내년 공급 과잉 전망과 맞서고 있다고 전했다. 라이스태드는 2027년 공급 과잉이 하루 최대 500만 배럴에 이를 수 있고 OPEC+가 감산에 나설 수 있다고 밝혔다. 이라크 석유부는 OPEC 탈퇴 계획이 없다며 보도를 부인했다고 로이터를 인용해 오일프라이스가 전했다.",
+   "why": "유가는 물가를 거쳐 중앙은행의 금리 판단에 닿는다. 오일프라이스는 에너지 가격 급등이 미국의 9월 금리 인상 배경이었다고 짚었다. 브렌트유는 94.58달러(전일 90.44달러), WTI는 86.25달러(82.40달러), 천연가스는 3.517달러다. 전날 판에서 전한 이라크 탈퇴 거론은 이라크 정부가 부인한 상태다.",
+   "nums": ["브렌트유", "WTI 유가", "천연가스", "금"],
+   "src": [
+    {"name": "오일프라이스(이란 유조선 공격 강화)", "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html"},
+    {"name": "WSJ(중동 공급 차질 우려)", "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main"},
+    {"name": "블룸버그(라이스태드 2027 공급 과잉)", "url": "https://www.bloomberg.com/news/articles/2026-12-01/global-oil-market-risks-big-big-surplus-in-2027-rystad-warns"},
+    {"name": "오일프라이스(이라크 OPEC 탈퇴 부인)", "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Rules-Out-OPEC-Exit-Despite-Dispute-Over-Oil-Production-Quotas.html"},
+    {"name": "오일프라이스(각국 중앙은행 인상과 에너지 가격)", "url": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html"}
+   ]
+  },
+  {
+   "kicker": "한국 · 수출",
+   "path": ["반도체 수출", "외국인 수급", "원화"],
+   "title": "11월 수출이 1,216억 달러로 사상 최대를 쓰고 코스피는 5,284.58로 4거래일째 올랐다",
+   "body": "연합뉴스는 11월 수출이 사상 처음 1,200억 달러를 넘어 1,216억 달러로 월별 최대를 기록했고 올해 누적은 1조518억 달러라고 전했다. 연합뉴스는 반도체 수출이 630억 달러로 역대 최대이고 비중이 50%를 넘었다고 전했다. 서울경제는 수출이 전년보다 100.2% 늘었다고 전했고, CNBC는 반도체 출하가 265% 급증했다고 전했다. 코스피는 63.41포인트(1.21%) 오른 5,284.58로 마감했다.",
+   "why": "수출이 반도체에 쏠릴수록 외국인 수급과 원화가 반도체 업황에 함께 움직인다. 1일 유가증권시장에서 외국인은 9,571억 원을 순매수했고 개인은 1조 3,921억 원, 기관은 4,366억 원을 순매도했다. 원/달러는 1,326.47원이고, 연합뉴스는 원/엔 환율이 19년 만의 최저 수준을 연일 경신했다고 전했다.",
+   "nums": ["코스피", "코스닥", "원/달러", "엔/달러"],
+   "src": [
+    {"name": "연합뉴스(11월 수출 사상 최대)", "url": "https://www.yna.co.kr/view/AKR20261201034353003"},
+    {"name": "연합뉴스(반도체 11월 수출 630억 달러)", "url": "https://www.yna.co.kr/view/AKR20261201035700003"},
+    {"name": "서울경제(수출 전년 대비 100.2%↑)", "url": "https://www.sedaily.com/article/20120995"},
+    {"name": "CNBC(반도체 출하 265% 급증)", "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"},
+    {"name": "연합뉴스(코스피 장 마감)", "url": "https://www.yna.co.kr/view/AKR20261201142300008"},
+    {"name": "연합뉴스(원/엔 19년 만에 최저)", "url": "https://www.yna.co.kr/view/AKR20261201145600002"}
+   ]
+  }
+ ],
+ "geo": {
+  "lead": "미국은 중국 사업 위험 경고문을 내고 중국은 로봇 수출을 통제했다. 엔은 160엔을 넘었고 유로존 물가는 5개월 만에 처음 둔화했다.",
+  "nums": ["브렌트유", "엔/달러", "유로/달러", "금", "구리"],
+  "items": [
+   {"title": "미국이 중국 사업의 위험이 커졌다는 공동 경고문을 냈다", "body": "국무부는 국무부·국토안보부·무역대표부가 미국 기업과 금융기관, 개인에게 중국 사업 위험을 경고하는 공동 자문을 냈다고 밝혔다. 블룸버그는 중국이 이 경고를 거부하며 규제가 기업에 해가 된다고 반박했다고 전했다.", "tag": "수출통제", "by": "미 국무부", "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/united-states-warns-of-heightened-risks-for-american-businesses-operating-in-china/"},
+   {"title": "중국이 휴머노이드 로봇과 관련 기술의 수출을 제한했다", "body": "CNBC는 수출 통제가 가장 성능이 높은 로봇에 초점을 두며 중국 기술의 해외 유출을 막으려는 최근 조치라고 전했다.", "tag": "수출통제", "by": "CNBC", "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"},
+   {"title": "엔이 달러당 160엔을 넘어 7월 이후 가장 약해졌다", "body": "블룸버그는 엔이 주시되던 160엔 선을 넘어 일본 당국의 시장 개입 가능성에 트레이더가 경계한다고 전했다. 블룸버그는 소식통을 인용해 일본은행 내부에서 이달 금리 인상 가능성이 높다는 시각이 있다고 전했다.", "tag": "환율", "by": "블룸버그", "url": "https://www.bloomberg.com/news/articles/2026-12-01/yen-at-weakest-since-july-puts-traders-on-intervention-watch"},
+   {"title": "유로존 물가 상승률이 3.7%로 5개월 만에 처음 둔화했다", "body": "FT는 11월 유로존 소비자물가 상승률이 3.7%로 내렸지만 ECB 목표 2%를 크게 웃돈다고 전했다. 블룸버그는 추가 인상을 막을 만큼 낮아지지는 않았다고 전했다.", "tag": "유가·환율", "by": "FT", "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1"},
+   {"title": "영란은행 부총재가 추가 인상은 확정이 아니라고 말했다", "body": "블룸버그는 브리든 부총재가 영국 금리를 더 올려야 하는지 확실하지 않다고 말해 다음 결정을 3주도 안 남기고 위원 간 이견이 드러났다고 전했다.", "tag": "환율", "by": "블룸버그", "url": "https://www.bloomberg.com/news/articles/2026-12-01/another-rate-hike-is-not-a-done-deal-says-bank-of-england-rate-setter"},
+   {"title": "금이 11월에 6.4% 내려 석 달 연속 월간 하락했다", "body": "오일프라이스는 로이터를 인용해 금이 석 달 연속 월간 하락했고 달러 지수가 20개월 최고 근처이며 12월 연준 인상이 다가온다고 전했다.", "tag": "환율", "by": "오일프라이스", "url": "https://oilprice.com/Metals/Commodities/Gold-Posts-a-Third-Straight-Monthly-Loss-as-a-December-Fed-Hike-Looms.html"}
+  ]
+ },
+ "korea": {
+  "lead": "1일 코스피는 5,284.58로, 코스닥은 731.72로 마감했다. 국고채 금리는 일제히 올랐고 스왑 곡선은 2년 만에 역전됐다.",
+  "nums": ["코스피", "코스닥", "원/달러"],
+  "items": [
+   {"title": "증시 상승에 국고채 금리가 일제히 올라 3년물은 연 3.693%가 됐다", "body": "연합뉴스는 증시 상승세와 연동해 1일 국고채 금리가 모두 올랐다고 전했다.", "by": "연합뉴스", "url": "https://www.yna.co.kr/view/AKR20261201159351008"},
+   {"title": "한국 금리 스왑 곡선이 2년 만에 처음 역전됐다", "body": "블룸버그는 올해 세 번째 금리 인상을 한 한국은행이 긴축 사이클의 끝에 가까워졌다는 베팅이 스왑 곡선을 뒤집었다고 전했다.", "by": "블룸버그", "url": "https://www.bloomberg.com/news/articles/2026-12-01/korea-swap-curve-inverts-first-time-in-two-years-on-rate-bets"},
+   {"title": "모건스탠리가 한국은행이 내년 두 번 더 올려 3.75%까지 간다고 전망했다", "body": "연합뉴스는 모건스탠리가 한국은행이 내년 기준금리를 두 차례 더 올려 연 3.75%까지 올릴 것으로 본다고 전했다.", "by": "연합뉴스", "url": "https://www.yna.co.kr/view/AKR20261201077300008"},
+   {"title": "원/엔 환율이 19년 만의 최저 수준을 연일 경신했다", "body": "연합뉴스는 1일 원/달러가 1,320원대에서 소폭 올랐고 원/엔은 19년 만의 최저 수준을 이어갔다고 전했다.", "by": "연합뉴스", "url": "https://www.yna.co.kr/view/AKR20261201145600002"},
+   {"title": "산업부가 내년 1월까지 원유 80%와 나프타 80% 이상을 확보했다고 밝혔다", "body": "연합뉴스는 중동 전쟁의 지정학적 위험이 해소되지 않은 가운데 정부와 업계가 내년 초 원유·나프타 도입 물량 확보에 나섰다고 전했다.", "by": "연합뉴스", "url": "https://www.yna.co.kr/view/AKR20261201076900003"},
+   {"title": "증안펀드 투자관리위원장에 강면욱 전 국민연금 기금운용본부장이 맡는다", "body": "연합뉴스는 증안펀드 출자기관의 투자의사결정기구인 투자관리위원회 위원장에 국민연금 출신 강면욱 전 본부장이 맡는다고 전했다.", "by": "연합뉴스", "url": "https://www.yna.co.kr/view/AKR20261201192000002"}
+  ]
+ },
+ "decisions": [
+  {"who": "연준", "title": "은행과 신용협동조합이 중개기관을 통해 FedNow로 자금을 보낼 수 있게 하는 규칙을 확정했다", "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"},
+  {"who": "일본은행", "title": "일본과 한국의 양자 통화스와프 약정 갱신", "url": "http://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf"},
+  {"who": "국무부·국토안보부·무역대표부", "title": "중국과의 사업에 따른 위험 증가를 경고하는 공동 중국 사업 자문", "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/united-states-warns-of-heightened-risks-for-american-businesses-operating-in-china/"},
+  {"who": "미 무역대표부", "title": "브라질 301조 조치 수정안에 대한 의견 수렴", "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24231/request-for-comments-concerning-proposed-modification-of-section-301-action-on-brazils-acts-policies"},
+  {"who": "통화감독청", "title": "국법은행과 연방저축조합의 감독 분담금 요율 인하", "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-109.html"},
+  {"who": "미 센서스국", "title": "10월 건설지출 2조 2,157억 달러, 9월 수정치보다 1.7% 증가", "url": "https://www.census.gov/construction/c30/c30index.html"},
+  {"who": "EU 집행위", "title": "탄소국경조정제도(CBAM) 강화에 대한 정치적 합의 환영", "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2634"}
+ ],
+ "watch": [
+  "연준의 다음 주 회의: 0.25%포인트 인상 여부와 폭",
+  "이번 주 미국 고용 지표와 연준 금리 경로",
+  "엔/달러 160엔대와 일본 당국의 시장 개입 여부",
+  "이번 달 일본은행 금리 결정",
+  "호르무즈 유조선 공격과 OPEC+·이라크 움직임",
+  "증안펀드 집행과 한국은행의 금리 경로"
+ ]
+}
