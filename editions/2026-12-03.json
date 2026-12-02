@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-03",
+ "date_label": "2026년 12월 3일 목요일",
+ "basis": "미국장 12월 2일(수) 마감 기준 · 한국 12월 2일 종가 · 수집 자료 12월 3일 06시 기준",
+ "stamp": {"day": "12.03", "sub": "木 · 아침판"},
+ "verdict": "10년물 5.076%, 연준 인상 기대와 유가가 함께 눌렀다",
+ "verdict_sub": "미 10년물 금리가 5.076%로 5% 위에서 더 올랐고 2년물은 4.84%가 됐다. 브렌트유는 95.69달러로 올랐는데, 이란 혁명수비대는 호르무즈 해협에서 유조선 두 척이 더 기뢰에 맞았다고 밝혔다. 엔은 달러당 160.8엔대로 약해졌다. 한국은 11월 소비자물가가 2.7%로 석 달째 둔화했고 코스피는 5,348.86으로 5거래일 연속 올랐다.",
+ "chain": [
+  "호르무즈 유조선 기뢰 · 브렌트유 95.69달러",
+  "ADP 고용 7만 6천 명 · 연준 다음 주 인상 기대",
+  "미 10년물 5.076% · 30년 모기지 7.21%",
+  "엔/달러 160.82엔 · 일본 당국 개입 경계",
+  "코스피 5,348.86 · 11월 물가 2.7%"
+ ],
+ "top": [
+  {
+   "kicker": "미국 · 금리",
+   "path": ["고용", "국채", "모기지"],
+   "title": "미 10년물이 5.076%로 5% 위에서 더 올라 금요일 고용보고서를 앞두고 인상 기대가 이어졌다",
+   "body": "CNBC는 10년물 금리가 화요일 제조업 지표가 예상보다 좋게 나온 뒤 급등한 데 이어 수요일에도 5% 위를 지켰고, 투자자들이 고용 지표를 기다리고 있다고 전했다. ADP는 11월 민간 기업이 7만 6,000명을 고용했다고 밝혔고 CNBC는 예상에 가까운 수치라고 전했다. 노동통계국의 비농업 고용은 금요일 발표된다. WSJ는 주식 상승과 연준 인상 기대가 채권을 눌렀다고 전했고, 강한 미국 지표가 연준의 다음 주 추가 인상 기대를 키웠다고 전했다.",
+   "why": "장기금리가 오르면 주택담보대출과 기업 조달 비용, 달러로 이어진다. CNBC는 모기지 금리가 지난주 잠시 내렸지만 재융자 수요가 13% 급감했고 차입자들이 변동금리로 옮겨 간다고 전했다. 미 10년물은 5.076%(전일 5.054%), 30년물은 5.425%, 2년물은 4.84%(12월 1일 기준 전일 4.74%)다. 30년 모기지 금리는 7.21%(11월 25일 기준), 달러 지수는 104.85다. S&P 500은 7,401.26으로 소폭 내렸고 나스닥은 24,689.01로 내렸으며 공포 지수(VIX)는 18.38이다. 하이일드 스프레드는 3.51%로 12월 1일 기준이다.",
+   "nums": ["미국 10년", "미국 30년", "미국 2년", "30년 모기지", "달러 지수", "S&P 500", "나스닥", "공포 지수(VIX)", "하이일드 스프레드"],
+   "src": [
+    {"name": "CNBC(10년물 5% 상회 유지)", "url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html"},
+    {"name": "CNBC(ADP 11월 7만 6천 명)", "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"},
+    {"name": "WSJ(주식 낙관과 연준 인상 전망에 국채 금리 상승)", "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-equity-optimism-fed-rate-hike-outlook-37c8f46b?mod=rss_markets_main"},
+    {"name": "CNBC(모기지 재융자 수요 13% 급감)", "url": "https://www.cnbc.com/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html"}
+   ]
+  },
+  {
+   "kicker": "에너지 · 중동",
+   "path": ["유가", "호르무즈", "중앙은행"],
+   "title": "호르무즈 유조선 기뢰 피격이 이어져 브렌트유가 95.69달러로 이틀째 올랐다",
+   "body": "오일프라이스는 이란 혁명수비대가 화요일 밤 유조선 두 척이 호르무즈 해협에서 기뢰에 맞았다고 밝혔고 브렌트유가 장중 96달러를 넘었다고 전했다. CNBC는 미 상원 민주당이 이란 군사작전 자금을 제한하려 움직였고, 화물이 미국의 해상 봉쇄를 계속 빠져나가고 있다고 전했다. 오일프라이스는 WSJ를 인용해 이란이 육로 수송과 액화석유가스(LPG), 선박 간 환적으로 봉쇄를 피하고 있다고 전했다. 오일프라이스는 걸프 산유국 수출이 급감했고, 라이스태드가 하루 500만 배럴의 공급 과잉을 예상한다고 전했다.",
+   "why": "유가는 물가를 거쳐 중앙은행의 금리 판단에 닿는다. 오일프라이스는 이란 전쟁발 에너지 충격이 영국의 추가 금리 인상을 부를 수 있다고 전했다. 브렌트유는 95.69달러(전일 94.79달러), WTI는 87.41달러(86.41달러), 천연가스는 3.516달러다. 금은 3,686.40달러(3,627.70달러)로 올랐다.",
+   "nums": ["브렌트유", "WTI 유가", "천연가스", "금"],
+   "src": [
+    {"name": "오일프라이스(브렌트 96달러 상회, 기뢰 추가 피격)", "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html"},
+    {"name": "CNBC(상원 민주당 이란 전쟁 자금 제한 추진)", "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"},
+    {"name": "오일프라이스(이란의 봉쇄 우회)", "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Is-Beating-the-US-Blockade-With-Trucks-LPG-and-Ship-Swaps.html"},
+    {"name": "오일프라이스(걸프 수출 급감과 공급 과잉 전망)", "url": "https://oilprice.com/Energy/Crude-Oil/Gulf-Oil-Exports-Plunge-as-Glut-Talk-Grows.html"},
+    {"name": "오일프라이스(이란 전쟁 에너지 충격과 영국 금리)", "url": "https://oilprice.com/Energy/Energy-General/Iran-War-Energy-Shock-Threatens-to-Force-Another-UK-Rate-Hike.html"}
+   ]
+  },
+  {
+   "kicker": "한국 · 물가 · 증시",
+   "path": ["물가", "국고채", "외국인 수급"],
+   "title": "11월 소비자물가가 2.7%로 석 달째 둔화했고 코스피는 5,348.86으로 5거래일 연속 올랐다",
+   "body": "매일경제는 11월 소비자물가 상승률이 2.7%로 3개월 연속 둔화세를 이어갔다고 전했다. 채소류 등 농산물 가격이 크게 내렸지만 석유류와 가공식품 가격은 올랐고, 내구재와 서비스 가격 오름폭이 커졌다. 연합뉴스는 코스피가 64.28포인트(1.22%) 올라 5,348.86으로 마감해 5거래일 연속 올랐다고 전했다. 연합뉴스는 간밤 미 국채 금리와 국제유가가 크게 오른 가운데 국고채 금리가 일제히 올라 3년물이 연 3.739%가 됐다고 전했다.",
+   "why": "물가 둔화가 이어져도 미 금리와 유가가 오르면 한국 국고채 금리와 환율이 함께 움직인다. 2일 유가증권시장에서 외국인은 1조 197억 원을 순매수했고 개인은 9,320억 원, 기관은 9,737억 원을 순매도했다. 코스닥은 732.20, 원/달러는 1,325.67원, 엔/달러는 160.82엔이다.",
+   "nums": ["코스피", "코스닥", "원/달러", "엔/달러"],
+   "src": [
+    {"name": "매일경제(11월 소비자물가 2.7%, 석 달 연속 둔화)", "url": "https://www.mk.co.kr/news/economy/12224242"},
+    {"name": "연합뉴스(코스피 5,300선 회복, 5거래일 연속 상승)", "url": "https://www.yna.co.kr/view/AKR20261202147300008"},
+    {"name": "연합뉴스(코스피 장 마감)", "url": "https://www.yna.co.kr/view/AKR20261202140400008"},
+    {"name": "연합뉴스(국고채 금리 일제히 상승)", "url": "https://www.yna.co.kr/view/AKR20261202156651008"}
+   ]
+  }
+ ],
+ "geo": {
+  "lead": "엔은 160엔대 약세를 이어갔고 엔비디아 칩의 중국 우회 의혹이 의회로 번졌다. 유로존 실업률은 예상 밖으로 올랐고 영란은행은 인상 신호를 보냈다.",
+  "nums": ["브렌트유", "엔/달러", "유로/달러", "금", "구리"],
+  "items": [
+   {"title": "엔이 160엔을 넘어 4개월 만에 가장 약해졌다", "body": "WSJ는 강한 미국 지표가 연준의 다음 주 추가 인상 기대를 키우면서 엔이 4개월 만의 최저로 약해졌고 시장이 일본 당국의 개입 가능성을 주시한다고 전했다.", "tag": "환율", "by": "WSJ", "url": "https://www.wsj.com/finance/currencies/yens-weakness-past-160-fuels-intervention-rate-hike-bets-23aaa925?mod=rss_markets_main"},
+   {"title": "젠슨 황이 엔비디아 칩이 중국으로 우회됐다고 인정했다고 의원들이 밝혔다", "body": "CNBC는 의원들이 황 CEO가 엔비디아 칩이 중국으로 돌려졌다고 인정했다고 말했다고 전했고, 황 CEO는 청문회 앞 발언에서 우회를 알았던 고객에게 제한 칩을 판 적이 없다고 말했다고 전했다. CNBC는 러트닉 상무장관이 12월 17일 상원 은행위원회에서 엔비디아 관련 면담을 한다고 전했다.", "tag": "수출통제", "by": "CNBC", "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"},
+   {"title": "유로존 실업률이 6.6%로 예상 밖 상승했다", "body": "WSJ는 높은 금리와 에너지 가격이 기업을 압박하는 가운데 10월 유로존 실업률이 예상 밖으로 올랐다고 전했다. WSJ는 ECB의 레인 수석이코노미스트가 유로존 장기 국채 금리 상승이 인상 폭을 줄일 수 있다고 말했다고 전했다.", "tag": "유가·환율", "by": "WSJ", "url": "https://www.wsj.com/economy/jobs/eurozone-unemployment-rises-unexpectedly-aa28b5a6?mod=rss_socialeconomyfeed"},
+   {"title": "영란은행 맨 위원이 중동발 공급 충격으로 물가가 오래 간다며 인상을 시사했다", "body": "블룸버그는 맨 위원이 중동 분쟁의 공급 충격이 영국에서 지속적인 물가 상승을 낳을 수 있고 고용 약화에 기대 임금 압력을 누를 수는 없다고 말했다고 전했다.", "tag": "유가·환율", "by": "블룸버그", "url": "https://www.bloomberg.com/news/articles/2026-12-02/mann-says-boe-needs-more-walking-less-talking-to-halt-inflation"},
+   {"title": "스위스 물가가 유가 하락 영향으로 소폭 내렸다", "body": "WSJ는 11월 스위스 물가 상승률이 국제유가가 물러선 영향으로 조금 내렸고 스위스 국립은행 회의가 다음 주라고 전했다.", "tag": "환율", "by": "WSJ", "url": "https://www.wsj.com/economy/central-banking/swiss-inflation-inches-lower-ahead-of-snb-meeting-8f9c32c1?mod=rss_socialeconomyfeed"}
+  ]
+ },
+ "korea": {
+  "lead": "2일 코스피는 5,348.86으로 마감했고 11월 소비자물가는 2.7%였다. 국고채 3년물은 연 3.739%로 올랐고 원/엔은 19년 만의 최저를 또 새로 썼다.",
+  "nums": ["코스피", "코스닥", "원/달러"],
+  "items": [
+   {"title": "11월 소비자물가가 2.7% 올라 석 달 연속 둔화했다", "body": "매일경제는 농산물 가격이 크게 내렸지만 석유류와 가공식품 가격이 올랐고 내구재와 서비스 가격 오름폭이 커졌다고 전했다.", "by": "매일경제", "url": "https://www.mk.co.kr/news/economy/12224242"},
+   {"title": "미 국채와 유가 상승에 국고채 금리가 일제히 올라 3년물이 연 3.739%가 됐다", "body": "연합뉴스는 간밤 미국 국채 금리와 국제유가가 크게 오른 가운데 코스피도 닷새 연속 올라 국고채 금리가 상승했다고 전했다.", "by": "연합뉴스", "url": "https://www.yna.co.kr/view/AKR20261202156651008"},
+   {"title": "달러 강세에도 원/달러는 보합권이었고 원/엔은 또 최저치를 썼다", "body": "연합뉴스는 증시 반등과 외국인 순매수에 원/달러가 보합권에서 움직였고 원/엔 환율이 새 최저치를 기록했다고 전했다.", "by": "연합뉴스", "url": "https://www.yna.co.kr/view/AKR20261202145900002"},
+   {"title": "한국은행이 잠재성장률이 2026~2028년 2.4%로 반등한다고 내다봤다", "body": "매일경제는 한국은행이 2021~2025년 2.3%보다 0.1%포인트 높은 수준으로 반등할 것으로 본다고 전했다.", "by": "매일경제", "url": "https://www.mk.co.kr/news/economy/12224243"},
+   {"title": "금융당국이 100조원+α 규모 시장안정프로그램을 내년에도 유지하기로 했다", "body": "매일경제는 올해 회사채와 기업어음(CP) 등 20조원을 매입했고 추가 금리 상승에 대비해 내년으로 연장한다고 전했다.", "by": "매일경제", "url": "https://www.mk.co.kr/news/economy/12223937"},
+   {"title": "자영업자 변동금리 대출이 늘어 금리 0.25%포인트 오르면 이자가 1.9조원 늘어난다", "body": "연합뉴스는 올해 상반기 자영업자의 변동금리 대출 비중이 크게 확대된 것으로 추산됐다고 전했다.", "by": "연합뉴스", "url": "https://www.yna.co.kr/view/AKR20261202168400002"}
+  ]
+ },
+ "decisions": [
+  {"who": "미 재무부", "title": "이란 정권 압박 '경제적 추방 작전' 100일 결산, 파키스탄 은행 UAE 지점도 제재 대상에", "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/434d00b"},
+  {"who": "애틀랜타 연은", "title": "4분기 GDP 성장률 추정치 3.1%(12월 1일), 11월 25일 2.9%에서 상향", "url": "https://www.atlantafed.org/research-and-data/data/gdpnow"},
+  {"who": "백악관", "title": "의회가 에너지·인프라 인허가 개혁 법안(BAAJA)을 통과시켜 대통령에게 보냈다", "url": "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/"},
+  {"who": "통화감독청", "title": "국법은행이 일부 벤처캐피털 펀드에 투자할 권한이 있음을 확인", "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-110.html"},
+  {"who": "연방예금보험공사", "title": "소비자 보호 준수 검사의 새 접근 방식 발표", "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/434cede"},
+  {"who": "미 증권거래위원회", "title": "모건스탠리 계열사의 스왑 거래 보고 위반에 합의 조건으로 제재", "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations"},
+  {"who": "유럽중앙은행", "title": "레인 수석이코노미스트 연설: 유로 수익률 곡선, 2026년과 2019년", "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"}
+ ],
+ "watch": [
+  "이번 주 금요일 미국 비농업 고용 지표",
+  "연준의 다음 주 회의: 인상 여부와 폭",
+  "엔/달러 160엔대와 일본 당국의 시장 개입 여부",
+  "호르무즈 유조선 기뢰 피격과 미국의 이란 봉쇄",
+  "스위스 국립은행의 다음 주 회의",
+  "한국 국고채 금리와 한국은행의 금리 경로"
+ ]
+}
