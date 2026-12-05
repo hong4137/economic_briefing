@@ -1,0 +1,18 @@
+{
+ "105560": {
+  "name": "KB금융",
+  "error": "FileNotFoundError"
+ },
+ "352820": {
+  "name": "하이브",
+  "error": "AttributeError"
+ },
+ "171090": {
+  "name": "선익시스템",
+  "error": "AttributeError"
+ },
+ "475150": {
+  "name": "SK이터닉스",
+  "error": "AttributeError"
+ }
+}
