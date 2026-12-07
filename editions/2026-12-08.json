@@ -1,0 +1,268 @@
+{
+ "date": "2026-12-08",
+ "date_label": "2026년 12월 8일 화요일",
+ "basis": "미국장 12월 7일(월) 마감 기준 · 수집 자료 12월 8일 06시 기준",
+ "stamp": {
+  "day": "12.08",
+  "sub": "火 · 아침판"
+ },
+ "verdict": "연준 결정 앞두고 엔비디아발 기술주 매도가 이어졌다",
+ "verdict_sub": "월요일 미국장은 S&P 500이 7,222.54, 나스닥이 23,826.04로 마감했다. 블룸버그는 연준이 수요일 금리를 올릴 것으로 널리 예상된다고 전했고, 엔비디아 분기보고서 지연과 황 CEO의 의회 증언 논란이 기술주를 눌렀다. 미 10년물은 5.004%, 달러 지수는 104.68, 브렌트유는 89.60달러다.",
+ "chain": [
+  "연준 수요일 인상 예상 · 10년물 5.004%",
+  "엔비디아 10-Q 지연 · 나스닥 23,826.04",
+  "AI 차입 확대 · 하이일드 스프레드 3.55",
+  "이란 봉쇄·유조선 피격 · 브렌트유 89.60달러",
+  "코스피 5,223.94 · 원/달러 1,312.55원"
+ ],
+ "top": [
+  {
+   "kicker": "미국 · 연준 · 금리",
+   "path": [
+    "연준 인상",
+    "트럼프 인하 압박",
+    "장기금리"
+   ],
+   "title": "연준 수요일 인상 예상 속에 트럼프는 '대폭 인하'를 요구했다",
+   "body": "CNBC는 연준이 12월 9일 열리는 회의에서 기준금리를 0.25%포인트 올릴 것으로 널리 예상된다고 전했다. 블룸버그는 거의 모든 이코노미스트가 인상을 예상하는 가운데 트럼프 대통령이 워시에게 '대폭' 인하를 요구하며 다른 주장을 펴고 있다고 전했다. 뉴욕 연은 설문에서는 소비자의 인플레이션 기대가 지난달 낮아졌지만 실업 불안은 커졌다고 블룸버그가 전했다. 마켓워치는 수요일 결정이 2027년 금리 경로에 대해 무엇을 말해 줄지에 시장이 주목한다고 전했다.",
+   "why": "인상 예상과 대통령의 인하 압박이 맞서 수요일 결정은 금리 수준과 함께 연준의 독립성을 가늠하는 자리가 된다. 기술주가 밀린 월요일에 미 10년물은 5.004%(전일 5.022%), 30년물은 5.366%(5.378%), 2년물은 4.79%(12월 4일 기준 전일 4.86%)로 블룸버그의 '국채가 금요일 상승폭 대부분을 지켰다'는 설명과 맞는다. 30년 모기지 금리는 7.21%(12월 3일 기준), 10년 기대 인플레이션은 2.11%(2.13%)다.",
+   "nums": [
+    "미국 10년",
+    "미국 30년",
+    "미국 2년",
+    "30년 모기지",
+    "10년 기대 인플레이션"
+   ],
+   "src": [
+    {
+     "name": "블룸버그(트럼프, 워시에 '대폭' 인하 요구)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-07/trump-wants-warsh-to-deliver-giant-rate-cut-video"
+    },
+    {
+     "name": "CNBC(연준 12월 9일 인상 예상, 차입자에게 의미)",
+     "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+    },
+    {
+     "name": "블룸버그(뉴욕 연은 설문, 소비자 인플레 기대 하락)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/consumers-inflation-expectations-dip-new-york-fed-survey-finds"
+    },
+    {
+     "name": "블룸버그(국채, 고용 보고서 이후 상승폭 유지)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/treasuries-hold-jobs-report-gains-amid-pressure-on-tech-shares"
+    },
+    {
+     "name": "마켓워치(엔비디아 제출 마감과 같은 날 연준 결정)",
+     "url": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "kicker": "증시 · AI 투자 · 수출통제",
+   "path": [
+    "엔비디아 논란",
+    "기술주",
+    "대만 증시"
+   ],
+   "title": "엔비디아 분기보고서 지연에 기술주 매도가 이어졌다",
+   "body": "블룸버그는 엔비디아를 둘러싼 우려가 AI 거래를 압박하며 월요일 증시가 약세로 출발했고 나스닥 100이 내렸다고 전했다. 마켓워치는 엔비디아가 분기보고서 제출 시한을 넘겼고 연장된 마감일이 수요일이라고 전했다. 블룸버그는 황 CEO가 목요일 하원 정보위원회의 비공개 세션에 출석하러 워싱턴으로 돌아간다고 전했다. 연합뉴스는 대만 주요 지수가 엔비디아발 악재에 7일 5% 급락했다고 전했고, CNBC는 밴스 부통령이 청문회를 계기로 의회가 수출통제를 강화해야 한다고 말했다고 전했다.",
+   "why": "AI 기업의 회계·지배구조 의문이 주가를 넘어 반도체 공급망 국가의 증시와 수출통제 논의로 번지고 있다. 월요일 종가는 S&P 500 7,222.54(전일 7,297.07), 나스닥 23,826.04(24,186.78), 다우 50,420.61(50,760.79), 러셀 2000 2,725.26(2,772.91)이다. 공포 지수(VIX)는 23.26(21.67)이다.",
+   "nums": [
+    "S&P 500",
+    "나스닥",
+    "다우",
+    "러셀 2000",
+    "공포 지수(VIX)"
+   ],
+   "src": [
+    {
+     "name": "블룸버그(나스닥 100, 엔비디아 주도 기술주 매도에 하락)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-businessweek-daily-12-7-2026-video"
+    },
+    {
+     "name": "마켓워치(엔비디아 10-Q 지연으로 투자자 의문)",
+     "url": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories"
+    },
+    {
+     "name": "블룸버그(황 CEO 목요일 워싱턴 복귀)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-07/huang-to-go-back-to-washington-as-crisis-worsens-video"
+    },
+    {
+     "name": "연합뉴스(대만 증시 5% 급락)",
+     "url": "https://www.yna.co.kr/view/AKR20261207119000089"
+    },
+    {
+     "name": "CNBC(밴스, 수출통제 강화 필요)",
+     "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
+    }
+   ]
+  },
+  {
+   "kicker": "신용 · AI 부채 · 채권",
+   "path": [
+    "AI 차입",
+    "회사채 공급",
+    "국가 조달비용"
+   ],
+   "title": "BIS \"AI 차입 붐이 부채 많은 나라의 조달비용을 압박할 수 있다\"",
+   "body": "블룸버그는 국제결제은행(BIS)이 급성장하는 AI 기업과 정부가 자금을 두고 경쟁하면서 일부 주요국이 수십 년 만에 가장 높은 부채 상환 비용에 직면할 수 있다고 경고했다고 전했다. FT는 BIS가 국채 금리의 상승폭은 작고 '단기'에 그쳤지만 앞으로 채권 발행이 더 늘 것이라고 봤다고 전했다. 블룸버그는 AI 투자 자금 조달로 미국 채권시장에서 모기지 채권을 넘어선 회사채의 위상이 40년 만에 뒤집혔다고 전했다.",
+   "why": "AI 투자 자금이 회사채로 몰리면 같은 돈을 놓고 정부 채권·모기지 채권과 경쟁하게 된다는 경로다. 하이일드 스프레드는 3.55%포인트(전일 3.48), 투자등급 스프레드는 0.94%포인트(0.93)로 12월 4일 기준이다. 30년 모기지 금리는 7.21%다.",
+   "nums": [
+    "하이일드 스프레드",
+    "투자등급 스프레드",
+    "30년 모기지",
+    "미국 10년",
+    "미국 30년"
+   ],
+   "src": [
+    {
+     "name": "블룸버그(BIS, AI 차입 붐이 부채 많은 나라 압박 경고)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-borrowing-boom-risks-squeezing-debt-laden-nations-bis-warns"
+    },
+    {
+     "name": "FT(BIS, AI 부채가 취약한 정부 차입자를 밀어낼 수 있다)",
+     "url": "https://www.ft.com/content/c68998ea-adac-4f47-9fc3-a1593f0778af?syn-25a6b1a6=1"
+    },
+    {
+     "name": "블룸버그(AI 부채 폭증이 40년 채권시장 관행을 뒤집다)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-debt-binge-is-upending-a-40-year-norm-in-the-us-bond-market"
+    }
+   ]
+  }
+ ],
+ "geo": {
+  "lead": "미국의 이란 해상 봉쇄 속에 걸프 해역 유조선 피격이 이어졌다. 브렌트유는 89.60달러(전일 91.63), WTI는 81.34달러(83.15)다.",
+  "nums": [
+   "브렌트유",
+   "WTI 유가",
+   "천연가스",
+   "금",
+   "구리"
+  ],
+  "items": [
+   {
+    "title": "미군이 봉쇄를 뚫으려던 LPG 유조선을 오만만에서 무력화했다",
+    "body": "오일프라이스는 미 중부사령부가 일요일 오만만에서 이란 봉쇄를 시도한 액화석유가스 유조선을 정밀 무기로 타격해 운항 불능으로 만들었다고 전했다. 블룸버그는 주말 사이 이란산 LPG와 연관된 미국 제재 대상 유조선 두 척이 공격받았다고 전했다.",
+    "tag": "유가·해운",
+    "by": "오일프라이스",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Strikes-Tanker-Trying-to-Breach-Blockade-Against-Iran.html"
+   },
+   {
+    "title": "이란의 푸자이라 공격이 원유 물동량에 새 걸림돌이 됐다",
+    "body": "블룸버그는 주말 공격이 선주들을 불안하게 할 수 있지만 업계가 전시 우회로를 찾아 왔다고 전했다.",
+    "tag": "유가·해운",
+    "by": "블룸버그",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/iranian-attacks-on-ship-transfer-hub-fujairah-are-a-new-hurdle-for-oil-flows"
+   },
+   {
+    "title": "OPEC 원유 생산이 사우디 차질로 전시 최고치에서 줄었다",
+    "body": "블룸버그 조사에 따르면 OPEC 산유량은 걸프 지역 적대 행위가 이어지는 가운데 사우디 생산이 줄면서 지난달 전시 최고치에서 감소했다.",
+    "tag": "유가",
+    "by": "블룸버그",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/opec-s-crude-production-slipped-on-saudi-setback-survey-shows"
+   },
+   {
+    "title": "러시아 주유소 체인이 또 전국 휘발유 판매를 제한했다",
+    "body": "블룸버그는 우크라이나의 공격으로 최근 몇 주간 러시아 연료 생산이 줄면서 대형 주유소 체인이 전국에서 휘발유 판매를 제한했다고 전했다.",
+    "tag": "유가·정유",
+    "by": "블룸버그",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/another-russian-fuel-retailer-imposes-nationwide-gasoline-curbs"
+   },
+   {
+    "title": "유럽 가스가 10월 이후 처음 메가와트시당 80유로 아래로 내렸다",
+    "body": "오일프라이스는 미국산 LNG가 아시아 대신 유럽으로 향하면서 TTF 선물이 내렸지만 유럽은 10년 만에 가장 낮은 가스 재고로 겨울을 맞는다고 전했다.",
+    "tag": "천연가스",
+    "by": "오일프라이스",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Falls-Below-80-for-First-Time-Since-October.html"
+   },
+   {
+    "title": "대만이 첨단 반도체 수출통제 확대를 추진한다",
+    "body": "연합뉴스는 TSMC 본사가 있는 대만이 첨단 반도체 수출통제를 확대하며 미국의 대중국 규제에 공조한다고 전했다.",
+    "tag": "수출통제",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261207118400009"
+   }
+  ]
+ },
+ "korea": {
+  "lead": "7일 코스피는 0.34% 내린 5,223.94, 코스닥은 707.27로 마감했고 원/달러는 1,312.55원이다. 한국경제연구원은 반도체를 빼면 내년 성장률이 1.6%에 그친다고 봤다.",
+  "nums": [
+   "코스피",
+   "코스닥",
+   "원/달러",
+   "엔/달러"
+  ],
+  "items": [
+   {
+    "title": "원/달러가 장중 2년 2개월 만의 최저로 내렸다",
+    "body": "연합뉴스는 미국 고용지표가 예상을 밑돌고 미 기준금리 결정을 앞둔 7일 원/달러 환율이 하락해 장중 1,314.4원까지 내렸다고 전했다. 바클레이즈는 기업의 달러 매도로 원화 강세가 이어져 내년 말 1,230원이 되리라 본다고 연합뉴스가 전했다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261207127400002"
+   },
+   {
+    "title": "증시 부진에 국고채 3년물이 연 3.704%로 내렸다",
+    "body": "연합뉴스는 국내 증시 약세 속에 7일 국고채 금리가 일제히 하락했고 3년물이 연 3.704%였다고 전했다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261207137151008"
+   },
+   {
+    "title": "코스피 0.3% 하락…외국인이 5,946억 원 순매도했다",
+    "body": "연합뉴스는 코스피가 등락을 거듭하다 5,200대에서 약보합으로 마감했다고 전했다. 수집한 투자자별 매매동향(네이버 증권)에는 7일 코스피에서 외국인이 5,946억 원, 기관이 3,034억 원 순매도한 것으로 나온다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261207119351008"
+   },
+   {
+    "title": "10대 그룹 9곳이 올해 회사채를 순상환했다",
+    "body": "연합뉴스는 10대 그룹사가 올해 약 16조 원의 회사채를 순상환했고 금리 상승으로 조달 부담이 커졌다고 전했다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261207083700008"
+   },
+   {
+    "title": "한경연 \"반도체 빼면 내년 성장률 1.6%\"",
+    "body": "매일경제는 한국경제연구원이 반도체 호황으로 한국 경제가 내년 3.9% 성장하지만 반도체를 빼면 1.6%에 그친다고 전망했고, 역대 최대 경상수지 흑자 전망에도 고용·내수 회복은 더디다고 전했다.",
+    "by": "매일경제",
+    "url": "https://www.mk.co.kr/news/economy/12228366"
+   },
+   {
+    "title": "증시 급락에 자산운용사 순이익이 94% 줄었다",
+    "body": "매일경제는 주식시장 급락으로 투자손실이 나고 운용보수가 줄면서 국내 자산운용사 당기순이익이 94% 급감했다고 전했다.",
+    "by": "매일경제",
+    "url": "https://www.mk.co.kr/news/stock/12228105"
+   }
+  ]
+ },
+ "decisions": [
+  {
+   "who": "미 재무부",
+   "title": "제재 현대화 조치 4차 발표",
+   "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4356732"
+  },
+  {
+   "who": "연방관보",
+   "title": "대통령 포고에 따른 관세에 관한 미국 관세율표 정정 공고",
+   "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed"
+  },
+  {
+   "who": "연방관보",
+   "title": "러시아 노드윈드항공에 대한 수출 특권 거부 명령 갱신",
+   "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24774/nordwind-airlines-leningradskaya-str-building-25-office-2728-khimki-city-141402-russia-order"
+  },
+  {
+   "who": "영란은행",
+   "title": "FCA와 영란은행, 토큰화를 통한 영국 도매시장 전환 로드맵 제시",
+   "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation"
+  },
+  {
+   "who": "EU 집행위",
+   "title": "새 EU 합병 지침 채택",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2673"
+  }
+ ],
+ "watch": [
+  "수요일 연준 금리 결정",
+  "엔비디아 분기보고서 제출 마감(수요일)",
+  "황 CEO 하원 정보위 비공개 출석(목요일)",
+  "미 정부 예산 시한(11일)",
+  "호르무즈·오만만 유조선 피격과 유가",
+  "호주·뉴질랜드 중앙은행 결정"
+ ]
+}
