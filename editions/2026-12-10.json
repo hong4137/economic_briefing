@@ -1,0 +1,283 @@
+{
+ "date": "2026-12-10",
+ "date_label": "2026년 12월 10일 목요일",
+ "basis": "미국장 12월 9일(수) 마감 기준 · 수집 자료 12월 10일 06시 기준",
+ "stamp": {
+  "day": "12.10",
+  "sub": "木 · 아침판"
+ },
+ "verdict": "연준 인상·내년 추가 시사에도 10년물은 내렸다",
+ "verdict_sub": "연준은 수요일 기준금리를 0.25%포인트 올려 4.00~4.25%로 정했고, 내년에도 두세 차례 더 올릴 수 있다는 위원 전망을 내놨다. 그 속에서 미 10년물은 4.937%(전일 5.004%)로 내렸고, S&P 500은 7,258.07, 나스닥은 24,063.38로 거의 제자리였다. 브렌트유는 90.07달러, 코스피는 5,260.88로 1.27% 내렸다.",
+ "chain": [
+  "연준 4.00~4.25%로 인상 · 내년 추가 인상 시사",
+  "미 10년물 4.937% · 30년물 5.312%",
+  "기존주택 판매 급감 · 30년 모기지 7.21%",
+  "엔비디아 수사 · 나스닥 24,063.38",
+  "브렌트유 90.07달러 · 호르무즈 통과 물량",
+  "코스피 5,260.88 · 원/달러 1,317.76원"
+ ],
+ "top": [
+  {
+   "kicker": "미국 · 연준 · 금리",
+   "path": [
+    "연준 인상",
+    "내년 추가 인상",
+    "장기금리·주택"
+   ],
+   "title": "연준 0.25%포인트 인상…내년 2~3차례 추가 인상 시사",
+   "body": "연합뉴스·조선비즈는 연준이 9일 FOMC에서 기준금리를 3.75~4.00%에서 4.00~4.25%로 0.25%포인트 올렸고, 위원 전원 일치였다고 전했다. 매일경제는 위원 18명 중 17명이 내년 두세 차례 인상을 점쳤고 내년 근원 PCE 물가 전망이 2.5%에서 2.7%로 올랐다고 전했다. 블룸버그는 이번 결정이 내년 50bp 추가 인상 전망을 담았고, 워시 체제에서 선제 안내가 줄었다고 전했다. 워시 의장은 인플레이션이 여전히 높다고 말했고 금리 인상이 늦었다는 지적에는 뒤처지지 않았다고 답했다고 보도됐다.",
+   "why": "결정은 돈값이 더 오래 높게 유지될 수 있다는 신호로 주택·신용에 닿는다. 수요일 미 10년물은 4.937%(전일 5.004%), 30년물은 5.312%(5.367%), 2년물은 4.83%(12월 8일 기준, 전일 4.79%)다. 30년 모기지는 7.21%(12월 3일 기준)다. CNBC는 11월 기존주택 판매가 15% 가까이 줄었다고, FT는 연율 기준 2010년 이후 최저라고 전했다. 하이일드 스프레드는 3.60(3.63)이다.",
+   "nums": [
+    "미국 10년",
+    "미국 30년",
+    "미국 2년",
+    "30년 모기지",
+    "하이일드 스프레드"
+   ],
+   "src": [
+    {
+     "name": "연준(FOMC 성명)",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+     "name": "연합뉴스(연준, 금리 올려 물가전쟁 고삐…내년 2차례 더 시사)",
+     "url": "https://www.yna.co.kr/view/AKR20261210008751072"
+    },
+    {
+     "name": "매일경제(연준, 금리인상 재개…내년에도 2번 더)",
+     "url": "https://www.mk.co.kr/news/economy/12230463"
+    },
+    {
+     "name": "블룸버그(연준 25bp 인상, 내년 50bp 더 예상)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-benchmark-rate-25-basis-points-predicts-another-50-in-2027"
+    },
+    {
+     "name": "FT(연준, 만장일치 인상·내년 추가 인상 전망)",
+     "url": "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d"
+    },
+    {
+     "name": "CNBC(11월 기존주택 판매 15% 가까이 급감)",
+     "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html"
+    }
+   ]
+  },
+  {
+   "kicker": "증시 · AI 투자 · 수출통제",
+   "path": [
+    "칩 밀반출 기소",
+    "의회 청문",
+    "AI 투자 심리"
+   ],
+   "title": "엔비디아 칩 밀반출 기소 파장…AI 투자 심리 흔들",
+   "body": "WSJ·BBC는 미 법무부가 엔비디아 칩을 중국으로 빼돌린 혐의로 중국 임원 등을 기소했고, 메가스피드는 해당 임원에게 권한을 준 적이 없다고 부인했다고 전했다. 연합뉴스는 루비오 국무장관이 반도체 유출·수출통제 위반을 철저히 조사하겠다고 말했다고 전했다. CNBC는 황 CEO가 목요일 하원 정보위원회에 비공개로 출석한다고 전했고, WSJ는 투자자들이 AI 대표주에서 빠져나가며 매도세가 커지고 있다고 전했다. FT는 아폴로의 로언이 엔비디아 혼란이 AI 투자 호황을 해칠 수 있다고 경고했다고 전했다.",
+   "why": "수출통제 수사와 의회 청문, 지연된 분기보고서가 겹치면서 AI 설비 투자 자금 조달의 신뢰가 가격에 얹힌다. 수요일 종가는 S&P 500 7,258.07(전일 7,257.08), 나스닥 24,063.38(24,026.11), 다우 50,735.17(50,738.80), 러셀 2000 2,734.85(2,716.49)였다. 공포 지수(VIX)는 20.81(21.83)이다. 엔비디아의 분기보고서 제출 여부는 수집 자료에서 확인되지 않았다.",
+   "nums": [
+    "S&P 500",
+    "나스닥",
+    "다우",
+    "러셀 2000",
+    "공포 지수(VIX)"
+   ],
+   "src": [
+    {
+     "name": "WSJ(메가스피드, 중국 임원에 칩 반출 권한 준 적 없다)",
+     "url": "https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=rss_worldnews"
+    },
+    {
+     "name": "BBC(메가스피드, 기소된 인물과 연관 부인)",
+     "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "연합뉴스(루비오, 반도체 유출·수출통제 위반 철저 조사)",
+     "url": "https://www.yna.co.kr/view/AKR20261210004800071"
+    },
+    {
+     "name": "CNBC(황 CEO, 하원 정보위 비공개 출석)",
+     "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html"
+    },
+    {
+     "name": "WSJ(투자자들, AI 대표주 매도 확대)",
+     "url": "https://www.wsj.com/business/investors-are-fleeing-the-hottest-ai-stocksand-the-selloff-is-getting-worse-6ca1a19f?mod=rss_markets_main"
+    }
+   ]
+  },
+  {
+   "kicker": "에너지 · 제재 · 해운",
+   "path": [
+    "이란 봉쇄",
+    "호르무즈 통과 물량",
+    "유가"
+   ],
+   "title": "미국, 호르무즈 통과 원유 늘리라 요청…브렌트 90.07달러",
+   "body": "FT는 미국 당국이 업체와 선주에게 이란의 공격에도 호르무즈 해협을 통해 더 많은 원유를 보내라고 요청했다고 전했다. 블룸버그는 루비오 국무장관이 군사 작전 재개 대신 이란에 대한 경제 압박을 가까운 장래에 이어 가겠다고 말했다고 전했다. FT·가디언 등은 이란이 연료 절약을 위해 공공 휴무에 들어갔다고 전했고, 블룸버그는 12월 21일까지 휴무 연장이 검토된다고 전했다. 골드만삭스는 11월 걸프 원유 수출이 2025년 일평균의 88%까지 회복됐다고 봤다.",
+   "why": "봉쇄와 선박 피격이 이어져도 걸프 물량이 얼마나 회복되느냐가 유가를 가른다. 수요일 브렌트유는 90.07달러(전일 90.75), WTI는 82.25달러(82.29), 천연가스는 3.70달러(3.61)였다. 골드만은 시각 재고가 낮아 유가가 크게 급락하진 않을 것으로 봤고, 모건스탠리는 2027년 공급 과잉 전망에 내년 1분기 브렌트 전망을 100달러에서 95달러로 낮췄다.",
+   "nums": [
+    "브렌트유",
+    "WTI 유가",
+    "천연가스",
+    "금",
+    "구리"
+   ],
+   "src": [
+    {
+     "name": "FT(미국, 호르무즈 통과 원유 늘리라 업체·선주에 요청)",
+     "url": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1"
+    },
+    {
+     "name": "블룸버그(루비오, 이란 경제 압박 당분간 유지)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/us-iran-status-quo-will-continue-for-now-rubio-says"
+    },
+    {
+     "name": "블룸버그(이란, 연료 절약 휴무 12월 21일까지 연장 검토)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/iran-may-extend-office-closures-until-dec-21-to-conserve-energy"
+    },
+    {
+     "name": "FT(이란, 연료 절약 공공 휴무)",
+     "url": "https://www.ft.com/content/6c151e05-38f5-4273-9c49-e893ac92254e"
+    },
+    {
+     "name": "오일프라이스(골드만, 걸프 원유 수출 회복 전망)",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Recovering-Despite-Tanker-Attacks.html"
+    }
+   ]
+  }
+ ],
+ "geo": {
+  "lead": "미국은 이란에 군사 작전 대신 경제 압박을 이어 가고, 이란은 연료 부족에 정부 휴무까지 들어갔다. 브렌트유는 90.07달러(전일 90.75), WTI는 82.25달러(82.29)다.",
+  "nums": [
+   "브렌트유",
+   "WTI 유가",
+   "천연가스",
+   "금",
+   "구리"
+  ],
+  "items": [
+   {
+    "title": "이란, 연료 절약 위해 공공 휴무령",
+    "body": "FT는 미국의 전쟁과 봉쇄가 가스·의약품 부족을 키운 가운데 이란이 연료를 아끼려 공공 휴무를 선포했다고 전했다. 블룸버그는 지방 단체장이 관공서·학교 휴무를 12월 21일까지 이어갈 수 있게 했다고 전했다.",
+    "tag": "유가·에너지",
+    "by": "FT",
+    "url": "https://www.ft.com/content/6c151e05-38f5-4273-9c49-e893ac92254e"
+   },
+   {
+    "title": "골드만 \"걸프 원유 수출, 11월 2025년 평균의 88%\"",
+    "body": "오일프라이스는 골드만삭스가 걸프 해운업체들이 유조선 공격에 적응했다고 보고, 시각 재고가 매우 낮아 원유가가 크게 급락하진 않을 것으로 봤다고 전했다.",
+    "tag": "유가·해운",
+    "by": "오일프라이스",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Recovering-Despite-Tanker-Attacks.html"
+   },
+   {
+    "title": "모건스탠리, 내년 1분기 브렌트 전망 95달러로 하향",
+    "body": "오일프라이스는 모건스탠리가 2027년 하루 280만 배럴 공급 과잉 가능성을 들어 내년 1분기 브렌트 전망을 100달러에서 95달러로 낮췄다고 전했다.",
+    "tag": "유가",
+    "by": "오일프라이스",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Morgan-Stanley-Cuts-Oil-Price-Forecast-as-2027-Supply-Glut-Looms.html"
+   },
+   {
+    "title": "EU, 중국발 수입 겨냥 무역방어 '킬 스위치' 공개",
+    "body": "가디언은 유럽연합 집행위가 무역전쟁에 대비해 시장 접근을 제한하는 '킬 스위치' 등 신속 대응 수단을 공개했다고 전했다. WSJ는 관세와 무역 장벽을 신속히 부과할 수 있게 하는 규칙이라고 전했다.",
+    "tag": "관세·수출통제",
+    "by": "가디언",
+    "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch"
+   },
+   {
+    "title": "캐나다 중앙은행, 기준금리 2.75%로 인상",
+    "body": "조선비즈는 캐나다 중앙은행이 기준금리를 2.5%에서 2.75%로 0.25%포인트 올려 10월에 이어 두 번 연속 인상했다고 전했다. 10월 소비자물가 상승률은 3.1%다.",
+    "tag": "금리·환율",
+    "by": "조선비즈",
+    "url": "https://biz.chosun.com/international/international_economy/2026/12/10/7TXOUNWZGFFJ7FN6ZRIEAU7AXY/"
+   }
+  ]
+ },
+ "korea": {
+  "lead": "9일 코스피는 5,260.88로 1.27% 내렸고, 한국은행은 3분기 명목 GDP가 1년 전보다 29.7% 늘었지만 민간 소비는 줄었다고 발표했다. 원/달러는 1,317.76원이다.",
+  "nums": [
+   "코스피",
+   "코스닥",
+   "원/달러",
+   "엔/달러"
+  ],
+  "items": [
+   {
+    "title": "코스피 1.27% 내려…외국인 9,306억 원 순매도",
+    "body": "연합뉴스는 코스피가 FOMC와 선물·옵션 만기가 겹친 '슈퍼 목요일'을 앞두고 5,260.88로 마감했다고 전했다. 수집한 투자자별 매매동향(네이버 증권)에는 9일 코스피에서 외국인이 9,306억 원 순매도, 개인이 3,409억 원 순매수, 기관이 3,592억 원 순매도한 것으로 나온다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261209133700008"
+   },
+   {
+    "title": "3분기 명목 GDP 29.7%↑…47년 만에 최대 증가",
+    "body": "매일경제는 한국은행 발표를 인용해 반도체 호황으로 3분기 명목 GDP가 1년 전보다 29.7% 늘었지만 민간 소비는 0.2% 줄었고 총저축률은 47.4%로 역대 최고라고 전했다. 실질 GDP는 전기 대비 1.1% 성장했다.",
+    "by": "매일경제",
+    "url": "https://www.mk.co.kr/news/economy/12229524"
+   },
+   {
+    "title": "가계 순저축률 10.3%…4년 6개월 만에 최고",
+    "body": "조선비즈는 3분기 가계 순저축률이 10.3%로 직전 분기보다 0.6%포인트 올랐고, 민간 소비가 직전 분기보다 0.2% 줄어 감소 폭이 4년 6개월 만에 가장 컸다고 전했다.",
+    "by": "조선비즈",
+    "url": "https://biz.chosun.com/policy/policy_sub/2026/12/09/7FKI622JYJEUXDPXSRMAQZ2KLQ/"
+   },
+   {
+    "title": "국고채 금리 일제히 하락…3년물 연 3.640%",
+    "body": "연합뉴스는 9일 국고채 금리가 모든 구간에서 내렸고 3년물이 연 3.640%였다고 전했다. 다른 기사에서는 FOMC 대기 속에 한은 직접 매입 등이 영향을 줬다고 전했다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261209151500008"
+   },
+   {
+    "title": "정부, 한국 경유 우회수출 집중 단속 방안 발표",
+    "body": "조선비즈는 정부가 9일 대외경제장관회의에서 다른 나라 상품이 한국산으로 둔갑해 제3국으로 수출되는 경우를 집중 단속하겠다는 방안을 발표했다고 전했다. 미국 백악관이 8월 한국 등을 '그림자 환적 국가'로 지목한 지 4개월 만이다.",
+    "by": "조선비즈",
+    "url": "https://biz.chosun.com/policy/policy_sub/2026/12/09/TXGXABC4MVHIFN7OHVMLULBC7Q/"
+   },
+   {
+    "title": "서울 금천구 전세가율 64.5%…86개월 만에 최고",
+    "body": "조선비즈는 KB부동산 자료로 지난달 서울 금천구 아파트 전세가율이 64.5%로 2019년 9월 이후 가장 높았고, 서울 평균은 50.4%라고 전했다. 서울 전역이 토지거래허가구역이라 전세 매물이 줄었다는 설명이다.",
+    "by": "조선비즈",
+    "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/10/6KUQ7T25TJBO7I6EKMRKYCNTRQ/"
+   }
+  ]
+ },
+ "decisions": [
+  {
+   "who": "연준",
+   "title": "FOMC 성명 발표",
+   "body": "기준금리 인상 결정은 매체 보도를 따랐다. 성명 본문은 수집 자료에 없다.",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "who": "연준",
+   "title": "12월 8~9일 FOMC 경제전망 발표",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+  },
+  {
+   "who": "한국은행",
+   "title": "2026년 3분기 국민소득(잠정)",
+   "body": "실질 GDP는 전기 대비 1.1%, 전년 동기 대비 3.5% 성장했다. 명목 GDP는 전년 동기 대비 29.7% 늘었다.",
+   "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067596&menuNo=201264"
+  },
+  {
+   "who": "미 재무부",
+   "title": "금융안정감독위원회(FSOC) 12월 10일 회의 소집",
+   "body": "베선트 재무장관이 재무부에서 회의를 주재한다.",
+   "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/435c580"
+  },
+  {
+   "who": "미 센서스국",
+   "title": "10월 도매 판매 8,493억 달러, 전월 대비 1.1% 증가",
+   "body": "월말 재고는 1조 245억 달러로 1.0% 늘었다.",
+   "url": "https://www.census.gov/wholesale/index.html"
+  },
+  {
+   "who": "미 에너지정보청",
+   "title": "중동 물량이 우회로를 찾아 세계 원유 재고가 쌓이고 있다고 추정",
+   "url": "https://www.eia.gov/pressroom/releases/press595.php"
+  }
+ ],
+ "watch": [
+  "엔비디아 분기보고서 제출 여부와 황 CEO 하원 정보위 출석(목요일)",
+  "브로드컴 실적 발표",
+  "미 재무부 금융안정감독위원회 회의(12월 10일)",
+  "워시 체제 연준의 내년 금리 경로와 장기금리 반응",
+  "호르무즈 통과 물량과 이란 휴무 연장 여부",
+  "미 정부 셧다운 방지 임시 예산(상원 논의 지연)"
+ ]
+}
