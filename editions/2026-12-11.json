@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-11",
+ "date_label": "2026년 12월 11일 금요일",
+ "basis": "미국장 12월 10일(목) 마감 기준 · 수집 자료 12월 11일 06시 기준",
+ "stamp": {
+  "day": "12.11",
+  "sub": "金 · 아침판"
+ },
+ "verdict": "물가 예상대로, 긴축 우려에 미 증시 3% 급락",
+ "verdict_sub": "11월 미국 소비자물가는 전월 대비 0.1% 내리고 전년 대비 3.7%로 예상에 부합했지만, 연준 추가 인상 기대는 굳어졌다. S&P 500은 7,046.57(전일 7,258.07), 나스닥은 23,334.34(24,063.38), 다우는 49,148.59(50,735.17)로 각각 3% 안팎 내렸고 공포 지수(VIX)는 26.14(20.73)로 뛰었다. 달러 지수는 105.74(104.65)로 올랐고 10년물은 4.929%(4.937%)로 거의 제자리였다.",
+ "chain": [
+  "미 11월 CPI 연 3.7% · 연준 추가 인상 기대",
+  "달러 지수 105.74 · 원/달러 1,328.63원",
+  "미 대형 은행주 약세 · 하이일드 스프레드 3.65",
+  "Nscale 데이터센터 중단 · AI 투자 불안",
+  "S&P 500 7,046.57 · VIX 26.14",
+  "금 3,712.80 · 비트코인 47,212.52"
+ ],
+ "top": [
+  {
+   "kicker": "미국 · 증시 · 금리",
+   "path": [
+    "물가 3.7%",
+    "추가 인상 기대",
+    "주가 급락"
+   ],
+   "title": "뉴욕증시 3% 안팎 급락…추가 긴축·AI 투자 불안 겹쳐",
+   "body": "연합뉴스는 10일 뉴욕증시가 연준의 추가 금리인상 우려와 AI에 대한 불안 속에 일제히 급락했고 다우가 3.1% 내렸다고 전했다. 블룸버그는 끈질긴 물가가 연준의 추가 인상 기대를 굳혔고 AI 자금 조달 우려가 기술 대형주를 눌렀다고 전했다. 블룸버그는 미국 대형 은행주가 약세장 문턱에 섰고, 달러가 20개월 만의 고점까지 올랐다고 전했다.",
+   "why": "물가 둔화가 기대에 못 미친 것이 아니라 '예상대로인데도 인상 경로가 안 바뀐다'는 점이 가격에 얹혔다. 종가는 S&P 500 7,046.57(전일 7,258.07), 나스닥 23,334.34(24,063.38), 다우 49,148.59(50,735.17), 러셀 2000 2,653.03(2,734.86)이고 VIX는 26.14(20.73)다. 미 2년물은 4.78%(12월 9일 기준, 전일 4.83%), 10년물은 4.929%(4.937%)로 장기금리는 크게 움직이지 않았다.",
+   "nums": [
+    "S&P 500",
+    "나스닥",
+    "다우",
+    "러셀 2000",
+    "공포 지수(VIX)",
+    "미국 10년"
+   ],
+   "src": [
+    {
+     "name": "연합뉴스(뉴욕증시, 추가 긴축·AI 투자 불안에 일제히 급락…다우 3.1%↓)",
+     "url": "https://www.yna.co.kr/view/AKR20261211009251072"
+    },
+    {
+     "name": "블룸버그(미국 증시 급락에 대한 월가 반응)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/us-stocks-slide-amid-ai-rate-hike-worries-wall-street-reacts"
+    },
+    {
+     "name": "블룸버그(대형 은행주, 연준 인상 우려에 약세장 문턱)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/big-us-bank-stocks-on-track-for-bear-market-after-cpi-fed-hike"
+    },
+    {
+     "name": "블룸버그(달러, CPI 뒤 20개월 만의 고점)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/dollar-rallies-to-20-month-high-as-cpi-cements-rate-hike-bets"
+    }
+   ]
+  },
+  {
+   "kicker": "미국 · 물가 · 연준",
+   "path": [
+    "휘발유 하락",
+    "근원 2.9%",
+    "인상 논쟁"
+   ],
+   "title": "미 11월 물가 전월 0.1%↓·전년 3.7%…예상 부합, 인상 논쟁 여전",
+   "body": "조선비즈는 노동통계국 발표를 인용해 11월 CPI가 전년 대비 3.7%, 계절조정 전월 대비 0.1% 하락이며 둘 다 시장 전망치에 부합했다고 전했다. 휘발유 급락으로 전월 대비 물가가 5개월 만에 내렸지만 식료품과 주거비 상승은 이어졌고 근원물가는 2.9% 올랐다고 전했다. 블룸버그는 허셋 백악관 NEC 위원장이 이번 CPI가 연준이 금리를 올리기 나쁜 시점임을 보여 준다고 말했다고 전했고, JP모건자산운용의 켈리는 내년 두 차례 인상은 안 된다고 말했다고 전했다. FT는 일부 물가 압력이 번지는 신호가 있다고 전했다.",
+   "why": "물가가 예상에 부합했는데도 시장은 연준의 인상 경로 쪽으로 기울었고, 백악관은 정반대로 읽는다. 이 해석 차이가 달러와 은행주, 주가에 닿았다. 달러 지수는 105.74(전일 104.65), 10년 기대 인플레이션은 2.11%(12월 9일 기준, 2.13%)이고 30년 모기지는 7.23%(7.21%)다.",
+   "nums": [
+    "달러 지수",
+    "10년 기대 인플레이션",
+    "미국 30년",
+    "30년 모기지",
+    "하이일드 스프레드"
+   ],
+   "src": [
+    {
+     "name": "조선비즈(美 11월 소비자물가 전년 比 3.7% 상승… 근원물가도 2.9% 올라)",
+     "url": "https://biz.chosun.com/international/international_economy/2026/12/10/YWARGQTHONE6BMIO6E2FJ5D6M4/"
+    },
+    {
+     "name": "블룸버그(미 소비자물가 0.1% 하락, 근원 둔화)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/us-consumer-prices-fall-0-1-on-cheaper-gas-core-gauge-eases"
+    },
+    {
+     "name": "블룸버그(허셋, 인상하기 나쁜 시점)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-10/cpi-shows-its-a-bad-time-to-lift-rates-hassett-says-video"
+    },
+    {
+     "name": "FT(11월 물가 지표가 연준의 매파적 전환 뒷받침)",
+     "url": "https://www.ft.com/content/98e48b88-f19d-4340-9f0c-9a116022fc14"
+    }
+   ]
+  },
+  {
+   "kicker": "AI 투자 · 신용 · 설비",
+   "path": [
+    "건설 중단",
+    "자금 조달 불안",
+    "기술·산업주"
+   ],
+   "title": "Nscale, 앤스로픽 데이터센터 공사 중단…AI 자금 조달 불안 확산",
+   "body": "가디언은 엔비디아가 투자한 영국 Nscale이 미국 웨스트버지니아의 대형 데이터센터 공사를 일시 중단한다고 밝혔다고 전했다. 블룸버그는 이 업체의 현금난이 깊어지고 있다고 전했고, FT는 이사회가 이 부지 매각을 포함한 자본 조달 방안을 검토 중이라고 전했다. 블룸버그는 캐터필러 주가가 이 소식에 떨어지며 AI 지출 호황의 지속성에 의문이 커졌다고 전했다. 마켓워치는 캐터필러 주가가 6월 고점 대비 50% 내린 상태라고 전했다.",
+   "why": "AI 설비 투자는 주식뿐 아니라 건설·중장비·신용으로 이어지는 자금 흐름이어서 한 곳의 현금난이 산업주와 신용 심리에 번진다. 하이일드 스프레드는 3.65(12월 9일 기준, 전일 3.60), 투자등급 스프레드는 0.95(0.95)다. 앤스로픽 계약이나 Nscale 부채 규모는 수집 자료에서 확인되지 않았다.",
+   "nums": [
+    "하이일드 스프레드",
+    "투자등급 스프레드",
+    "나스닥",
+    "공포 지수(VIX)"
+   ],
+   "src": [
+    {
+     "name": "가디언(Nscale, 앤스로픽 데이터센터 공사 중단)",
+     "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+    },
+    {
+     "name": "블룸버그(Nscale 공사 중단이 AI 거래 우려 재점화)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment"
+    },
+    {
+     "name": "FT(Nscale 이사회, 웨스트버지니아 부지 매각 검토)",
+     "url": "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1"
+    },
+    {
+     "name": "블룸버그(캐터필러, Nscale 중단에 하락)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/caterpillar-shares-drop-as-nscale-pause-raises-ai-trade-fears"
+    },
+    {
+     "name": "마켓워치(캐터필러, AI 압박이 기술주 밖으로)",
+     "url": "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories"
+    }
+   ]
+  }
+ ],
+ "geo": {
+  "lead": "호르무즈 인근에서 유조선들이 접근을 꺼리고 미국은 이란에 대한 경제 압박을 이어 간다. 브렌트유는 89.74달러(전일 89.70), WTI는 81.41달러(82.01)다.",
+  "nums": [
+   "브렌트유",
+   "WTI 유가",
+   "천연가스",
+   "금",
+   "구리"
+  ],
+  "items": [
+   {
+    "title": "호르무즈 인근 유조선 접근 꺼린다",
+    "body": "블룸버그는 호르무즈 해협 바깥에서 화물을 싣기로 한 유조선들이 선박 공격 증가에 접근을 피하고 있다고 전했다. 오일프라이스는 최소 여섯 척이 오만·UAE 해역 밖에서 대기하고 있다고 전했다.",
+    "tag": "유가·해운",
+    "by": "블룸버그",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz"
+   },
+   {
+    "title": "미 중부사령부 \"이란 원유 수입 350억 달러 잃어\"",
+    "body": "오일프라이스는 쿠퍼 중부사령관이 미 해군 봉쇄로 이란이 350억 달러 넘는 원유 수입을 잃었다고 말했다고 전했다. 이란이 일부 원유를 계속 팔고 있어 주장에 의문이 있다는 점도 함께 전했다.",
+    "tag": "유가·제재",
+    "by": "오일프라이스",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Claims-Iran-Has-Lost-35-Billion-in-Oil-Revenue.html"
+   },
+   {
+    "title": "카타르, 2027년 54억 달러 재정적자 예상",
+    "body": "알자지라는 카타르가 중동 분쟁과 호르무즈 봉쇄로 2027년 54억 달러 예산 적자를 예상한다고 전했다.",
+    "tag": "유가·해운",
+    "by": "알자지라",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/qatar-forecasts-5-4bn-budget-deficit-as-iran-war-hits-revenue?traffic_source=rss"
+   },
+   {
+    "title": "엔비디아, 해외 고객에 칩 소유권 쥐고 통제 추진",
+    "body": "FT는 엔비디아가 밀반출을 막기 위해 해외 고객에게 칩을 빌려주는 방식을 제안했다고 전했고, 연합뉴스는 해외 데이터센터로 넘어간 칩의 소유권을 갖고 통제하는 쪽으로 공급을 개편한다고 전했다. 황 CEO는 목요일 하원 정보위에 다시 출석했다.",
+    "tag": "수출통제",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261211006900091"
+   },
+   {
+    "title": "미 임시예산, 이란전 예산 갈등 속 처리 선회",
+    "body": "연합뉴스는 이란전 예산 갈등으로 막혔던 미 의회가 셧다운 방지용 임시예산 처리로 선회했다고 전했다. 블룸버그는 상원이 이란전 자금 분쟁을 접으면서 셧다운 가능성이 줄었다고 전했다.",
+    "tag": "방산·재정",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261211001400071"
+   }
+  ]
+ },
+ "korea": {
+  "lead": "10일 코스피는 5,351.09로 1.71% 올랐고 한국은행은 충남 20대 인구 유출을 짚었다. 금융당국은 고가주택 대출 위험가중치를 최대 4배로 높인다. 원/달러는 1,328.63원이다.",
+  "nums": [
+   "코스피",
+   "코스닥",
+   "원/달러",
+   "엔/달러"
+  ],
+  "items": [
+   {
+    "title": "코스피 1.7% 올라 5,351 마감",
+    "body": "연합뉴스는 10일 코스피가 미국 반도체주 강세에 5,351.09로 90.21포인트 올라 마감했다고 전했다. 수집한 매매동향에는 외국인이 5,429억 원 순매도, 개인이 5,682억 원 순매도, 기관이 1,575억 원 순매수로 나온다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261210149451008"
+   },
+   {
+    "title": "11월 가계대출 5.8조 늘어…주담대 증가폭 확대",
+    "body": "연합뉴스는 지난달 금융권 가계대출이 5조8천억 원 늘어 두 달 연속 6조 원 안팎의 증가세를 이어갔다고 전했다. 조선비즈는 올해 가계대출 누적이 48조 원을 넘었다고 전했다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261210091900002"
+   },
+   {
+    "title": "고가주택·고액 주담대 위험가중치 최대 4배",
+    "body": "조선비즈는 금융위원회가 가계부채 점검회의에서 고액·고DSR, 고가·고LTV, 3주택 이상 주담대를 나눠 위험가중치를 차등 적용하기로 했다고 전했다. 대출 4억 원 초과·DSR 35% 초과 주담대는 3배를 적용한다. 지방 주담대에는 현행 2단계 스트레스 DSR을 유지한다.",
+    "by": "조선비즈",
+    "url": "https://biz.chosun.com/stock/finance/2026/12/10/SPNVVJVTE5EAPKG6NZQPMVQR2I/"
+   },
+   {
+    "title": "국고채 금리 대체로 상승…3년물 3.628%",
+    "body": "연합뉴스는 10일 국고채 금리가 FOMC 결과와 코스피 상승을 소화하며 대체로 올랐고 3년물은 연 3.628%였다고 전했다. 서울경제는 장중 일부 구간에서 금리가 역전됐다고 전했다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261210165651008"
+   },
+   {
+    "title": "이 대통령 \"한국 증시 여전히 저평가\"",
+    "body": "매일경제는 이재명 대통령이 코스피가 예상보다 빠르게 올라 불안했다면서도 한국 증시가 여전히 저평가돼 있다고 말했다고 전했다.",
+    "by": "매일경제",
+    "url": "https://www.mk.co.kr/news/economy/12231428"
+   }
+  ]
+ },
+ "decisions": [
+  {
+   "who": "연준",
+   "title": "은행 자본규제 개편 최종안 발표",
+   "body": "관계 기관이 은행 규제자본 체계를 현대화하는 최종 규칙을 냈다. WSJ는 민주당 추천 이사 세 명이 반대했다고 전했다.",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+  },
+  {
+   "who": "통화감독청",
+   "title": "규제자본 체계 현대화 최종 규칙",
+   "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-112.html"
+  },
+  {
+   "who": "연준",
+   "title": "FOMC 성명(12월 9일)",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "who": "미 재무부",
+   "title": "금융안정감독위원회 12월 10일 소집 공지",
+   "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/435c580"
+  },
+  {
+   "who": "FDIC",
+   "title": "어펌 은행 예금보험 신청 승인",
+   "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/435db04"
+  },
+  {
+   "who": "일본은행",
+   "title": "11월 기업물가지수 발표",
+   "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf"
+  }
+ ],
+ "watch": [
+  "일본은행 12월 금리 결정(다음 주)",
+  "연준 이사 쿡 관련 백악관 청문(월요일)",
+  "미 임시예산 상원 처리와 셧다운 여부",
+  "Nscale 부지 매각 등 자금 조달 방안",
+  "호르무즈 통과 유조선 흐름",
+  "11월 가계대출 증가세와 위험가중치 시행"
+ ]
+}
