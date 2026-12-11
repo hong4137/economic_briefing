@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-12",
+ "date_label": "2026년 12월 12일 토요일",
+ "basis": "미국장 12월 11일(금) 마감 기준 · 수집 자료 12월 12일 06시 기준",
+ "stamp": {
+  "day": "12.12",
+  "sub": "土 · 아침판"
+ },
+ "verdict": "이란 긴장 완화에 유가 6% 급락, 코스피 5% 하락",
+ "verdict_sub": "네타냐후 총리 퇴진으로 이란과의 긴장이 누그러질 것이란 기대가 번지며 브렌트유는 84.59달러(전일 90.18)로 8월 이후 가장 낮아졌다. 코스피는 AI 자금 조달 우려와 미국 긴축 우려 속에 5.36% 내린 5,064.32로 마감했고 외국인은 2조 6,647억 원을 순매도했다. 전날 급락한 미국 증시는 나스닥 23,587.96(23,334.34), S&P 500 7,066.17(7,046.57)로 반등했고 다우는 48,993.88(49,148.59)로 내렸다. 공포 지수(VIX)는 23.35(26.23)로 내렸다.",
+ "chain": [
+  "네타냐후 퇴진 · 이란 긴장 완화 기대",
+  "브렌트유 84.59 · WTI 77.00",
+  "연준 이번 주 금리 인상 · 물가 정체 경고",
+  "나스닥 23,587.96 · VIX 23.35",
+  "외국인 코스피 2조 6,647억 순매도 · 코스피 5,064.32",
+  "원/달러 1,324.96 · 국고채 3년 3.555%"
+ ],
+ "top": [
+  {
+   "kicker": "에너지 · 중동 · 유가",
+   "path": [
+    "네타냐후 퇴진",
+    "긴장 완화 기대",
+    "유가 급락"
+   ],
+   "title": "브렌트유 6% 급락…네타냐후 퇴진에 이란 긴장 완화 기대",
+   "body": "FT는 네타냐후 이스라엘 총리가 물러나고 미 하원에 병력 철수 결의안이 나온 뒤 브렌트유가 5% 넘게 떨어져 4개월 만의 저점을 찍었다고 전했다. 연합뉴스는 미국과 이스라엘의 정치적 변화가 이란에 대한 긴장 완화 기대로 이어졌다고 전했고, 오일프라이스는 이번 주 정치 변화가 유가에 전반적으로 하락 요인이었다고 전했다. WSJ는 위험회피 분위기와 연말 거래 한산함도 유가를 눌렀다고 전했다. 국제에너지기구(IEA)는 2027년 공급 과잉 전망을 하루 380만 배럴에서 250만 배럴로 낮췄다.",
+   "why": "중동 위험이 유가를 받치던 구도가 이번 주 정치 변화로 흔들렸다. 브렌트유 84.59달러(전일 90.18), WTI 77.00달러(81.91)로 둘 다 6% 안팎 내렸고, 미국 에너지장관 라이트는 호르무즈를 지나는 선박이 더 늘어야 하며 해협의 기뢰 문제가 '제로'가 아니라고 말했다고 블룸버그가 전했다. 국내에서는 정부가 석유 최고가격을 리터당 60원 내렸다. 천연가스는 4.005달러(3.974)로 올랐다.",
+   "nums": [
+    "브렌트유",
+    "WTI 유가",
+    "천연가스",
+    "원/달러"
+   ],
+   "src": [
+    {
+     "name": "FT(Oil sinks to four-month low on Iran peace hopes)",
+     "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1"
+    },
+    {
+     "name": "연합뉴스(네타냐후 퇴진에 국제유가 6% 안팎 급락…8월 초 이후 최저)",
+     "url": "https://www.yna.co.kr/view/AKR20261212009000072"
+    },
+    {
+     "name": "오일프라이스(Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks)",
+     "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html"
+    },
+    {
+     "name": "오일프라이스(IEA Tempers Forecast of 2027 Oil Glut as Supply Dips)",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Tempers-Forecast-of-2027-Oil-Glut-as-Supply-Dips.html"
+    },
+    {
+     "name": "WSJ(Oil Tumbles Amid Broader Risk-Off Mood, Supply Outlook)",
+     "url": "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main"
+    }
+   ]
+  },
+  {
+   "kicker": "미국 · 증시 · 연준",
+   "path": [
+    "급락 뒤 반발 매수",
+    "금리 인상 여진",
+    "물가 경계"
+   ],
+   "title": "나스닥 1.1% 반등, 다우는 하락…전날 급락 뒤 혼조",
+   "body": "연합뉴스는 11일 뉴욕증시가 전날 급락에 따른 반발 매수세 속에 기술주를 중심으로 반등하며 혼조로 마감했고 나스닥이 1.1% 올랐다고 전했다. 시카고 연은 굴스비 총재는 이번 주 금리 인상을 지지한 이유를 설명하며 물가가 '기껏해야 정체'이고 연준이 인상 시기를 놓쳤을 가능성도 있다고 말했다고 블룸버그가 전했다. CNBC는 굴스비가 서비스 물가와 AI 설비 구축에 얽힌 품목을 우려 대상으로 꼽았다고 전했다. FT는 산타 랠리가 보이지 않는 이유로 AI 불안보다 연준을 지목했다.",
+   "why": "주가 반등은 전날 급락의 반작용이어서 금리 경로가 바뀌었다는 신호는 아니다. 종가는 S&P 500 7,066.17(전일 7,046.57), 나스닥 23,587.96(23,334.34), 다우 48,993.88(49,148.59), 러셀 2000 2,646.16(2,653.03)이다. 미 10년물은 4.883%(4.929%)로 내렸고 달러 지수는 105.49(105.67), 하이일드 스프레드는 3.76(12월 10일 기준, 전일 3.65)으로 벌어졌다. 연준은 연말 자금시장 교란에 대비해 단기 국채(T-bill) 약 100억 달러 매입을 8월 초 이후 처음 재개한다고 밝혔다.",
+   "nums": [
+    "S&P 500",
+    "나스닥",
+    "다우",
+    "러셀 2000",
+    "공포 지수(VIX)",
+    "미국 10년",
+    "하이일드 스프레드"
+   ],
+   "src": [
+    {
+     "name": "연합뉴스(뉴욕증시, 기술주 반발 매수 속 혼조…나스닥 1.1%↑)",
+     "url": "https://www.yna.co.kr/view/AKR20261212009900072"
+    },
+    {
+     "name": "블룸버그(굴스비 \"물가 기껏해야 정체\")",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-11/fed-s-goolsbee-says-inflation-is-at-best-stalled-out-video"
+    },
+    {
+     "name": "CNBC(굴스비, 물가가 나빠지고 있다고 우려)",
+     "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+    },
+    {
+     "name": "FT(Dude, where's my Santa rally?)",
+     "url": "https://www.ft.com/content/37fd131b-aa5e-4ce3-923a-0e01fcc0209d?syn-25a6b1a6=1"
+    },
+    {
+     "name": "블룸버그(연준, 8월 이후 처음 준비금 관리 매입 재개)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/fed-starts-reserve-management-buying-for-first-time-since-august"
+    }
+   ]
+  },
+  {
+   "kicker": "한국 · 증시 · 외환",
+   "path": [
+    "AI 자금 조달 우려",
+    "외국인 순매도",
+    "코스피 급락"
+   ],
+   "title": "코스피 5.36% 급락 5,064…외국인 2.7조 순매도",
+   "body": "연합뉴스는 11일 코스피가 AI 인프라 자금 조달 우려가 다시 부각되며 286.77포인트(5.36%) 내린 5,064.32로 마감했다고 전했고 코스닥도 3%대 내렸다고 전했다. 한국거래소는 장 초반 매도 사이드카를 발동했다고 매일경제가 전했다. 조선비즈는 외국인 매도가 7거래일 연속 이어졌다고 전했다. 수집한 매매동향에는 외국인이 2조 6,647억 원 순매도, 개인이 2조 3,093억 원 순매수, 기관이 5,203억 원 순매도로 나온다.",
+   "why": "미국의 긴축 우려와 AI 투자 불안이 외국인 자금 이탈로 이어지며 원/달러와 채권에도 닿았다. 코스피 5,064.32(전일 5,351.09), 코스닥 707.88(733.78)이고 원/달러는 1,324.96(1,317.10)이다. 연합뉴스는 환율이 한때 1,335원을 넘었다고 전했고, 국고채 3년물은 위험회피 속에 연 3.555%로 내렸다. 반도체 수출은 12월 1~10일 244% 늘었지만 삼성전자·SK하이닉스 시가총액은 장중 100조 원 넘게 줄었다고 매일경제가 전했다.",
+   "nums": [
+    "코스피",
+    "코스닥",
+    "원/달러",
+    "엔/달러"
+   ],
+   "src": [
+    {
+     "name": "연합뉴스('검은 금요일'…코스피, AI 자금 조달 우려에 5.36% 급락 5,064)",
+     "url": "https://www.yna.co.kr/view/AKR20261211125051008"
+    },
+    {
+     "name": "조선비즈('AI 부채 공포'에 코스피 5% 급락… 외국인 2.7조 팔아치워)",
+     "url": "https://biz.chosun.com/stock/stock_general/2026/12/12/GU4TKMZWMI3WENZRMI2DQODCMM/"
+    },
+    {
+     "name": "매일경제(AI 투자 불안에 코스피 '와르르')",
+     "url": "https://www.mk.co.kr/news/stock/12232020"
+    },
+    {
+     "name": "연합뉴스(원/달러 환율, 강달러·위험회피에 6.5원↑…한때 1,335원 돌파)",
+     "url": "https://www.yna.co.kr/view/AKR20261211132100002"
+    },
+    {
+     "name": "연합뉴스(국고채 금리 일제히 하락…3년물 연 3.555%)",
+     "url": "https://www.yna.co.kr/view/AKR20261211142400008"
+    }
+   ]
+  }
+ ],
+ "geo": {
+  "lead": "이란 긴장 완화 기대로 유가가 8월 이후 최저로 내렸고, 미국은 호르무즈 통과 선박을 늘리라고 요청한다. 브렌트유는 84.59달러(전일 90.18), WTI는 77.00달러(81.91)다.",
+  "nums": [
+   "브렌트유",
+   "WTI 유가",
+   "천연가스",
+   "금",
+   "구리"
+  ],
+  "items": [
+   {
+    "title": "미 에너지장관 \"호르무즈 통과 선박 더 필요\"",
+    "body": "블룸버그는 라이트 에너지장관이 해협을 지나는 선박이 더 늘어야 하며 기뢰가 '제로'가 아닌 문제라고 말했고 연료 가격이 더 내릴 여지가 있다고 인정했다고 전했다. 중부사령부가 주초 회의에서 요청한 내용을 뒷받침하는 발언이라고도 전했다.",
+    "tag": "유가·해운",
+    "by": "블룸버그",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-11/us-wants-more-ships-going-through-hormuz-wright-says-video"
+   },
+   {
+    "title": "IEA, 2027년 원유 공급 전망 하루 130만 배럴 하향",
+    "body": "CNBC는 IEA가 보안 위험 확대와 OPEC+ 생산 목표 부재를 이유로 2027년 세계 원유 공급 전망을 하루 130만 배럴 낮췄다고 전했다. 오일프라이스는 2027년 공급 과잉 전망이 하루 380만 배럴에서 250만 배럴로 줄었다고 전했다.",
+    "tag": "유가·해운",
+    "by": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html"
+   },
+   {
+    "title": "미 상무부, 양자컴퓨팅·첨단 반도체 일부에 수출허가",
+    "body": "연합뉴스는 로이터 등을 인용해 미 상무부가 양자 컴퓨팅과 첨단 반도체 관련 일부 품목과 기술에 수출허가 요건을 적용한다고 전했다.",
+    "tag": "수출통제",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261212007200071"
+   },
+   {
+    "title": "엔비디아 황 CEO 두고 의회 \"수출통제 준수 우려\"",
+    "body": "CNBC는 하원 정보위원 고트하이머 의원이 엔비디아 칩이 미국 수출통제를 지키는지 우려한다고 말했다고 전했다. 알자지라는 황 CEO가 3시간 가까운 비공개 청문에서 추궁받은 뒤 의원들이 비판했다고 전했다.",
+    "tag": "수출통제",
+    "by": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html"
+   },
+   {
+    "title": "트럼프 \"푸틴, 우크라 휴일 휴전에 동의\"",
+    "body": "블룸버그와 FT, CNBC는 트럼프 대통령이 푸틴 대통령과 통화한 뒤 휴일 기간 우크라이나 휴전에 합의했다고 말했다고 전했다. 푸틴 쪽 확인은 수집 자료에서 확인되지 않았다.",
+    "tag": "방산",
+    "by": "블룸버그",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/trump-says-putin-agrees-to-holiday-ceasefire-in-phone-call"
+   },
+   {
+    "title": "일본, 5년간 방위비 66.3조 엔 배정",
+    "body": "블룸버그는 다카이치 총리가 향후 5년간 방위비로 66.3조 엔(4,110억 달러)을 배정했지만 미국과 정부 내 강경파의 요구에는 못 미친다고 전했다. FT는 중국과의 긴장이 커진 가운데 나온 결정이라고 전했다.",
+    "tag": "방산",
+    "by": "블룸버그",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/japan-s-takaichi-risks-tension-with-us-over-defense-budget-plan"
+   }
+  ]
+ },
+ "korea": {
+  "lead": "11일 코스피는 5.36% 내린 5,064.32로 마감했고 원/달러는 한때 1,335원을 넘었다. 12월 초 수출은 역대 최대였고, 석유 최고가격은 6개월 만에 내렸다.",
+  "nums": [
+   "코스피",
+   "코스닥",
+   "원/달러",
+   "엔/달러"
+  ],
+  "items": [
+   {
+    "title": "12월 초 수출 377억 달러 역대 최대…반도체 244%↑",
+    "body": "연합뉴스는 관세청 집계로 12월 1~10일 수출이 377억 달러로 83.4% 늘어 역대 최대를 기록했고 무역흑자도 역대 최대라고 전했다. 반도체 수출은 1년 전보다 244% 가까이 늘었다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261211047051002"
+   },
+   {
+    "title": "석유 최고가격 60원 인하…휘발유 1,724원",
+    "body": "조선비즈는 정부가 13차 석유 최고가격을 리터당 60원 내려 2주간 적용되는 정유사 공급가격 상한이 휘발유 1,724원, 경유 1,713원, 등유 1,320원이 된다고 전했다. 6월 150원 인하 이후 약 5개월 반 만이다.",
+    "by": "조선비즈",
+    "url": "https://biz.chosun.com/policy/policy_sub/2026/12/11/5GRAIHZUZJCZBBZ4MXOTTE5FF4/"
+   },
+   {
+    "title": "국고채 금리 일제히 하락…3년물 3.555%",
+    "body": "연합뉴스는 11일 국고채 금리가 위험회피 분위기 속에 일제히 내렸고 3년물은 연 3.555%였다고 전했다. AI 투자 불안에 증시가 급락한 영향이라고 전했다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261211142451008"
+   },
+   {
+    "title": "원/달러 6.5원 올라 한때 1,335원 돌파",
+    "body": "연합뉴스는 11일 원/달러 환율이 달러 강세와 외국인의 대규모 증시자금 이탈로 위험선호가 위축되며 한때 1,335원을 넘었다고 전했다. 15시 30분 기준가는 1,327.7원으로 6.5원 올랐다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261211132100002"
+   },
+   {
+    "title": "내년 코스피 목표치 줄줄이 하향",
+    "body": "매일경제는 올해 상반기 9,000선을 넘었던 코스피가 5,000선으로 내려오자 AI 투자 불안과 미국 긴축 우려 속에 증권사들이 내년 목표치를 잇따라 낮추고 있다고 전했다.",
+    "by": "매일경제",
+    "url": "https://www.mk.co.kr/news/stock/12232450"
+   }
+  ]
+ },
+ "decisions": [
+  {
+   "who": "연준",
+   "title": "쿡 이사 연설, 금융안정 분석 개선",
+   "body": "뉴욕경제학회 연설이다. 블룸버그는 쿡 이사가 연준이 5월 21일 금융안정 콘퍼런스를 연다고 밝혔다고 전했다.",
+   "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm"
+  },
+  {
+   "who": "연준",
+   "title": "은행 전직 직원 3명 상대 집행 조치",
+   "body": "BancFirst, 하와이은행, 프로스트은행 전직 직원 각 1명에 대한 조치다.",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
+  },
+  {
+   "who": "미 재무부",
+   "title": "금융안정감독위, 비은행 금융회사 지정 지침·2026 연례 보고서",
+   "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/435d203"
+  },
+  {
+   "who": "통화감독청",
+   "title": "고울드 청장, 금융안정감독위 회의에서 비은행 지정 관련 성명",
+   "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-114.html"
+  },
+  {
+   "who": "SEC",
+   "title": "증권 대차·공매도 포지션 보고 간소화 개정안 제안",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions"
+  },
+  {
+   "who": "FDIC",
+   "title": "감독·정리 기능 통합 조직 개편",
+   "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/435deb6"
+  },
+  {
+   "who": "미 상무부",
+   "title": "시리아 국가군 지위 개정, 수출통제 완화 최종 규칙",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations"
+  },
+  {
+   "who": "WTO",
+   "title": "상품무역 바로미터, 올해 4분기까지 견조한 흐름 예상",
+   "url": "https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm"
+  }
+ ],
+ "watch": [
+  "영란은행·ECB·일본은행 금리 결정(다음 주)",
+  "연준 이사 쿡 관련 백악관 청문(월요일)",
+  "미 임시예산 상원 최종 처리와 셧다운 여부",
+  "호르무즈 통과 유조선 흐름과 유가",
+  "코스피 외국인 순매도 지속 여부",
+  "Nscale 등 AI 데이터센터 자금 조달 방안"
+ ]
+}
