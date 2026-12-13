@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="ko" data-skin="ledger">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>경제 브리핑</title>
+<meta name="description" content="긴축 이어지는 한 주, 호르무즈 유조선 피격 재부각 — 결정·숫자·가격으로 읽는 하루 한 번의 경제 브리핑">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Mono:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root[data-skin="ledger"]{
+  --bg:#eaf0e6; --grid:rgba(38,92,60,.10); --grid2:rgba(38,92,60,.20); --paper:#fdfefb; --ink:#15201a; --body:#27332c; --sub:#5b6b61; --rule:#15201a; --hair:#cfdac9;
+  --accent:#c8102e; --accent2:#0b3d91; --up:#cf1322; --dn:#1257c8; --fl:#7a877e; --upbg:#fdecec; --dnbg:#e9f1fd; --flbg:#eef2ec; --chip:#e3ecdd; --note:#f3f7ef;
+  --mast:#15201a; --mastink:#f3f8ee; --shadow:0 1px 0 rgba(21,32,26,.06),0 18px 34px -24px rgba(21,32,26,.38);
+}
+:root[data-skin="board"]{
+  --bg:#080b0e; --grid:rgba(125,255,182,.05); --grid2:rgba(125,255,182,.09); --paper:#10161b; --ink:#eef5f1; --body:#cfdbd5; --sub:#8a9d95; --rule:#7dffb6; --hair:#243238;
+  --accent:#7dffb6; --accent2:#ffd84a; --up:#ff6b7c; --dn:#5fb0ff; --fl:#8a9d95; --upbg:rgba(255,107,124,.13); --dnbg:rgba(95,176,255,.13); --flbg:rgba(138,157,149,.12); --chip:#1a252a; --note:#141d22;
+  --mast:#000; --mastink:#7dffb6; --shadow:0 0 0 1px rgba(125,255,182,.07),0 20px 40px -24px #000;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--body);font-family:"Noto Sans KR",system-ui,-apple-system,sans-serif;font-size:16.5px;line-height:1.75;word-break:keep-all;overflow-wrap:anywhere;
+  background-image:linear-gradient(var(--grid2) 1px,transparent 1px),linear-gradient(90deg,var(--grid2) 1px,transparent 1px),linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:120px 120px,120px 120px,24px 24px,24px 24px;background-attachment:fixed}
+:root[data-skin="board"] body{background-image:radial-gradient(rgba(125,255,182,.11) 1px,transparent 1.4px),radial-gradient(ellipse at 15% -10%,rgba(125,255,182,.10),transparent 55%),radial-gradient(ellipse at 100% 0,rgba(255,107,124,.07),transparent 50%);background-size:9px 9px,100% 100%,100% 100%}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.mono,.pt td,.pt thead th,.key .kv,.key .kd,.mini,.tape,.basis,.kick,.who,.nav a i,.stamp b{font-family:"IBM Plex Mono","Noto Sans KR",monospace;font-variant-numeric:tabular-nums}
+.up{color:var(--up)} .dn{color:var(--dn)} .fl{color:var(--fl)}
+
+/* 제호 */
+.mast{background:var(--mast);color:var(--mastink)}
+.mast .wrap{display:flex;align-items:center;gap:14px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:baseline;gap:12px;text-decoration:none}
+.logo b{font-family:"Black Han Sans","Noto Sans KR";font-weight:400;font-size:28px;letter-spacing:-.5px;line-height:1}
+.logo i{font-style:normal;font-size:11px;letter-spacing:3px;opacity:.7}
+.basis{font-size:12px;opacity:.85;margin-left:auto;text-align:right;line-height:1.5}
+.skin{display:flex;border:1px solid currentColor;border-radius:999px;overflow:hidden;font-size:12px;opacity:.9}
+.skin button{all:unset;cursor:pointer;padding:4px 12px}
+:root[data-skin="ledger"] .skin button[data-s="ledger"],:root[data-skin="board"] .skin button[data-s="board"]{background:var(--mastink);color:var(--mast);font-weight:700}
+
+/* 바로가기 */
+.nav{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:2px solid var(--rule);box-shadow:0 8px 16px -14px rgba(0,0,0,.5)}
+.nav .wrap{display:flex;gap:4px;overflow-x:auto;overscroll-behavior:contain;position:relative;scrollbar-width:none;padding-top:0;padding-bottom:0}
+.nav .wrap::-webkit-scrollbar{display:none}
+.nav a{flex:none;text-decoration:none;font-weight:700;font-size:14.5px;color:var(--ink);padding:12px 12px 10px;border-bottom:3px solid transparent;white-space:nowrap}
+.nav a i{font-style:normal;font-size:11px;color:var(--accent);margin-right:6px}
+.nav a:hover,.nav a.on{border-bottom-color:var(--accent)}
+
+/* 오늘의 판 */
+.hero{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:36px;align-items:end;padding:46px 0 0}
+.lab{display:inline-block;background:var(--accent);color:var(--paper);font-weight:700;font-size:12.5px;letter-spacing:2px;padding:4px 11px}
+:root[data-skin="board"] .lab{color:#000}
+.hero h1{font-family:"Black Han Sans","Noto Sans KR";font-weight:400;color:var(--ink);font-size:clamp(34px,5.4vw,66px);line-height:1.16;letter-spacing:-1.2px;margin:16px 0 16px}
+.hero .sub{font-size:clamp(16px,1.5vw,18.5px);line-height:1.75;color:var(--body);margin:0;max-width:40em}
+.keys{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--paper);border-top:3px solid var(--rule);box-shadow:var(--shadow);position:relative}
+.key{padding:14px 16px 13px;border-bottom:1px solid var(--hair);border-right:1px solid var(--hair)}
+.key:nth-child(2n){border-right:0} .key:nth-last-child(-n+2){border-bottom:0}
+.key .kn{font-size:13px;font-weight:700;color:var(--sub)}
+.key .kv{font-size:27px;font-weight:600;color:var(--ink);letter-spacing:-1px;line-height:1.25}
+.key .kd{font-size:13px;font-weight:600;display:flex;gap:10px;flex-wrap:wrap}
+.key .kd span:last-child{opacity:.8;font-weight:500}
+.stamp{position:absolute;right:-14px;top:-46px;width:92px;height:92px;border:3px double var(--accent);border-radius:50%;color:var(--accent);display:grid;place-items:center;text-align:center;transform:rotate(-10deg);background:var(--bg);line-height:1.1;font-weight:900}
+.stamp small{display:block;font-size:9px;letter-spacing:1px;font-weight:700} .stamp b{display:block;font-size:20px}
+.chain{display:flex;flex-wrap:wrap;margin:30px 0 0;background:var(--paper);border-top:3px solid var(--rule);box-shadow:var(--shadow);counter-reset:c}
+.chain span{flex:1 1 170px;padding:13px 14px 13px 42px;font-weight:700;font-size:15px;line-height:1.45;color:var(--ink);position:relative;border-right:1px solid var(--hair);counter-increment:c}
+.chain span:last-child{border-right:0}
+.chain span::before{content:counter(c);position:absolute;left:12px;top:13px;width:21px;height:21px;border-radius:50%;background:var(--chip);color:var(--ink);font:600 12px/21px "IBM Plex Mono";text-align:center}
+.chain span::after{content:"";position:absolute;right:-7px;top:50%;width:12px;height:12px;background:var(--paper);border-top:1px solid var(--hair);border-right:1px solid var(--hair);transform:translateY(-50%) rotate(45deg);z-index:1}
+.chain span:last-child::after{display:none}
+.chain .c0{background:var(--accent);color:var(--paper)} .chain .c0::before{background:var(--paper);color:var(--accent)} .chain .c0::after{background:var(--accent);border-color:var(--accent)}
+:root[data-skin="board"] .chain .c0{color:#000} :root[data-skin="board"] .chain .c0::before{background:#000}
+.chainlab{font-size:12.5px;color:var(--sub);margin:8px 2px 0}
+
+/* 구획 */
+.sec{margin:64px 0 0}
+.hd{display:flex;align-items:baseline;gap:12px;font-family:"Black Han Sans","Noto Sans KR";font-weight:400;font-size:28px;color:var(--ink);margin:0 0 6px;letter-spacing:-.5px}
+.hd em{font-style:normal;font-family:"IBM Plex Mono";font-size:11px;letter-spacing:2px;color:var(--accent)}
+.hd::after{content:"";flex:1;height:2px;background:var(--rule);transform:translateY(-6px)}
+.hdsub{margin:0 0 18px;color:var(--sub);font-size:14.5px}
+.card{background:var(--paper);border-top:3px solid var(--rule);box-shadow:var(--shadow)}
+
+/* 가격표 */
+.board{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.pg{padding:4px 18px 10px}
+.pg h3{margin:12px 0 2px;font-size:15px;font-weight:900;color:var(--ink);letter-spacing:.5px}
+.pt{width:100%;border-collapse:collapse}
+.pt thead th{font-size:11px;font-weight:500;color:var(--sub);text-align:right;padding:4px 0 6px 8px;border-bottom:1px solid var(--rule)}
+.pt tbody th{text-align:left;font-weight:500;font-size:15px;color:var(--ink);padding:9px 6px 9px 0;white-space:nowrap}
+.pt td{text-align:right;font-size:14.5px;padding:9px 0 9px 8px;white-space:nowrap}
+.pt tr+tr th,.pt tr+tr td{border-top:1px solid var(--hair)}
+.pt td.v{font-weight:600;color:var(--ink);font-size:15.5px}
+.pt td.d span{display:inline-block;min-width:74px;padding:1px 7px;border-radius:4px;font-weight:600}
+.pt td.d.up span{background:var(--upbg)} .pt td.d.dn span{background:var(--dnbg)} .pt td.d.fl span{background:var(--flbg)}
+.pt td.w{font-size:13.5px}
+.col2{display:grid;gap:22px}
+.legend{font-size:13px;color:var(--sub);margin:12px 2px 0}
+
+/* 톱 기사 */
+.tops{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.story{padding:26px 28px 20px;position:relative}
+.story .num{position:absolute;left:28px;top:-3px;background:var(--rule);color:var(--paper);font:600 13px/1 "IBM Plex Mono";padding:7px 9px 8px}
+:root[data-skin="board"] .story .num{color:#000}
+.kick{font-size:12.5px;font-weight:600;letter-spacing:2px;color:var(--accent);margin:14px 0 0}
+.story h2{color:var(--ink);font-size:23px;font-weight:900;line-height:1.42;letter-spacing:-.6px;margin:6px 0 12px}
+.path{display:flex;flex-wrap:wrap;gap:6px 0;margin:0 0 14px;font-size:12.5px;font-weight:700}
+.path span{background:var(--chip);color:var(--ink);padding:3px 10px 3px 17px;clip-path:polygon(0 0,calc(100% - 8px) 0,100% 50%,calc(100% - 8px) 100%,0 100%,8px 50%);margin-right:-2px}
+.path span:first-child{clip-path:polygon(0 0,calc(100% - 8px) 0,100% 50%,calc(100% - 8px) 100%,0 100%);padding-left:10px;background:var(--ink);color:var(--paper)}
+.story p{margin:0 0 14px}
+.why{background:var(--note);border-left:4px solid var(--accent2);padding:12px 16px 13px;font-size:15.5px}
+.why b{display:block;font-size:12px;letter-spacing:1.5px;color:var(--accent2);margin-bottom:3px}
+.minis{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.mini{font-size:12.5px;border:1px solid var(--hair);background:var(--paper);padding:3px 9px;color:var(--ink);border-radius:4px}
+.mini b{font-family:"Noto Sans KR";font-weight:700;margin-right:5px} .mini em{font-style:normal;margin-left:6px}
+.mini.up em{color:var(--up)} .mini.dn em{color:var(--dn)} .mini.fl em{color:var(--fl)}
+.src{font-size:13px;color:var(--sub);border-top:1px solid var(--hair);padding-top:10px}
+.src a{text-decoration:none;border-bottom:1px solid var(--hair);margin:0 2px} .src a:hover{border-bottom-color:var(--accent)}
+.story.s0{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);column-gap:36px;padding:30px 32px 22px}
+.story.s0>*{grid-column:1} .story.s0 .num{left:32px}
+.story.s0 h2{grid-column:1/-1;font-size:clamp(26px,3vw,36px);line-height:1.34;margin-bottom:14px}
+.story.s0 .kick,.story.s0 .path{grid-column:1/-1}
+.story.s0 .why{grid-column:2;grid-row:4/6;align-self:start;margin:0}
+.story.s0 .minis{grid-row:5} .story.s0 .src{grid-column:1/-1}
+.story.s0>p:not(.why){font-size:17.5px}
+
+/* 목록 */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.lead{font-size:18px;font-weight:700;color:var(--ink);line-height:1.6;margin:0 0 12px}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list li{padding:16px 20px 17px;border-top:1px solid var(--hair)}
+ul.list li:first-child{border-top:0}
+ul.list h4{margin:0 0 5px;font-size:17px;font-weight:700;line-height:1.5;letter-spacing:-.3px;color:var(--ink)}
+ul.list a{text-decoration:none} ul.list a:hover{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
+ul.list p{margin:0;font-size:15px;line-height:1.7;color:var(--body)}
+.by{font-size:12px;color:var(--sub);border:1px solid var(--hair);border-radius:3px;padding:0 6px;margin-left:4px;white-space:nowrap}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;background:var(--accent2);color:var(--paper);padding:1px 8px;margin-bottom:6px;border-radius:3px}
+:root[data-skin="board"] .tag{color:#000}
+ul.dec li{display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:start}
+.who{font-size:12.5px;font-weight:600;color:var(--accent2);border:1px solid var(--accent2);padding:3px 6px;text-align:center;border-radius:3px;line-height:1.4}
+ul.dec a{font-weight:700;font-size:16.5px;color:var(--ink);line-height:1.5} ul.dec p{margin-top:3px}
+
+.watch{background:var(--ink);color:var(--paper);padding:26px 30px 28px;margin-top:64px;box-shadow:var(--shadow)}
+:root[data-skin="board"] .watch{background:var(--paper);color:var(--ink);border-top:3px solid var(--accent)}
+.watch h3{margin:0 0 14px;font-family:"Black Han Sans";font-weight:400;font-size:24px}
+.watch ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0 28px;counter-reset:w}
+.watch li{counter-increment:w;font-weight:500;font-size:16px;border-top:1px solid rgba(255,255,255,.22);padding:11px 0}
+:root[data-skin="board"] .watch li{border-top-color:var(--hair)}
+.watch li::before{content:counter(w,decimal-leading-zero);font-family:"IBM Plex Mono";color:#ff9aa8;margin-right:12px;font-weight:600}
+:root[data-skin="board"] .watch li::before{color:var(--accent)}
+.past{display:flex;flex-direction:column;margin:44px 0 0;font-size:15px;font-weight:500}
+.past::before{content:"지난 판";font-family:"Black Han Sans";font-size:20px;color:var(--ink);margin-bottom:6px}
+.past a{text-decoration:none;border-top:1px solid var(--hair);padding:9px 2px;color:var(--ink)} .past a:hover{color:var(--accent)}
+.past:empty{display:none}
+.foot{font-size:13px;color:var(--sub);padding:30px 0 70px;line-height:1.8}
+
+@media (max-width:900px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  .hero{grid-template-columns:1fr;gap:26px;padding-top:28px}
+  .stamp{right:6px;top:-40px;width:78px;height:78px} .stamp b{font-size:17px}
+  .board,.tops,.two{grid-template-columns:1fr}
+  .story,.story.s0{display:block;padding:24px 18px 18px} .story .num,.story.s0 .num{left:18px}
+  .story.s0 .why{margin:0 0 14px}
+  .chain span{flex-basis:100%;border-right:0;border-bottom:1px solid var(--hair)} .chain span:last-child{border-bottom:0}
+  .chain span::after{right:auto;left:17px;top:auto;bottom:-7px;transform:rotate(135deg)}
+  .basis{margin-left:0;text-align:left;width:100%}
+  .sec{margin-top:50px} .hd{font-size:25px}
+  .pg{padding:4px 12px 8px} .pt tbody th{font-size:14.5px;white-space:normal} .pt td{font-size:13.5px;padding-left:6px} .pt td.v{font-size:14.5px}
+  .pt td.d span{min-width:0;padding:1px 5px}
+  .pt .m{display:none}
+  ul.dec li{grid-template-columns:1fr;gap:8px} .who{justify-self:start}
+  .key .kv{font-size:23px}
+}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <a class="logo" href="../index.html"><b>경제 브리핑</b><i>결정 · 숫자 · 가격 · 해석</i></a>
+  <div class="skin" role="group" aria-label="화면 밝기"><button data-s="ledger">밝게</button><button data-s="board">어둡게</button></div>
+  <div class="basis">2026년 12월 14일 월요일<br>미국장 12월 11일(금) 마감 기준 · 주말 소식 포함 · 수집 자료 12월 14일 06시 기준</div>
+</div></header>
+<nav class="nav" aria-label="바로가기"><div class="wrap">
+  <a href="#today"><i>01</i>오늘의 판</a><a href="#top"><i>02</i>세 가지</a><a href="#price"><i>03</i>가격</a><a href="#world"><i>04</i>국제 정세</a><a href="#korea"><i>05</i>한국</a><a href="#source"><i>06</i>원문</a><a href="#watch"><i>07</i>볼 것</a>
+</div></nav>
+
+<main class="wrap">
+  <section id="today">
+    <div class="hero">
+      <div>
+        <span class="lab">오늘의 판</span>
+        <h1>긴축 이어지는 한 주, 호르무즈 유조선 피격 재부각</h1>
+        <p class="sub">연준이 만장일치로 금리를 올리고 내년 추가 인상을 시사한 데 이어, 이번 주 유럽중앙은행·영란은행·일본은행도 인상할 것으로 예상된다. 주말에는 이란이 호르무즈에서 유조선 3척이 기뢰에 맞았다고 주장했고, 인도 정부는 11일 인도 선원이 탄 유조선이 미확인 발사체에 맞았다고 밝혔다. 금요일 마감 기준 브렌트유는 84.77달러(전일 90.18), S&amp;P 500은 7,066.17(7,046.57), 코스피는 5,064.32(5,351.09)다.</p>
+      </div>
+      <div class="keys">
+        <div class="stamp"><div><small>경제 브리핑</small><b>12.14</b><small>月 · 아침판</small></div></div>
+        <div class="key"><div class="kn">미국 10년</div><div class="kv">4.88%</div><div class="kd"><span class="dn">▼ 5bp</span><span class="dn">한 주 −14bp</span></div></div><div class="key"><div class="kn">S&amp;P 500</div><div class="kv">7,066.17</div><div class="kd"><span class="up">▲ 0.28%</span><span class="dn">한 주 −3.2%</span></div></div><div class="key"><div class="kn">원/달러</div><div class="kv">1,324.97</div><div class="kd"><span class="dn">▼ 0.07%</span><span class="up">한 주 +0.7%</span></div></div><div class="key"><div class="kn">WTI 유가</div><div class="kv">77.20</div><div class="kd"><span class="dn">▼ 5.75%</span><span class="dn">한 주 −7.2%</span></div></div>
+      </div>
+    </div>
+    <div class="chain"><span class="c0">연준 만장일치 인상 · 2027년 추가 긴축 시사</span><span class="c1">ECB·영란은행·일본은행 이번 주 인상 예상</span><span class="c2">호르무즈 유조선 피격 · 이란 기뢰 3척 주장</span><span class="c3">브렌트유 84.77 · WTI 77.20</span><span class="c4">미국 10년 4.883% · 달러 지수 105.51</span><span class="c5">코스피 5,064.32 · 원/달러 1,324.97</span></div>
+    <p class="chainlab">왼쪽에서 오른쪽으로 — 무엇이 무엇을 움직였나</p>
+  </section>
+
+  <section class="sec" id="top"><h2 class="hd">오늘의 세 가지 <em>TOP 3</em></h2>
+    <p class="hdsub">무슨 일이 있었고, 그것이 어디에 닿는가.</p>
+    <div class="tops"><article class="story s0"><div class="num">1</div><div class="kick">중앙은행 · 금리</div><h2>연준 만장일치 금리 인상…2027년 추가 긴축 시사</h2><div class="path"><span>연준 인상</span><span>내년 추가 긴축</span><span>유럽·일본 인상</span></div><p>블룸버그는 연준 위원들이 만장일치로 금리를 올렸고 내년에도 인상이 이어질 가능성을 시사했다고 전했다. 조선비즈는 인상 폭이 0.25%포인트라고 전했다. 블룸버그는 미니애폴리스 연은 카시카리 총재가 연준이 물가를 낮추는 일에 전념한다고 말했다고 전했다. 블룸버그는 이번 주 런던·프랑크푸르트·도쿄에서 금리 인상이 예상된다며 주요 7개국 인상이 마무리되는 흐름이라고 전했다. 가디언은 영란은행이 목요일 두 달 연속 금리를 올릴 것으로 예상된다고 전했고, 중동 전쟁이 일으킨 물가가 굳어질 우려가 배경이라고 전했다.</p><p class="why"><b>돈의 눈으로 보면</b>주요국 중앙은행이 같은 방향으로 움직이면서 금리 부담이 한곳에 머물지 않는다. 금요일 마감 기준 미국 2년물은 4.78%(12월 10일 기준, 전일 4.78%), 10년물은 4.883%(4.929%), 30년물은 5.267%(5.303%)이고 달러 지수는 105.51(105.67)이다. 유로/달러는 1.0762(1.0892)로 내렸다. 블룸버그는 국채 시장 전망이 AI 투자 지속 가능성에 대한 불안과 점점 얽히고 있다고 전했다.</p><div class="minis"><span class="mini dn"><b>미국 2년</b> 4.78% <em>주 ▼ 8bp</em></span><span class="mini dn"><b>미국 10년</b> 4.88% <em>주 ▼ 14bp</em></span><span class="mini dn"><b>미국 30년</b> 5.27% <em>주 ▼ 11bp</em></span><span class="mini up"><b>달러 지수</b> 105.51 <em>주 ▲ 0.6%</em></span><span class="mini dn"><b>유로/달러</b> 1.08 <em>주 ▼ 0.5%</em></span></div><div class="src">출처 <a href="https://www.bloomberg.com/news/articles/2026-12-12/world-economy-latest-fed-raises-rates-signals-additional-tightening-in-2027" target="_blank" rel="noopener">블룸버그(연준 인상, 2027년 추가 긴축 시사)</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-12/ecb-boe-boj-rate-hikes-to-complete-g-7-sweep-in-finale-of-2026" target="_blank" rel="noopener">블룸버그(ECB·영란은행·일본은행 인상으로 G7 인상 마무리)</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-13/fed-s-kashkari-says-officials-will-work-to-bring-down-inflation" target="_blank" rel="noopener">블룸버그(카시카리 &quot;물가 낮추는 데 전념&quot;)</a> · <a href="https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row" target="_blank" rel="noopener">가디언(영란은행, 두 달 연속 인상 예상)</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-13/treasury-bond-market-s-revived-connection-with-stocks-puts-ai-in-focus" target="_blank" rel="noopener">블룸버그(국채 시장과 주식의 되살아난 연결, AI가 초점)</a></div></article><article class="story s1"><div class="num">2</div><div class="kick">에너지 · 중동 · 해운</div><h2>이란 &quot;호르무즈서 유조선 3척 기뢰 피격&quot; 주장</h2><div class="path"><span>호르무즈 피격</span><span>해운 불안</span><span>유가</span></div><p>CNBC는 이란 혁명수비대 해군이 미군 호위에도 불구하고 유조선 3척이 기뢰에 맞아 불이 났다고 주장했다고 전했다. 블룸버그는 인도 해운장관이 11일 호르무즈를 지나던 마셜제도 선적 유조선이 미확인 발사체에 맞았고 인도 선원 19명이 타고 있었다고 밝혔다고 전했다. FT는 이란이 공격을 넓혀 걸프 원유 수출을 죄고 있으며 오만만 푸자이라 앞바다에서 선박이 피격된 뒤 선주들이 환적 방식을 다시 따지고 있다고 전했다. 블룸버그는 트럼프 행정부가 이란 경제를 무너뜨리는 봉쇄에 걸었지만 동맹국은 회의적이라고 전했다.</p><p class="why"><b>돈의 눈으로 보면</b>금요일 유가는 이란 긴장 완화 기대로 크게 내렸지만, 주말 해협 소식은 그 기대와 어긋난다. 브렌트유는 84.77달러(전일 90.18), WTI는 77.20달러(81.91), 천연가스는 3.971달러(3.974)다. 이란의 주장은 한 쪽 발표여서 사실 확인이 남아 있다. 블룸버그는 이라크가 OPEC 회원국으로 남겠다며 증산과 수출 쿼터를 두고 교착 상태인 협상을 이어가고 있다고 전했다.</p><div class="minis"><span class="mini dn"><b>브렌트유</b> 84.77 <em>주 ▼ 7.5%</em></span><span class="mini dn"><b>WTI 유가</b> 77.20 <em>주 ▼ 7.2%</em></span><span class="mini up"><b>천연가스</b> 3.97 <em>주 ▲ 10.8%</em></span><span class="mini dn"><b>금</b> 3,743.70 <em>주 ▼ 1.0%</em></span></div><div class="src">출처 <a href="https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html" target="_blank" rel="noopener">CNBC(이란, 호르무즈에서 유조선 3척 기뢰 피격 주장)</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says" target="_blank" rel="noopener">블룸버그(호르무즈 피격 유조선에 인도 선원 19명)</a> · <a href="https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1" target="_blank" rel="noopener">FT(이란, 걸프 원유 수출 죄려 공격 확대)</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-12/trump-bets-blockade-will-make-iran-buckle-but-allies-skeptical" target="_blank" rel="noopener">블룸버그(트럼프, 봉쇄로 이란 굴복 기대…동맹은 회의적)</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-13/iraq-says-it-will-remain-opec-member-despite-oil-quotas-deadlock" target="_blank" rel="noopener">블룸버그(이라크, OPEC 잔류 의사)</a></div></article><article class="story s2"><div class="num">3</div><div class="kick">미국 · 증시 · AI 투자</div><h2>가치주, 성장주 앞선 폭 2000년 이후 최대…AI 거래 흔들</h2><div class="path"><span>AI 거래 흔들</span><span>가치주 우위</span><span>달러 강세</span></div><p>WSJ는 AI 거래가 풀리면서 투자자들이 전통 산업 종목으로 몰리고 있고 가치주가 고성장주를 앞선 폭이 2000년 이후 가장 크다고 전했다. 블룸버그는 월가가 연말 반등을 이끌 사건을 기다렸지만 허사였고 주가 회복에 더 깊은 조정이 필요하다는 우려가 있다고 전했다. CNBC는 격한 매도와 높은 변동성 속에 헤지펀드의 대규모 움직임이 변수로 꼽힌다고 전했다. 블룸버그는 1년 전 ‘미국 매도’ 주장이 나왔지만 달러가 새해를 앞두고 치솟고 있다고 전했다.</p><p class="why"><b>돈의 눈으로 보면</b>AI 투자 불안이 주식에서 채권과 환율로 번졌다. 금요일 마감 기준 S&amp;P 500은 7,066.17(전일 7,046.57), 나스닥은 23,587.96(23,334.34), 러셀 2000은 2,646.16(2,653.03)이고 VIX는 23.25(26.23)다. 하이일드 스프레드는 3.76(12월 10일 기준, 전일 3.65), 투자등급 스프레드는 0.97(0.95)로 벌어졌다. 이번 주에는 오라클과 마이크론 실적이 AI 투자 지속성을 가늠할 시험으로 꼽힌다고 조선비즈가 전했다.</p><div class="minis"><span class="mini dn"><b>S&amp;P 500</b> 7,066.17 <em>주 ▼ 3.2%</em></span><span class="mini dn"><b>나스닥</b> 23,588 <em>주 ▼ 2.5%</em></span><span class="mini dn"><b>러셀 2000</b> 2,646.16 <em>주 ▼ 4.6%</em></span><span class="mini up"><b>공포 지수(VIX)</b> 23.25 <em>주 ▲ 1.6</em></span><span class="mini up"><b>하이일드 스프레드</b> 3.76% <em>주 ▲ 28bp</em></span><span class="mini up"><b>투자등급 스프레드</b> 0.97% <em>주 ▲ 4bp</em></span></div><div class="src">출처 <a href="https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main" target="_blank" rel="noopener">WSJ(가치주, 고성장주 앞선 폭 2000년 이후 최대)</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-13/wall-street-fears-deeper-washout-is-needed-for-stocks-rebound" target="_blank" rel="noopener">블룸버그(주가 반등엔 더 깊은 조정 필요 우려)</a> · <a href="https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html" target="_blank" rel="noopener">CNBC(헤지펀드, 위험 재평가의 초기 신호)</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-13/calls-to-sell-america-give-way-to-global-rush-into-the-dollar" target="_blank" rel="noopener">블룸버그(‘미국 매도’ 주장 가고 달러 쏠림)</a> · <a href="https://biz.chosun.com/stock/stock_general/2026/12/13/ZHTMEQFM3BGK3N75WDHVBNDN6Y/" target="_blank" rel="noopener">조선비즈(주간증시전망, 오라클·마이크론 실적)</a></div></article></div>
+  </section>
+
+  <section class="sec" id="price"><h2 class="hd">가격이 먼저 말한 것 <em>PRICE</em></h2>
+    <p class="hdsub">빨강은 오름, 파랑은 내림. 금리와 스프레드의 변화는 bp(0.01%p)로 적는다.</p>
+    <div class="board"><div class="col2"><div class="pg card"><h3>주식</h3><table class="pt"><thead><tr><th></th><th>현재</th><th>하루</th><th>한 주</th><th class="m">한 달</th></tr></thead><tbody><tr><th scope="row">S&amp;P 500</th><td class="v">7,066.17</td><td class="d up"><span>▲ 0.28%</span></td><td class="w dn">−3.2%</td><td class="w m dn">−7.3%</td></tr><tr><th scope="row">나스닥</th><td class="v">23,588</td><td class="d up"><span>▲ 1.09%</span></td><td class="w dn">−2.5%</td><td class="w m dn">−7.4%</td></tr><tr><th scope="row">다우</th><td class="v">48,994</td><td class="d dn"><span>▼ 0.31%</span></td><td class="w dn">−3.5%</td><td class="w m dn">−6.7%</td></tr><tr><th scope="row">러셀 2000</th><td class="v">2,646.16</td><td class="d dn"><span>▼ 0.26%</span></td><td class="w dn">−4.6%</td><td class="w m dn">−7.0%</td></tr><tr><th scope="row">코스피</th><td class="v">5,064.32</td><td class="d dn"><span>▼ 5.36%</span></td><td class="w dn">−3.4%</td><td class="w m dn">−5.2%</td></tr><tr><th scope="row">코스닥</th><td class="v">707.88</td><td class="d dn"><span>▼ 3.53%</span></td><td class="w dn">−0.5%</td><td class="w m up">+1.6%</td></tr><tr><th scope="row">닛케이 225</th><td class="v">57,565</td><td class="d dn"><span>▼ 3.76%</span></td><td class="w dn">−4.0%</td><td class="w m dn">−6.0%</td></tr><tr><th scope="row">유로스톡스 50</th><td class="v">6,075.43</td><td class="d dn"><span>▼ 0.74%</span></td><td class="w dn">−2.0%</td><td class="w m dn">−5.1%</td></tr><tr><th scope="row">상하이 종합</th><td class="v">3,629.10</td><td class="d dn"><span>▼ 0.65%</span></td><td class="w up">+0.3%</td><td class="w m dn">−0.7%</td></tr><tr><th scope="row">공포 지수(VIX)</th><td class="v">23.25</td><td class="d dn"><span>▼ 2.98</span></td><td class="w up">+1.6</td><td class="w m up">+4.5</td></tr></tbody></table></div><div class="pg card"><h3>환율</h3><table class="pt"><thead><tr><th></th><th>현재</th><th>하루</th><th>한 주</th><th class="m">한 달</th></tr></thead><tbody><tr><th scope="row">달러 지수</th><td class="v">105.51</td><td class="d dn"><span>▼ 0.15%</span></td><td class="w up">+0.6%</td><td class="w m up">+2.5%</td></tr><tr><th scope="row">원/달러</th><td class="v">1,324.97</td><td class="d dn"><span>▼ 0.07%</span></td><td class="w up">+0.7%</td><td class="w m dn">−0.7%</td></tr><tr><th scope="row">엔/달러</th><td class="v">161.56</td><td class="d up"><span>▲ 0.29%</span></td><td class="w up">+0.4%</td><td class="w m up">+1.1%</td></tr><tr><th scope="row">유로/달러</th><td class="v">1.08</td><td class="d dn"><span>▼ 1.19%</span></td><td class="w dn">−0.5%</td><td class="w m dn">−3.0%</td></tr><tr><th scope="row">위안/달러</th><td class="v">6.68</td><td class="d up"><span>▲ 0.03%</span></td><td class="w up">+0.2%</td><td class="w m up">+0.1%</td></tr></tbody></table></div></div><div class="col2"><div class="pg card"><h3>금리</h3><table class="pt"><thead><tr><th></th><th>현재</th><th>하루</th><th>한 주</th><th class="m">한 달</th></tr></thead><tbody><tr><th scope="row">미국 2년</th><td class="v">4.78%</td><td class="d fl"><span>– 0bp</span></td><td class="w dn">−8bp</td><td class="w m up">+22bp</td></tr><tr><th scope="row">미국 10년</th><td class="v">4.88%</td><td class="d dn"><span>▼ 5bp</span></td><td class="w dn">−14bp</td><td class="w m dn">−12bp</td></tr><tr><th scope="row">미국 30년</th><td class="v">5.27%</td><td class="d dn"><span>▼ 4bp</span></td><td class="w dn">−11bp</td><td class="w m dn">−9bp</td></tr><tr><th scope="row">10년 기대 인플레이션</th><td class="v">2.09%</td><td class="d dn"><span>▼ 4bp</span></td><td class="w dn">−2bp</td><td class="w m dn">−11bp</td></tr><tr><th scope="row">30년 모기지</th><td class="v">7.23%</td><td class="d up"><span>▲ 2bp</span></td><td class="w up">+5bp</td><td class="w m up">+68bp</td></tr></tbody></table></div><div class="pg card"><h3>신용</h3><table class="pt"><thead><tr><th></th><th>현재</th><th>하루</th><th>한 주</th><th class="m">한 달</th></tr></thead><tbody><tr><th scope="row">하이일드 스프레드</th><td class="v">3.76%</td><td class="d up"><span>▲ 11bp</span></td><td class="w up">+28bp</td><td class="w m up">+46bp</td></tr><tr><th scope="row">투자등급 스프레드</th><td class="v">0.97%</td><td class="d up"><span>▲ 2bp</span></td><td class="w up">+4bp</td><td class="w m up">+7bp</td></tr></tbody></table></div><div class="pg card"><h3>원자재</h3><table class="pt"><thead><tr><th></th><th>현재</th><th>하루</th><th>한 주</th><th class="m">한 달</th></tr></thead><tbody><tr><th scope="row">WTI 유가</th><td class="v">77.20</td><td class="d dn"><span>▼ 5.75%</span></td><td class="w dn">−7.2%</td><td class="w m dn">−9.6%</td></tr><tr><th scope="row">브렌트유</th><td class="v">84.77</td><td class="d dn"><span>▼ 6.00%</span></td><td class="w dn">−7.5%</td><td class="w m dn">−6.5%</td></tr><tr><th scope="row">천연가스</th><td class="v">3.97</td><td class="d dn"><span>▼ 0.08%</span></td><td class="w up">+10.8%</td><td class="w m up">+23.5%</td></tr><tr><th scope="row">금</th><td class="v">3,743.70</td><td class="d dn"><span>▼ 0.06%</span></td><td class="w dn">−1.0%</td><td class="w m dn">−6.4%</td></tr><tr><th scope="row">구리</th><td class="v">5.46</td><td class="d dn"><span>▼ 0.20%</span></td><td class="w dn">−2.0%</td><td class="w m dn">−12.9%</td></tr><tr><th scope="row">비트코인</th><td class="v">47,912</td><td class="d up"><span>▲ 0.65%</span></td><td class="w up">+1.3%</td><td class="w m dn">−21.7%</td></tr></tbody></table></div></div></div>
+  </section>
+
+  <section class="sec two">
+    <div id="world"><h2 class="hd">국제 정세 <em>WORLD</em></h2>
+      <p class="lead">G20 정상회의가 미국 마이애미에서 열리는 가운데 칩 수출통제가 미중 대화의 걸림돌로 꼽히고, 인도와 캐나다는 관세를 대폭 낮추기로 했다.</p><div class="minis"><span class="mini dn"><b>브렌트유</b> 84.77 <em>주 ▼ 7.5%</em></span><span class="mini dn"><b>WTI 유가</b> 77.20 <em>주 ▼ 7.2%</em></span><span class="mini dn"><b>금</b> 3,743.70 <em>주 ▼ 1.0%</em></span><span class="mini dn"><b>구리</b> 5.46 <em>주 ▼ 2.0%</em></span><span class="mini up"><b>위안/달러</b> 6.68 <em>주 ▲ 0.2%</em></span></div>
+      <ul class="list card"><li><span class="tag">수출통제</span><h4><a href="https://www.bloomberg.com/news/articles/2026-12-13/us-won-t-bow-to-china-threats-over-chip-curbs-trade-chief-says" target="_blank" rel="noopener">미 무역대표 &quot;수출통제, 중국 위협에 굴복 않는다&quot;</a></h4><p>블룸버그는 트럼프 대통령의 통상 수장이 더 강한 칩 수출통제에 대한 중국의 보복 위협을 일축하며 베이징과 관계를 안정시키려 하면서도 국가안보를 희생하지 않겠다고 말했다고 전했다. <span class="by">블룸버그</span></p></li><li><span class="tag">수출통제</span><h4><a href="https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1" target="_blank" rel="noopener">미중 AI 대화, 칩 규제에 막혀 정상회담 앞두고 정체</a></h4><p>FT는 워싱턴의 칩 접근 규정과 엔비디아 논란이 협상을 복잡하게 만들었다고 전했다. 닛케이는 새 칩 수출통제 속에 미중 AI 안전 협의가 흔들린다고 전했다. <span class="by">FT</span></p></li><li><span class="tag">관세</span><h4><a href="https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html" target="_blank" rel="noopener">트럼프, G20서 베트남 무역합의 서명 예상</a></h4><p>CNBC는 트럼프 대통령이 월요일 플로리다 G20에서 베트남과 무역합의에 서명하고 시진핑 주석을 만날 것으로 예상된다고 전했다. <span class="by">CNBC</span></p></li><li><span class="tag">관세</span><h4><a href="https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1" target="_blank" rel="noopener">인도·캐나다, 관세 95% 철폐·인하 합의</a></h4><p>FT는 모디 총리 방문 마지막에 두 나라가 관세의 95%를 없애거나 낮추는 협정에 서명했다고 전했다. BBC는 카니 총리가 양자 관세 대부분을 낮추거나 없앨 것이라고 말했다고 전했다. <span class="by">FT</span></p></li><li><span class="tag">해운</span><h4><a href="https://www.bloomberg.com/news/articles/2026-12-13/global-trade-chases-ai-demand-with-suez-transits-nearing-normal" target="_blank" rel="noopener">수에즈 통과 정상화 근접…세계 교역 기록적</a></h4><p>블룸버그는 연초 전망이 약했던 세계 상품 교역이 AI 수요를 쫓아 기록을 세우며 연말에도 운송망에 부담을 주고 있고, 수에즈 운하 통과가 정상에 가까워졌다고 전했다. <span class="by">블룸버그</span></p></li></ul></div>
+    <div id="korea"><h2 class="hd">한국 <em>KOREA</em></h2>
+      <p class="lead">소비자물가 상승률이 3개월 연속 둔화했고, 가계부채 비율은 GDP 대비 80.4%로 내려왔다. 금요일 코스피는 5,064.32로 마감했고 원/달러는 1,324.97이다.</p><div class="minis"><span class="mini dn"><b>코스피</b> 5,064.32 <em>주 ▼ 3.4%</em></span><span class="mini dn"><b>코스닥</b> 707.88 <em>주 ▼ 0.5%</em></span><span class="mini up"><b>원/달러</b> 1,324.97 <em>주 ▲ 0.7%</em></span><span class="mini up"><b>엔/달러</b> 161.56 <em>주 ▲ 0.4%</em></span></div>
+      <ul class="list card"><li><h4><a href="https://www.yna.co.kr/view/AKR20261212046700030" target="_blank" rel="noopener">소비자물가 상승률 3개월 연속 둔화</a></h4><p>연합뉴스는 국내 농산물 가격이 내려가면서 소비자물가 상승률이 3개월 연속 둔화했다고 전했다. 매일경제는 국제 유가가 올랐는데도 농산물 가격이 하락세를 이어갔다고 전했다. <span class="by">연합뉴스</span></p></li><li><h4><a href="https://biz.chosun.com/stock/finance/2026/12/13/O7D5GT5TYVGZVMWZEZ5FIL4P64/" target="_blank" rel="noopener">가계부채 비율 80.4%…반도체 특수 빼면 88%</a></h4><p>조선비즈는 국제금융협회(IIF) 보고서를 인용해 3분기 말 명목 GDP 대비 가계부채 비율이 80.4%로 1년 전(88.9%)보다 8.5%포인트 내려 1995년 집계 이후 가장 크게 하락했다고 전했다. 연합뉴스는 정부 목표를 앞서 달성했지만 반도체 특수를 빼면 88% 수준이라고 전했다. <span class="by">조선비즈</span></p></li><li><h4><a href="https://www.yna.co.kr/view/AKR20261212046500002" target="_blank" rel="noopener">달러 강세에도 원화 강세…반도체 수출의 힘</a></h4><p>연합뉴스는 글로벌 달러 강세에도 원화 가치가 오르는 이례적 흐름이 이어진다고 전했다. 매일경제는 반도체 호황과 한미 금리차 축소가 영향을 줬고 내년 상반기에도 원·달러 비동조화가 이어질 것이라는 전망이 있다고 전했다. <span class="by">연합뉴스</span></p></li><li><h4><a href="https://www.mk.co.kr/news/economy/12232713" target="_blank" rel="noopener">미 USTR, 한국차 중국산 부품 사용 공개 비판</a></h4><p>매일경제는 그리어 무역대표부 대표가 한국 자동차 업계를 콕 집어 중국산 싼 부품으로 미국 경제를 위협한다고 지적했다고 전했다. 연합뉴스는 자동차 업계가 대미 수출 영향을 걱정한다고 전했다. <span class="by">매일경제</span></p></li><li><h4><a href="https://www.mk.co.kr/news/economy/12232550" target="_blank" rel="noopener">5대 은행 신용대출 4.7조 증가, 5년 만에 최대</a></h4><p>매일경제는 올해 5대 시중은행의 신용대출이 4조 7,000억 원 넘게 늘어 5년 만에 가장 큰 증가폭이라고 전했다. 빚투 수요가 마이너스통장으로 쏠렸다고 전했다. <span class="by">매일경제</span></p></li><li><h4><a href="https://www.mk.co.kr/news/economy/12233051" target="_blank" rel="noopener">정부, 야간 외환거래 늘리면 인센티브 검토</a></h4><p>매일경제는 정부가 야간 외환시장 유동성을 높이려고 심야에 외환을 거래하는 금융기관에 인센티브를 주는 방안을 검토한다고 전했다. <span class="by">매일경제</span></p></li></ul></div>
+  </section>
+
+  <section class="sec" id="source"><h2 class="hd">결정이 나온 곳 <em>원문</em></h2>
+    <p class="hdsub">기사가 아니라 발표한 곳의 원문으로 이어진다.</p>
+    <ul class="list dec card"><li><span class="who">미 재무부</span><div><a href="https://www.treasurydirect.gov/auctions/announcements-data-results/" target="_blank" rel="noopener">29년 11개월 국채 입찰 낙찰 금리 5.300%, 응찰률 2.57배</a><p>발행액은 220억 달러다.</p></div></li><li><span class="who">백악관</span><div><a href="https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/" target="_blank" rel="noopener">트럼프, 2027회계연도 계속 세출법안(H.R. 1520) 서명</a><p>12일 서명했고 입법부·군 건설·보훈 예산은 연간으로, 나머지 연방기관은 임시로 편성한다. 블룸버그는 대부분 기관이 3월 19일까지 자금을 받는다고 전했다.</p></div></li><li><span class="who">미 상무부</span><div><a href="https://www.federalregister.gov/documents/2026/12/14/2026-25319/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for" target="_blank" rel="noopener">핵심 광물 관련 국방우선순위 지시 배정 정보수집 승인 요청 공고</a></div></li></ul>
+  </section>
+
+  <section class="watch" id="watch"><h3>이번 주 볼 것</h3><ol><li>ECB·영란은행·일본은행 금리 결정(이번 주)</li><li>오라클·마이크론 실적과 AI 투자 지속성(이번 주)</li><li>미국 소매판매 지표(이번 주)</li><li>호르무즈 유조선 피격 사실 확인과 유가</li><li>G20 정상회담에서 미중 칩 수출통제 논의</li><li>코스피 외국인 순매도 지속 여부</li></ol></section>
+
+  <nav class="past"></nav>
+  <p class="foot">가격은 2026-12-14 06:24(서울) 수집값. 원천 66곳에서 모은 20294건을 바탕으로 썼다 — 중앙은행·재무·감독·국제 정세 원문, 통계 기관, 경제·세계·한국 매체.<br>
+  수집은 AI 없이, 편집은 Claude. 기사 문장은 수집된 제목과 요약에 있는 사실로만 쓴다. 투자 권유가 아니다.</p>
+</main>
+<script>
+(function(){
+  var r=document.documentElement, mq=window.matchMedia('(prefers-color-scheme: dark)'), s=null;
+  try{s=localStorage.getItem('econ-skin');}catch(e){}
+  r.dataset.skin=s||(mq.matches?'board':'ledger');   /* 기본은 기기 설정, 단추로 고르면 그 선택이 우선 */
+  mq.addEventListener('change',function(ev){var c=null; try{c=localStorage.getItem('econ-skin')}catch(e){} if(!c) r.dataset.skin=ev.matches?'board':'ledger';});
+  document.querySelectorAll('.skin button').forEach(function(b){b.addEventListener('click',function(){r.dataset.skin=b.dataset.s; try{localStorage.setItem('econ-skin',b.dataset.s)}catch(e){}})});
+  var links=[].slice.call(document.querySelectorAll('.nav a')), secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){var i=secs.indexOf(en.target); links.forEach(function(a,k){a.classList.toggle('on',k===i)}); var on=links[i], box=on&&on.parentNode; if(box) box.scrollLeft=Math.max(0,on.offsetLeft-(box.clientWidth-on.offsetWidth)/2);   /* 바로가기 띠만 옆으로 민다. 페이지는 건드리지 않는다 */}})},{rootMargin:'-45% 0px -50% 0px'});
+    secs.forEach(function(x){if(x) io.observe(x)});
+  }
+})();
+</script>
+</body>
+</html>
