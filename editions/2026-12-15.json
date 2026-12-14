@@ -1,0 +1,282 @@
+{
+ "date": "2026-12-15",
+ "date_label": "2026년 12월 15일 화요일",
+ "basis": "미국장 12월 14일(월) 마감 기준 · 수집 자료 12월 15일 06시 기준",
+ "stamp": {
+  "day": "12.15",
+  "sub": "火 · 아침판"
+ },
+ "verdict": "S&P 500 7,000선 붕괴, 연준 인사 추가 인상 시사",
+ "verdict_sub": "월요일 뉴욕증시는 장 초반 반등을 접고 하락 마감했고, 세인트루이스 연은 총재는 금리 인상이 더 필요하다고 말했다. 같은 날 이란은 호르무즈 인근에서 유조선 3척이 기뢰에 맞았다고 주장했다. 마감 기준 S&P 500은 6,984.58(전일 7,066.17), 브렌트유는 84.83달러(84.77), 코스피는 5,131.24(5,064.32)다.",
+ "chain": [
+  "연준 인사 \"인상 더 필요\"",
+  "S&P 500 6,984.58 · VIX 24.58",
+  "미국 10년 4.859% · 달러 지수 105.92",
+  "이란 기뢰 피격 주장 · 브렌트유 84.83",
+  "BOJ·ECB 이번 주 결정",
+  "코스피 5,131.24 · 원/달러 1,324.56"
+ ],
+ "top": [
+  {
+   "kicker": "주식 · 중앙은행",
+   "path": [
+    "연준 인사 발언",
+    "주가 하락",
+    "채권·달러"
+   ],
+   "title": "S&P 500 7,000선 밑으로…연준 인사 \"인상 더 필요\"",
+   "body": "조선비즈는 월요일 뉴욕증시에서 다우가 1.01% 내린 48,499.55, S&P 500이 1.15% 내린 6,984.58, 나스닥이 1.18% 내린 23,308.75로 마감했다고 전했다. 장 초반 반등을 시도하던 시장이 오라클 실적과 미국 물가 지표를 앞둔 경계감에 하락세로 돌아섰고, 장중 연준 고위 인사가 추가 인상을 시사하며 투자 심리가 얼어붙었다고 전했다. 블룸버그는 세인트루이스 연은 무살렘 총재가 금리가 여전히 경기를 자극하고 있어 물가를 2%로 되돌리려면 인상이 더 필요하다고 말했다고 전했다. CNBC는 같은 인터뷰에서 \"몇 차례 더\" 인상을 언급했다고 전했다. 블룸버그는 골드만삭스가 최근 시장 변동성을 반영해 2027년 미국 성장률 전망을 낮췄다고 전했다.",
+   "why": "주가가 밀린 날 채권은 올랐다. 블룸버그는 주식과 유가가 초반 상승분을 지키지 못하자 위험 회피 수요로 국채가 올랐다고 전했다. 미국 10년물은 4.859%(전일 4.883%), 30년물은 5.242%(5.267%)이고 2년물은 4.74%(12월 11일 기준, 4.78%)다. CNBC는 2년과 10년 금리 차가 2년 만에 가장 좁아졌다고 전했다. 공포 지수는 24.58(23.25), 달러 지수는 105.92(105.51), 하이일드 스프레드는 3.80%(12월 11일 기준, 3.76%)다.",
+   "nums": [
+    "S&P 500",
+    "나스닥",
+    "공포 지수(VIX)",
+    "미국 2년",
+    "미국 10년",
+    "달러 지수",
+    "하이일드 스프레드"
+   ],
+   "src": [
+    {
+     "name": "조선비즈(뉴욕증시 하락 마감, 7000선 붕괴)",
+     "url": "https://biz.chosun.com/international/international_economy/2026/12/15/PP7C5LB7KBBTBMWSHV453LYVBU/"
+    },
+    {
+     "name": "블룸버그(무살렘 \"인상 몇 차례 더 필요\")",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/fed-s-musalem-says-a-few-more-rate-hikes-needed-to-tame-prices"
+    },
+    {
+     "name": "CNBC(무살렘, 인플레 억제 위해 인상 더)",
+     "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+    },
+    {
+     "name": "블룸버그(주식·유가 상승분 반납, 국채 상승)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/treasuries-rise-as-gains-fade-for-us-stocks-and-oil-prices"
+    },
+    {
+     "name": "CNBC(미 국채 금리, 추가 인상 가늠)",
+     "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html"
+    },
+    {
+     "name": "블룸버그(골드만, 2027 미국 성장률 전망 하향)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/goldman-sachs-cuts-2027-us-growth-forecast-after-market-wobbles"
+    }
+   ]
+  },
+  {
+   "kicker": "에너지 · 중동 · 해운",
+   "path": [
+    "호르무즈 피격 주장",
+    "유가",
+    "교역 비용"
+   ],
+   "title": "이란 \"호르무즈 인근서 유조선 3척 또 기뢰 피격\" 주장",
+   "body": "오일프라이스는 이란 해군이 월요일 새벽 호르무즈 동쪽에서 유조선 3척이 기뢰에 맞아 불이 났다고 밝혔다고 전했다. 이란은 해당 해역이 자국이 정한 \"금지 구역\"이고 선박이 레이더를 끈 채 이동했다고 주장했으며, 독립적으로 확인되지 않았다. 같은 매체는 이라크 석유장관이 OPEC에 남으면서 증산과 쿼터 협상을 이어가겠다고 말했다고 전했다. FT는 OPEC이 사우디·UAE·이라크 등 중동 주요 산유국이 선박 공격이 이어지는 가운데에도 생산을 전쟁 전 수준으로 올렸다고 밝혔다고 전했다. 블룸버그는 트럼프 대통령이 미국산 원유를 중국에서 정제하는 방안을 협의 중이라고 말했고 성사되면 2년 가까이 만의 첫 선적이 될 수 있다고 전했다.",
+   "why": "이란 쪽 주장만으로는 사실 확인이 남아 있고, 가격은 크게 움직이지 않았다. 브렌트유는 84.83달러(전일 84.77), WTI는 77.61달러(77.20), 천연가스는 3.905달러(3.971)다. 금은 3,686.30달러(3,743.70)로 내렸다. FT는 유가 하락이 영국 10년 국채 금리를 5% 아래로 끌어내렸다고 전했다. 해협 소식은 가격보다 해운·보험 비용에 먼저 닿는다.",
+   "nums": [
+    "브렌트유",
+    "WTI 유가",
+    "천연가스",
+    "금"
+   ],
+   "src": [
+    {
+     "name": "오일프라이스(이란, 호르무즈 인근 유조선 3척 기뢰 피격 주장)",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html"
+    },
+    {
+     "name": "오일프라이스(이라크 \"OPEC 잔류, 증산 추진\")",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Vows-to-Stay-in-OPEC-as-It-Pushes-for-Higher-Oil-Production.html"
+    },
+    {
+     "name": "FT(중동 주요 산유국, 전쟁 전 수준으로 증산)",
+     "url": "https://www.ft.com/content/b2d8c075-6bcd-4dce-ae3f-0cd249a975e1?syn-25a6b1a6=1"
+    },
+    {
+     "name": "블룸버그(트럼프, 미국산 원유 중국 정제 협의)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-says-us-hopes-for-deal-to-send-oil-to-china-for-refining-mxnhrwv3"
+    },
+    {
+     "name": "FT(영국 10년 국채 금리 5% 아래로)",
+     "url": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "kicker": "중앙은행 · 일본 · 환율",
+   "path": [
+    "단칸 개선",
+    "BOJ 인상 근거",
+    "엔·금리"
+   ],
+   "title": "일본 단칸 35년 만에 최고…BOJ 인상 근거 더했다",
+   "body": "WSJ는 일본 기업 체감경기 지표가 월요일 1991년 이후 가장 높은 수준으로 올라 이번 주 회의에서 금리를 올리려는 일본은행에 근거를 더했다고 전했다. 일본은행은 12월 단칸 요약을 공개했다. 블룸버그는 ECB 정책이사회가 파블로 에르난데스 데 코스를 라가르드 총재의 후임으로 지지했다고 전했고, ECB도 차기 총재와 집행이사 2명 임명에 대한 의견을 채택했다고 밝혔다. 블룸버그는 인도 11월 물가가 6.17%로 상한을 두 달 연속 넘겼고 캐나다 물가는 2.4%로 둔화했다고 전했다.",
+   "why": "주요국 중앙은행이 이번 주 줄줄이 결정을 내린다. 엔/달러는 161.78(전일 161.56)로 소폭 올랐고 유로/달러는 1.0745(1.0762)다. 미국 10년물 금리는 4.859%(4.883%)다. 일본 쪽 인상 기대와 미국 금리 방향이 환율에 닿는 경로를 지켜볼 대목이다.",
+   "nums": [
+    "엔/달러",
+    "유로/달러",
+    "달러 지수",
+    "미국 10년"
+   ],
+   "src": [
+    {
+     "name": "WSJ(일본 기업 체감경기 35년 만에 최고, BOJ 인상 근거)",
+     "url": "https://www.wsj.com/economy/central-banking/japan-business-optimism-hits-35-year-high-in-boost-for-boj-hikes-beb7981d?mod=rss_socialeconomyfeed"
+    },
+    {
+     "name": "일본은행(단칸 12월 요약)",
+     "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm"
+    },
+    {
+     "name": "블룸버그(ECB, 데 코스 차기 총재 지지)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/ecb-endorses-de-cos-to-take-over-from-lagarde-as-president"
+    },
+    {
+     "name": "블룸버그(인도 11월 물가 6.17%)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-inflation-quickens-to-6-17-after-jumbo-rbi-hike"
+    }
+   ]
+  }
+ ],
+ "geo": {
+  "lead": "G20 정상회의가 미국 플로리다에서 열리는 가운데 트럼프와 시진핑이 관세를 두고 맞섰고, 칩 수출통제안은 네덜란드와 미 상원에서 동시에 논란이다.",
+  "nums": [
+   "브렌트유",
+   "WTI 유가",
+   "구리",
+   "위안/달러",
+   "금"
+  ],
+  "items": [
+   {
+    "title": "G20 개막, 트럼프·시진핑 관세 두고 맞서",
+    "body": "블룸버그는 G20 정상회의가 시작되자마자 세계 경제의 가장 큰 싸움 하나가 공개 무대로 번졌다고 전했다. 조선비즈·SCMP는 시 주석이 EU 지도부를 만나 무역 마찰은 대화로 풀어야 한다고 말했다고 전했다.",
+    "tag": "관세",
+    "by": "블룸버그",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins-with-cameras-on"
+   },
+   {
+    "title": "미·베트남 무역합의…美 수출품 관세 거의 철폐",
+    "body": "블룸버그는 트럼프 대통령이 베트남과 미국산 수출품 거의 전부에 대한 관세를 없애고 베트남이 항공기·농산물·방산 장비를 대규모로 사는 합의를 했다고 말했다고 전했다. 백악관 공동성명은 12월 14일 협정 협상이 실질적으로 마무리됐다고 밝혔다.",
+    "tag": "관세",
+    "by": "블룸버그",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-reach-trade-deal-cutting-tariffs-on-american-goods"
+   },
+   {
+    "title": "네덜란드 총리, G20서 ASML 대중 규제안 제기 예정",
+    "body": "CNBC는 로브 예턴 네덜란드 총리가 ASML의 중국 판매에 영향을 줄 미국의 수출통제안을 트럼프 대통령에게 문제 삼을 계획이라고 전했다.",
+    "tag": "수출통제",
+    "by": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
+   },
+   {
+    "title": "상원의원 4명, 엔비디아 AI 칩 중국 판매 중단 촉구",
+    "body": "마켓워치는 초당적 상원의원 4명이 엔비디아가 AI 칩과 서버 시스템을 파는 일부 수출 허가를 끝내라고 요구했다고 전했다. SCMP는 중국이 미국의 새 칩 규제가 통과되면 희토류 수출을 제한할 수 있다는 분석가 발언을 전했다.",
+    "tag": "수출통제",
+    "by": "마켓워치",
+    "url": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories"
+   },
+   {
+    "title": "트럼프 \"미국산 원유 중국 정제 방안 협의 중\"",
+    "body": "블룸버그는 트럼프 대통령이 중국과 미국산 원유를 보내 정제하는 합의를 추진하고 있고 성사되면 2년 가까이 만의 첫 선적이 될 수 있다고 전했다.",
+    "tag": "유가",
+    "by": "블룸버그",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-says-us-hopes-for-deal-to-send-oil-to-china-for-refining-mxnhrwv3"
+   },
+   {
+    "title": "벨기에 총리 사임에 벨기에 국채 하락",
+    "body": "블룸버그는 바르트 더베버르 총리가 사임하면서 예산 문제로 정부가 무너졌고 월요일 벨기에 국채가 떨어졌다고 전했다. 한 매체 보도다.",
+    "tag": "국채",
+    "by": "블룸버그",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/belgian-bonds-slump-after-government-collapses-over-budget"
+   }
+  ]
+ },
+ "korea": {
+  "lead": "월요일 코스피는 1.3% 반등한 5,131.24로, 코스닥은 3.7% 오른 734.17로 마감했고 원/달러는 1,324.56이다. 한국은행은 11월 수입물가가 유가 하락으로 4.1% 내렸다고 밝혔다.",
+  "nums": [
+   "코스피",
+   "코스닥",
+   "원/달러",
+   "엔/달러"
+  ],
+  "items": [
+   {
+    "title": "코스피 1.3% 반등…외국인 9,626억 순매도",
+    "body": "연합뉴스는 코스피가 66.92포인트 오른 5,131.24로 마감했고 코스닥은 3.7% 올랐다고 전했다. 네이버 증권 집계로 외국인은 코스피에서 9,626억 원 순매도했고, 개인은 3,869억 원 순매도, 기관은 4,125억 원 순매수였다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261214127900008"
+   },
+   {
+    "title": "11월 수입물가 4.1% 하락, 5개월 만에 최대 낙폭",
+    "body": "조선비즈는 한국은행이 11월 원화 기준 수입물가가 전월보다 4.1% 내렸고 전년 동월보다는 6.8% 올랐다고 밝혔다고 전했다. 전년 대비 상승률은 중동 전쟁 전인 2월 이후 가장 낮고, 한은은 국제 유가 급락 영향으로 분석했다.",
+    "by": "조선비즈",
+    "url": "https://biz.chosun.com/policy/policy_sub/2026/12/15/6WGSG2LLZJAP7FPEDRXVEXTDFU/"
+   },
+   {
+    "title": "한국은행, 13년 만에 국내 생산 금 350㎏ 매입",
+    "body": "조선비즈는 한국은행이 국내 업체가 해외로 수출하려던 금 중 350㎏을 사들여 보유량이 104.4톤에서 104.75톤으로 늘었다고 전했다. 실물 금 매입은 2013년 이후 처음이다.",
+    "by": "조선비즈",
+    "url": "https://biz.chosun.com/policy/policy_sub/2026/12/14/XQI6CLL4CNBAFOYVBMOPM64ESQ/"
+   },
+   {
+    "title": "우리은행, 신용대출 한도 1억→1,000만 원",
+    "body": "조선비즈는 우리은행이 연말 가계대출 총량 관리를 위해 15일부터 31일까지 개인 신용대출 한도를 1,000만 원으로 줄이고, 마이너스통장 한도도 5,000만 원에서 같은 수준으로 낮춘다고 전했다.",
+    "by": "조선비즈",
+    "url": "https://biz.chosun.com/stock/finance/2026/12/14/MHYULILVZ5AAVDKCUXD7HQHPHY/"
+   },
+   {
+    "title": "기업 부도여신 반년 새 1조 늘어 2.7조 육박",
+    "body": "매일경제는 부도업체 여신이 2.7조 원에 육박해 지난해 말보다 53% 늘었고 가계 쪽 부실도 함께 커졌다고 전했다.",
+    "by": "매일경제",
+    "url": "https://www.mk.co.kr/news/economy/12233754"
+   },
+   {
+    "title": "정부, 내년 성장률 '3% 후반' 가닥",
+    "body": "서울경제는 정부가 내년 성장률 전망을 3% 후반으로 잡는 방향이며 반도체 변수 때문에 4%는 신중하다고 전했다.",
+    "by": "서울경제",
+    "url": "https://www.sedaily.com/article/20126540"
+   }
+  ]
+ },
+ "decisions": [
+  {
+   "who": "유럽중앙은행",
+   "title": "차기 총재·집행이사 2명 임명 관련 의견 채택",
+   "body": "블룸버그는 정책이사회가 에르난데스 데 코스를 차기 총재로 지지했다고 전했다.",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
+  },
+  {
+   "who": "일본은행",
+   "title": "12월 단칸 요약 공개",
+   "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm"
+  },
+  {
+   "who": "백악관",
+   "title": "미국·베트남, 상호 무역협정 협상 실질 타결 공동성명",
+   "body": "12월 14일 플로리다 도럴에서 트럼프 대통령과 또 럼 서기장이 서명했다.",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/"
+  },
+  {
+   "who": "SEC",
+   "title": "2027년 상장회사회계감독위(PCAOB) 예산·회계지원수수료 승인",
+   "body": "2027년 예산 총액은 3억 4,990만 달러다.",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee"
+  },
+  {
+   "who": "백악관",
+   "title": "연준 쿡 이사 관련 청문 개최, 쿡은 불참",
+   "body": "블룸버그는 해싯 백악관 인사가 쿡에 대한 형사 수사는 없다고 말했다고 전했다. CNBC도 법무부가 사건을 추진하지 않는다고 전했다.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/hassett-says-no-criminal-probe-into-fed-s-cook-warren-weighs-in"
+  }
+ ],
+ "watch": [
+  "ECB·영란은행·일본은행 금리 결정(이번 주)",
+  "오라클 실적과 미국 물가 지표(이번 주)",
+  "연준 인사들의 추가 인상 발언",
+  "호르무즈 유조선 피격 사실 확인과 유가",
+  "G20 미중 관세·칩 수출통제 논의",
+  "쿡 연준 이사 해임 절차",
+  "코스피 외국인 순매도 지속 여부"
+ ]
+}
