@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-16",
+ "date_label": "2026년 12월 16일 수요일",
+ "basis": "미국장 12월 15일(화) 마감 기준 · 수집 자료 12월 16일 06시 기준",
+ "stamp": {
+  "day": "12.16",
+  "sub": "水 · 아침판"
+ },
+ "verdict": "S&P 500 6,900선 밑으로, 연준 윌리엄스도 긴축 시사",
+ "verdict_sub": "화요일 뉴욕증시는 하락 마감했다. S&P 500은 6,893.46(전일 6,984.58), 나스닥은 23,106.43(23,308.75), 다우는 47,713.51(48,499.55)이다. 뉴욕 연은 윌리엄스 총재는 물가를 잡으려면 금리를 더 올려야 한다고 말했고, 같은 날 나온 미국 11월 근원 생산자물가는 0.4% 올랐다. 서울장에서는 코스피가 5,010.04로 내렸고 외국인이 코스피에서 2조 8,033억 원어치를 순매도했다.",
+ "chain": [
+  "윌리엄스 \"긴축 더 필요\"",
+  "근원 PPI 전월 0.4%↑",
+  "S&P 500 6,893.46 · VIX 25.29",
+  "미국 10년 4.839% · 달러 지수 105.75",
+  "코스피 5,010.04 · 원/달러 1,339.68",
+  "브렌트유 83.12"
+ ],
+ "top": [
+  {
+   "kicker": "주식 · 중앙은행",
+   "path": [
+    "연준 인사 발언",
+    "주가 하락",
+    "채권·달러"
+   ],
+   "title": "S&P 500 6,900선 밑으로…윌리엄스 \"긴축 더 필요\"",
+   "body": "마켓워치는 다우와 나스닥이 올해 수익률 기준으로 마이너스로 돌아섰고 나스닥100에 2025년 4월 관세 충격 이후 처음으로 '데스크로스'가 나타났다고 전했다. 블룸버그는 뉴욕 연은 윌리엄스 총재가 화요일 행사에서 물가가 \"지속적으로 너무 높다\"며 금리를 더 올려야 한다고 말했다고 전했다. WSJ는 윌리엄스가 내년에도 추가 긴축이 적절할 가능성이 크다고 했다고 전했고, CNBC는 그가 인공지능(AI)의 영향도 언급했다고 전했다. 블룸버그는 JP모건이 긴축 여건과 AI 사이클 위험을 이유로 2027년 S&P 500 전망을 월가 대형 투자은행 가운데 가장 낮은 7,700으로 내렸다고 전했다.",
+   "why": "주가가 밀리자 단기 국채가 올랐다. 블룸버그는 주식 하락이 안전자산 수요를 되살려 단기물이 상승을 이끌었다고 전했다. 미국 2년은 4.72%(12월 14일 기준, 4.74%), 10년은 4.839%(4.859%), 30년은 5.243%(5.242%)다. 공포 지수는 25.29(24.61), 달러 지수는 105.75(105.92)다.",
+   "nums": [
+    "S&P 500",
+    "나스닥",
+    "다우",
+    "공포 지수(VIX)",
+    "미국 2년",
+    "미국 10년",
+    "달러 지수"
+   ],
+   "src": [
+    {
+     "name": "마켓워치(다우·나스닥 올해 마이너스 전환)",
+     "url": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories"
+    },
+    {
+     "name": "마켓워치(나스닥100 데스크로스)",
+     "url": "https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68?mod=mw_rss_topstories"
+    },
+    {
+     "name": "블룸버그(윌리엄스 \"긴축 더 필요\")",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-15/fed-s-williams-more-tightening-needed-to-curb-inflation-video"
+    },
+    {
+     "name": "WSJ(윌리엄스 \"내년 추가 긴축 적절\")",
+     "url": "https://www.wsj.com/economy/central-banking/new-york-feds-williams-further-tightening-will-likely-be-appropriate-next-year-bcf4577a?mod=rss_socialeconomyfeed"
+    },
+    {
+     "name": "CNBC(윌리엄스, 인상과 AI 영향)",
+     "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+    },
+    {
+     "name": "블룸버그(JP모건 2027 S&P 500 전망 하향)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027"
+    },
+    {
+     "name": "블룸버그(S&P 하락에 단기 국채 상승)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/short-term-treasuries-advance-as-s-p-500-slide-spurs-haven-bids"
+    }
+   ]
+  },
+  {
+   "kicker": "물가 · 신용",
+   "path": [
+    "생산자물가",
+    "금리",
+    "신용"
+   ],
+   "title": "미국 11월 근원 PPI 0.4%↑…전체는 0.1% 하락",
+   "body": "블룸버그는 노동통계국 발표에서 식품·에너지를 뺀 생산자물가가 전월보다 0.4%, 1년 전보다 4.9% 올랐다고 전했다. 전체 생산자물가는 전월보다 0.1% 내렸고 1년 전보다는 5.7% 높았다. 블룸버그는 최근 연료비가 내렸는데도 에너지 충격이 경제 속으로 계속 번지고 있다는 신호라고 전했다. 마켓워치는 유가 하락으로 도매 물가는 내렸지만 특히 AI 관련 장비 가격에서 물가 압력이 이어졌다고 전했다.",
+   "why": "에너지가 내려도 속에서는 물가가 눌리지 않았다는 숫자가 윌리엄스 발언과 같은 날 나왔다. 10년 기대 인플레이션은 2.08%(12월 14일 기준, 2.09%), 30년 모기지 금리는 7.23%(12월 10일 기준, 7.21%)다. 신용 쪽에서는 하이일드 스프레드가 3.85%(3.80%), 투자등급 스프레드가 1.01%(0.99%)로 소폭 벌어졌다. WSJ는 소프트웨어 기업 대출의 평가손이 6년 만에 가장 크다고 전했고, FT는 KBW 은행지수가 8월 고점 대비 22% 내렸다고 전했다.",
+   "nums": [
+    "10년 기대 인플레이션",
+    "30년 모기지",
+    "하이일드 스프레드",
+    "투자등급 스프레드",
+    "미국 10년"
+   ],
+   "src": [
+    {
+     "name": "CNBC(11월 도매물가 0.1% 하락, 근원 0.4% 상승)",
+     "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+    },
+    {
+     "name": "블룸버그(근원 PPI 지속적 압력)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-15/key-us-ppi-gauge-shows-persistent-inflation-pressures-video"
+    },
+    {
+     "name": "블룸버그(에너지 충격 아직 남아 있다)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/key-gauge-of-us-producer-prices-advances-at-firm-pace"
+    },
+    {
+     "name": "마켓워치(AI 장비가 물가 압력 키워)",
+     "url": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories"
+    },
+    {
+     "name": "WSJ(소프트웨어 기업 위험 대출 타격)",
+     "url": "https://www.wsj.com/finance/investing/risky-loans-to-software-companies-are-getting-battered-7298fdf0?mod=rss_markets_main"
+    },
+    {
+     "name": "FT(미국 은행 상승세 꺾여)",
+     "url": "https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1"
+    }
+   ]
+  },
+  {
+   "kicker": "한국 · 주식·환율",
+   "path": [
+    "외국인 매도",
+    "코스피",
+    "원/달러"
+   ],
+   "title": "코스피 2.4% 하락한 5,010…외국인 2조 8,033억 순매도",
+   "body": "연합뉴스는 코스피가 15일 2.36% 내려 5,000선을 간신히 지켰다고 전했다. 네이버 증권 집계로 외국인은 코스피에서 2조 8,033억 원 순매도했고 개인은 1조 6,974억 원, 기관은 2,926억 원 순매수였다. 매일경제는 외국인이 8거래일 연속 순매도했고 이달 누적 순매도가 8조 원에 가깝다고 전했다. 블룸버그는 외국인이 글로벌 긴축 우려 속에 반도체와 은행 비중을 줄였다고 전했고, 연합뉴스는 SK하이닉스의 20조 원 자사주 매입이 끝나가 수급 악화 우려가 나온다고 전했다.",
+   "why": "주가가 밀린 날 원화도 약했다. 원/달러는 1,339.68원(전일 1,323.32원)이고 연합뉴스는 환율이 22원 넘게 급등했다고 전했다. 서울경제는 EWY 분배금에 네고 물량이 사라진 것도 원인으로 짚었다. 코스닥은 740.52(734.17)로 올랐고 엔/달러는 161.76엔(161.41)이다. 국고채 금리는 위험 회피 심리에 내렸다.",
+   "nums": [
+    "코스피",
+    "코스닥",
+    "원/달러",
+    "엔/달러"
+   ],
+   "src": [
+    {
+     "name": "연합뉴스(코스피 5,010 마감, 5천피 사수)",
+     "url": "https://www.yna.co.kr/view/AKR20261215140351008"
+    },
+    {
+     "name": "매일경제(외국인 8거래일째 매도)",
+     "url": "https://www.mk.co.kr/news/stock/12234917"
+    },
+    {
+     "name": "블룸버그(한국 증시·원화 하락, 긴축 우려)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/korea-stocks-sink-as-global-rate-hike-fears-hit-banks-and-tech"
+    },
+    {
+     "name": "연합뉴스(환율 22.1원 급등)",
+     "url": "https://www.yna.co.kr/view/AKR20261215148500002"
+    },
+    {
+     "name": "서울경제(EWY 분배금에 네고 실종)",
+     "url": "https://www.sedaily.com/article/20127132"
+    },
+    {
+     "name": "연합뉴스(SK하이닉스 자사주 매입 종료 임박)",
+     "url": "https://www.yna.co.kr/view/AKR20261215074651008"
+    }
+   ]
+  }
+ ],
+ "geo": {
+  "lead": "호르무즈에서는 카타르 LNG 운반선이 또 피격됐고, 콩고의 구리 수출 제한과 LME 알루미늄 거래 제한이 금속 공급에 닿았으며, 미국은 중국과의 무역 휴전 연장을 시사했다.",
+  "nums": [
+   "브렌트유",
+   "WTI 유가",
+   "천연가스",
+   "구리",
+   "금"
+  ],
+  "items": [
+   {
+    "title": "카타르 LNG선, 호르무즈서 또 피격",
+    "body": "오일프라이스는 카타르 LNG 운반선 알 카르사아가 월요일 호르무즈 해협을 지나다 미확인 물체에 맞아 손상됐다고 선주가 밝혔고, 일주일 새 두 번째라고 전했다. 블룸버그는 위성 자료 분석으로 카타르가 가동 가능한 LNG 설비 거의 전부를 재가동한 것으로 보인다고 전했다.",
+    "tag": "해운·LNG",
+    "by": "오일프라이스",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html"
+   },
+   {
+    "title": "콩고, 구리 생산업체 45곳 수출 일시 제한",
+    "body": "블룸버그는 콩고민주공화국 세관이 구리 생산업체 45곳의 수출을 일시적으로 제한했다고 통지문을 인용해 전했다.",
+    "tag": "구리 공급",
+    "by": "블룸버그",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/congo-customs-temporarily-bars-copper-exports-by-45-producers"
+   },
+   {
+    "title": "USTR \"미·중 무역 휴전, 연장 쪽으로\"",
+    "body": "블룸버그는 그리어 미 무역대표부 대표가 G20 정상회의가 열린 마이애미에서 미국과 중국의 무역 휴전이 연장되는 방향으로 가고 있다고 말했다고 전했다.",
+    "tag": "관세",
+    "by": "블룸버그",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-15/us-china-trade-truce-heading-for-extension-ustr-greer-video"
+   },
+   {
+    "title": "브렌트유, 2027 공급과잉 우려에 밀려",
+    "body": "오일프라이스는 걸프 긴장과 감산에도 2027년 공급 과잉 우려가 유가를 눌렀다고 전했다. 브렌트유는 83.12달러(전일 84.78), WTI는 75.92달러(77.52)다.",
+    "tag": "유가",
+    "by": "오일프라이스",
+    "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html"
+   },
+   {
+    "title": "LME, 알루미늄 거래 제한 강화",
+    "body": "WSJ는 런던금속거래소가 역사적인 공급 압박을 누그러뜨리고 질서 있는 거래를 유지하려고 알루미늄 거래 제한을 강화했다고 전했다.",
+    "tag": "알루미늄",
+    "by": "월스트리트저널",
+    "url": "https://www.wsj.com/finance/commodities-futures/lme-tightens-aluminum-trading-restrictions-to-ease-squeeze-9f07dffc?mod=rss_markets_main"
+   },
+   {
+    "title": "미 상무부, 양자·반도체 품목 허가 의무화",
+    "body": "연방관보에 따르면 산업안보국(BIS)이 일부 핵심 양자·반도체 품목에 대해 전 세계를 대상으로 하는 허가 요건을 시행한다.",
+    "tag": "수출통제",
+    "by": "연방관보",
+    "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+   }
+  ]
+ },
+ "korea": {
+  "lead": "화요일 코스피는 2.36% 내린 5,010.04, 코스닥은 740.52로 마감했고 원/달러는 1,339.68원이다. 한국은행 총재는 물가 안정에 확신이 들 때까지 대응하겠다고 말했다.",
+  "nums": [
+   "코스피",
+   "코스닥",
+   "원/달러",
+   "엔/달러"
+  ],
+  "items": [
+   {
+    "title": "한은 총재 \"물가 안정 확신 들 때까지 대응\"",
+    "body": "연합뉴스는 한국은행이 소비자물가 상승률 2%를 물가안정목표로 유지하기로 했고 총재가 물가가 목표 수준에 안정적으로 수렴한다는 확신이 들 때까지 대응하겠다고 말했다고 전했다. 매일경제는 한은이 물가상승률이 상당 기간 2%를 웃돌 것으로 본다고 전했다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261215118451002"
+   },
+   {
+    "title": "금통위원들 \"추가 인상 속도, AI·내수 보고 정해야\"",
+    "body": "연합뉴스는 금융통화위원들이 지난달 26일 기준금리를 인상하면서도 향후 추가 인상 시기와 속도는 AI 불확실성과 내수를 고려해 정해야 한다는 입장이었다고 전했다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261215161400002"
+   },
+   {
+    "title": "11월 코픽스 2년 11개월 만에 최고",
+    "body": "연합뉴스는 은행권 주택담보대출 변동금리의 기준인 코픽스가 3개월 연속 올라 2년 11개월 만에 가장 높아졌다고 전했다. 매일경제는 시중은행 변동형 주담대 금리가 오를 것이라고 전했다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261215144300002"
+   },
+   {
+    "title": "국고채 금리 일제히 하락, 3년물 3.531%",
+    "body": "연합뉴스는 15일 국고채 금리가 위험자산 회피 심리에 하락했다고 전했다. 3년물은 연 3.531%다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261215157800008"
+   },
+   {
+    "title": "저축은행 6개월 예금이 1년보다 높다",
+    "body": "매일경제는 연말에 만기를 분산하려는 수요로 6개월 만기 정기예금에 1년 만기보다 높은 금리를 주는 저축은행이 10곳으로 늘었다고 전했다.",
+    "by": "매일경제",
+    "url": "https://www.mk.co.kr/news/economy/12234447"
+   }
+  ]
+ },
+ "decisions": [
+  {
+   "who": "미 상무부 산업안보국",
+   "title": "핵심 양자·반도체 품목에 전 세계 허가 요건 시행",
+   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+  },
+  {
+   "who": "유럽연합 집행위원회",
+   "title": "2027년 상반기 EU 채권 최대 1,100억 유로 발행 계획",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2827"
+  },
+  {
+   "who": "한국은행",
+   "title": "금융통화위원회 의사록(2026년 제23차, 11월 26일 회의) 공개",
+   "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11067843&menuNo=200690"
+  },
+  {
+   "who": "미 통화감독청",
+   "title": "결제용 스테이블코인 발행사 인가·면제 신청 접수, 인가 지침서 공개",
+   "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html"
+  },
+  {
+   "who": "미 재무부",
+   "title": "인신매매·사기 단지 조력자 제재",
+   "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4368172"
+  },
+  {
+   "who": "미 증권거래위원회",
+   "title": "2027년 상장회사회계감독위 예산·회계지원수수료 승인",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee"
+  }
+ ],
+ "watch": [
+  "ECB·영란은행·일본은행 금리 결정(이번 주)",
+  "연준 인사들의 추가 긴축 발언",
+  "ECB 차기 총재 임명 절차(유럽의회 지지 이후)",
+  "마이크론 실적과 메모리 반도체 논쟁",
+  "호르무즈 LNG 운반선 피격 경과와 유가",
+  "미·중 무역 휴전 연장 확정 여부",
+  "코스피 외국인 순매도 지속 여부"
+ ]
+}
