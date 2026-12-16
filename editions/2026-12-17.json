@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-17",
+ "date_label": "2026년 12월 17일 목요일",
+ "basis": "미국장 12월 16일(수) 마감 기준 · 수집 자료 12월 17일 06시 기준",
+ "stamp": {"day": "12.17", "sub": "木 · 아침판"},
+ "verdict": "주가는 반등했지만 장기금리·달러·유가가 함께 올랐다",
+ "verdict_sub": "수요일 뉴욕증시는 올랐다. S&P 500은 6,974.08(전일 6,893.46), 나스닥은 23,448.50(23,106.43), 다우는 47,916.42(47,713.51)다. 같은 날 미국 10년 금리는 4.895%(4.839%), 달러 지수는 106.59(105.72), 브렌트유는 86.59달러(83.17)로 올랐다. 미국 11월 소매판매는 보합이었고, 서울에서는 원/달러가 1,355.04원으로 올랐으며 코스피는 5,039.69로 마감했다.",
+ "chain": [
+  "미 소매판매 보합 · 기업활동 9개월 만에 최저 속도",
+  "베선트 \"연준이 앞을 안 본다\"",
+  "S&P 500 6,974.08 · VIX 23.69",
+  "미국 10년 4.895% · 달러 지수 106.59",
+  "원/달러 1,355.04 · 코스피 5,039.69",
+  "브렌트유 86.59"
+ ],
+ "top": [
+  {
+   "kicker": "주식 · 채권",
+   "path": ["주가 반등", "장기금리 상승", "달러 강세"],
+   "title": "S&P 500 6,974로 반등…10년물은 4.895%로 올랐다",
+   "body": "WSJ는 기술 업계의 거래 소식으로 AI 우려가 누그러지며 증시가 이번 주 초 손실을 일부 되찾고 상승 마감했다고 전했다. 블룸버그는 경기 지표를 둘러싼 엇갈린 신호 속에 미 국채가 대체로 내렸고 장기물이 부진해 수익률 곡선이 계속 가팔라졌다고 전했다. 블룸버그는 베선트 재무장관이 연준이 미래를 내다보는 방식으로 금리를 정하지 않는다고 말했고, 금리를 너무 올릴 수 있다는 우려가 최근 증시 매도에 영향을 줬다는 뜻을 비쳤다고 전했다.",
+   "why": "주가가 오른 날에도 장기금리는 올랐다. 미국 2년은 4.67%(12월 15일 기준, 4.72%), 10년은 4.895%(4.839%), 30년은 5.298%(5.243%)다. 달러 지수는 106.59(105.72)이고, WSJ는 달러가 거의 2년 만의 최고 수준이며 AI가 끌어올린 강세라며 '칩달러'라 불렀다고 전했다. 공포 지수는 23.69(25.40)다.",
+   "nums": ["S&P 500", "나스닥", "다우", "공포 지수(VIX)", "미국 2년", "미국 10년", "미국 30년", "달러 지수"],
+   "src": [
+    {"name": "WSJ(기술 거래 소식에 증시 상승)", "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2?mod=rss_markets_main"},
+    {"name": "블룸버그(국채 하락, 수익률 곡선 가팔라짐)", "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-treasuries-slip-on-data-as-yield-curve-extends-steepening"},
+    {"name": "블룸버그(베선트, 연준 비판)", "url": "https://www.bloomberg.com/news/articles/2026-12-16/bessent-says-fed-looking-backwards-signals-it-s-hitting-stocks"},
+    {"name": "WSJ(AI가 끌어올린 달러 강세)", "url": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b?mod=rss_markets_main"}
+   ]
+  },
+  {
+   "kicker": "경기 · 신용",
+   "path": ["소비·생산 지표", "물가 부담", "신용·주택"],
+   "title": "11월 미국 소매판매 보합…휘발유 하락이 가렸다",
+   "body": "WSJ는 11월 소매판매가 7,487억 달러로 10월과 같았고 이코노미스트 예상도 보합이었다고 전했다. 블룸버그는 휘발유 매출 감소가 다른 품목의 견조한 지출을 가렸고 13개 품목 가운데 10개에서 지출이 늘었다고 전했다. 같은 날 블룸버그는 미국 기업활동이 9개월 만에 가장 느리게 늘었고, 고물가·불확실성·금융시장 변동성·금리 상승이 기업을 짓눌렀다고 전했다. 11월 제조업 생산은 3개월 만에 처음 줄었다.",
+   "why": "소비는 버티는데 기업활동은 느려지는 숫자가 한꺼번에 나왔다. 10년 기대 인플레이션은 2.07%(12월 15일 기준, 2.08%), 30년 모기지 금리는 7.23%(12월 10일 기준, 7.21%)다. 하이일드 스프레드는 3.91%(3.85%), 투자등급 스프레드는 1.03%(1.01%)로 소폭 벌어졌다. CNBC는 12월 주택건설업 심리가 15년 만의 최저로 떨어졌다고 전했고, FT는 미국 기업 재무책임자들이 연준 금리 인상에도 강한 물가 압력이 이어질 것으로 본다고 전했다.",
+   "nums": ["10년 기대 인플레이션", "30년 모기지", "하이일드 스프레드", "투자등급 스프레드", "미국 10년"],
+   "src": [
+    {"name": "미 센서스(11월 소매판매)", "url": "https://www.census.gov/retail/index.html"},
+    {"name": "WSJ(11월 소매판매 보합)", "url": "https://www.wsj.com/business/retail/u-s-retail-sales-remained-stable-in-november-51bd0ac8?mod=rss_socialeconomyfeed"},
+    {"name": "블룸버그(소매판매 보합, 휘발유가 가려)", "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-retail-sales-flat-as-gas-price-drop-masks-broad-resilience"},
+    {"name": "블룸버그(기업활동 9개월 만에 최저 속도)", "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-business-activity-expands-at-slowest-pace-in-nine-months"},
+    {"name": "블룸버그(제조업 생산 감소)", "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-manufacturing-output-declines-for-first-time-since-august"},
+    {"name": "CNBC(주택건설업 심리 15년 최저)", "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html"},
+    {"name": "FT(기업, 2027년 가격 인상 예상)", "url": "https://www.ft.com/content/7d6e8cc1-1af4-4a09-92fc-2bf763587b83?syn-25a6b1a6=1"}
+   ]
+  },
+  {
+   "kicker": "에너지 · 해운",
+   "path": ["유조선 피격", "유가", "가스"],
+   "title": "브렌트유 86.59달러로 반등…이라크 앞바다 유조선 피격",
+   "body": "오일프라이스는 미국 원유 재고가 예상 밖으로 줄고 이라크 앞바다 유조선에 드론 공격이 이틀째 이어지면서 유가가 4개월 최저 부근에서 3% 넘게 올랐다고 전했다. 블룸버그는 이란이 중동 상선에 대한 공격을 넓혔지만 걸프 지역 원유 흐름은 아직 견조하다고 전했다. FT는 미국과 이스라엘이 전쟁을 시작한 뒤 가장 심한 공격이 몰린 주간 가운데 하나라고 전했다.",
+   "why": "공격은 늘었지만 원유 흐름이 유지돼 유가는 하락 뒤 반등한 수준이다. 브렌트유는 86.59달러(83.17), WTI는 78.84달러(76.08), 미국 천연가스는 3.927달러(3.852)다. 오일프라이스는 유럽 천연가스 가격이 9월 이후 처음 메가와트시당 70유로 밑으로 내렸다고 전했다.",
+   "nums": ["브렌트유", "WTI 유가", "천연가스", "달러 지수"],
+   "src": [
+    {"name": "오일프라이스(이라크 앞바다 유조선 피격, 유가 반등)", "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Jumps-as-Drones-Hit-Tankers-Off-Iraq-for-a-Second-Day.html"},
+    {"name": "블룸버그(이란, 공격 확대·원유 흐름 유지)", "url": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong"},
+    {"name": "FT(이란, 호르무즈 일대 유조선 공격 강화)", "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1"},
+    {"name": "오일프라이스(유럽 가스 70유로 밑)", "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Price-Drops-Below-70-for-First-Time-Since-September.html"}
+   ]
+  }
+ ],
+ "geo": {
+  "lead": "이란의 유조선 공격이 넓어졌고, 카타르는 호르무즈 수출 유지를 위해 낡은 LNG선을 구하며, EU와 인도는 자유무역협정에 서명했다.",
+  "nums": ["브렌트유", "WTI 유가", "천연가스", "엔/달러", "금"],
+  "items": [
+   {"title": "이란, 유조선 공격 넓혔지만 원유 흐름 유지", "body": "블룸버그는 이란이 중동 상선에 대한 대규모 공격을 벌였고 선박 간 환적 작업을 더 겨냥했지만 걸프 지역 원유 흐름은 견조하다고 전했다.", "tag": "해운·유가", "by": "블룸버그", "url": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong"},
+   {"title": "카타르, 낡은 LNG선 임차 추진", "body": "블룸버그는 카타르가 호르무즈 해협을 통한 수출을 유지하려고 오래된 LNG 운반선을 빌리려 하고 있고, 페르시아만을 빠져나가는 선박 공격이 이어지고 있다고 전했다.", "tag": "해운·LNG", "by": "블룸버그", "url": "https://www.bloomberg.com/news/articles/2026-12-16/qatar-seeks-older-lng-ships-to-boost-flows-through-hormuz"},
+   {"title": "EU·인도, 자유무역협정 서명", "body": "EU 집행위는 EU와 인도가 브뤼셀 정상회담에서 자유무역협정에 서명했다고 밝혔다. 블룸버그는 트럼프의 관세 전쟁과 중국의 핵심 광물 수출 제한이 두 쪽의 관계 다변화를 부추겼다고 전했다.", "tag": "관세·무역", "by": "EU 집행위·블룸버그", "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"},
+   {"title": "중국 \"트럼프, 반도체 수출 확대 용의\"", "body": "FT는 중국 국영 매체를 인용해 트럼프와 시진핑이 반도체에서 협력하기로 했고 트럼프가 더 많은 반도체를 수출할 수 있다고 제안했다고 전했다. 미국 쪽 확인은 수집 자료에 없다.", "tag": "수출통제", "by": "FT", "url": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536?syn-25a6b1a6=1"},
+   {"title": "독일 의회, 약 210억 유로 방산 계약 승인", "body": "블룸버그는 독일 의원들이 약 210억 유로 규모의 군 조달 계약 15건을 승인했고, 이 가운데 엘빗의 미사일 계약은 이스라엘 사상 최대 방산 계약이라고 전했다.", "tag": "방산", "by": "블룸버그", "url": "https://www.bloomberg.com/news/articles/2026-12-16/israel-s-elbit-seals-biggest-defense-deal-on-record-with-germany"},
+   {"title": "파운드, 달러 대비 20개월 만에 최저", "body": "블룸버그는 영국 물가 지표가 예상보다 낮게 나온 뒤 파운드가 달러 대비 20개월 최저로 떨어지고 환율 변동 헤지 비용이 급등했다고 전했다.", "tag": "환율", "by": "블룸버그", "url": "https://www.bloomberg.com/news/articles/2026-12-16/pound-volatility-jumps-as-inflation-complicates-boe-rate-path"}
+  ]
+ },
+ "korea": {
+  "lead": "수요일 코스피는 5,039.69로 마감했고 코스닥은 732.52로 내렸으며 원/달러는 1,355.04원으로 올랐다. 은행 연체율과 부실징후기업 수는 늘었다.",
+  "nums": ["코스피", "코스닥", "원/달러", "엔/달러"],
+  "items": [
+   {"title": "코스피, 2%대 낙폭 딛고 5,000선 지켰다", "body": "연합뉴스는 코스피가 2% 넘게 내려 출발했다가 반등에 성공해 5,000대를 지켰다고 전했다. 매일경제는 인공지능 관련주 중심의 저가 매수가 들어와 전일보다 29.65포인트 올랐다고 전했다. 네이버 증권 집계로 외국인은 코스피에서 9,316억 원어치를 순매도했다.", "by": "연합뉴스", "url": "https://www.yna.co.kr/view/AKR20261216139551008"},
+   {"title": "원/달러 이틀 새 30원 가까이 올라 1,350원대", "body": "연합뉴스는 16일 원/달러 환율이 1,350원대로 오르며 한 달여 만의 최고치를 기록했다고 전했다. 15시 30분 기준가는 1,350.0원(5.6원 상승)이다.", "by": "연합뉴스", "url": "https://www.yna.co.kr/view/AKR20261216140500002"},
+   {"title": "은행 연체율 0.65%, 10월 기준 10년 만에 최고", "body": "연합뉴스는 국내 은행의 대출 연체율이 10월 기준 10년 만에 최고라고 전했다. 조선비즈는 금융감독원 집계로 10월 말 0.65%이고 전월 말은 0.59%이며 중소법인 연체율이 다시 1%를 넘었다고 전했다.", "by": "연합뉴스", "url": "https://www.yna.co.kr/view/AKR20261216175900002"},
+   {"title": "부실징후기업 308곳, 1년 새 40% 가까이 늘었다", "body": "조선비즈는 금융감독원 집계로 올해 정기 신용위험평가에서 부실징후기업이 308곳으로 지난해 221곳보다 39.4% 늘어 최근 5년 중 가장 많고, 대기업과 부동산업종에서 늘었다고 전했다.", "by": "조선비즈", "url": "https://biz.chosun.com/stock/finance/2026/12/16/OXAHNJ4AC5BNRHYQCHP64JJZZQ/"},
+   {"title": "한은 총재 \"본점 지방 이전, 대외신인도에 부정적\"", "body": "연합뉴스는 신현송 한국은행 총재가 한은 본점은 금융결제 기간망이 있는 경제·금융 중심지에 있어야 하며 정부의 지방 이전 움직임이 중앙은행 제도에 대한 신뢰를 훼손할 수 있다고 말했다고 전했다.", "by": "연합뉴스", "url": "https://www.yna.co.kr/view/AKR20261216138451002"}
+  ]
+ },
+ "decisions": [
+  {"who": "미 무역대표부", "title": "멕시코 제조업 과잉설비 관행을 301조상 조치 대상으로 판정", "body": "무역대표부는 멕시코의 제조업 구조적 과잉설비·생산 관련 관행이 불합리하고 미국 통상에 부담을 주어 301조에 따라 조치할 수 있다고 판단했다.", "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25558/notice-of-determination-in-the-section-301-investigation-of-acts-policies-and-practices-of-mexico"},
+  {"who": "미 상무부", "title": "배터리·파생품 수입 232조 국가안보 조사, 의견 수렴", "body": "상무장관이 11월 3일 시작한 조사로, 범위에 배터리와 부품, 배터리 에너지저장장치가 포함된다.", "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25552/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of"},
+  {"who": "미 센서스국", "title": "11월 소매판매 7,487억 달러, 전월과 사실상 같아", "body": "전월 대비 변화율은 0.0%이고 10월은 0.3% 증가로 수정됐다.", "url": "https://www.census.gov/retail/index.html"},
+  {"who": "연준 보우먼 이사", "title": "「미국 경제의 교차 흐름과 통화정책 전망」 연설", "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"},
+  {"who": "통화감독청", "title": "굴드 청장, 상원 은행위에서 기관 우선순위 증언", "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-116.html"},
+  {"who": "EU 집행위원회", "title": "EU·인도 자유무역협정 서명", "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"},
+  {"who": "백악관", "title": "G20 마이애미 정상회의 '도랄 선언' 발표", "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"}
+ ],
+ "watch": [
+  "ECB·영란은행·일본은행 금리 결정(이번 주)",
+  "연준 인사와 베선트 재무장관의 금리 논쟁",
+  "원/달러 1,350원대 유지 여부",
+  "코스피 외국인 순매도 지속 여부",
+  "이란 유조선 공격과 호르무즈 원유·LNG 흐름",
+  "미·중 반도체 협력 발언의 구체화 여부",
+  "은행주 약세와 신용 스프레드"
+ ]
+}
