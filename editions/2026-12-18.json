@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-18",
+ "date_label": "2026년 12월 18일 금요일",
+ "basis": "미국장 12월 17일(목) 마감 기준 · 수집 자료 12월 18일 06시 기준",
+ "stamp": {"day": "12.18", "sub": "金 · 아침판"},
+ "verdict": "기술주가 급등한 날 유럽은 금리를 올렸고 장기금리도 올랐다",
+ "verdict_sub": "목요일 뉴욕증시는 크게 올랐다. S&P 500은 7,196.60(전일 6,974.08), 나스닥은 24,420.18(23,448.50), 다우는 48,973.79(47,916.42)다. 같은 날 미국 10년 금리는 4.971%(4.895%), 30년은 5.364%(5.298%)로 올랐고 브렌트유는 89.46달러(86.18)로 올랐다. 유럽중앙은행은 기준금리를 2.75%로 올렸고, 영란은행은 5대 4 표결로 4%를 유지했다. 서울에서는 코스피가 5,153.66으로 2.26% 올랐다.",
+ "chain": [
+  "ECB 3번째 인상 · 영란은행 4% 동결(5대 4)",
+  "연준 해맥 \"내년 몇 차례 더 인상\"",
+  "S&P 500 7,196.60 · VIX 20.32",
+  "미국 10년 4.971% · 달러 지수 106.05",
+  "브렌트유 89.46 · 유조선 공격",
+  "코스피 5,153.66 · 원/달러 1,340.12"
+ ],
+ "top": [
+  {
+   "kicker": "주식 · 채권",
+   "path": ["기술주 급등", "장기금리 상승", "공포 지수 하락"],
+   "title": "나스닥 4.1% 급등…미 10년물은 4.971%로 올랐다",
+   "body": "블룸버그는 목요일 미국 증시가 기술주 반등에 힘입어 크게 올랐고, 인공지능 관련 소식이 잇따라 투자 심리를 되살렸다고 전했다. FT는 엔비디아가 변동 심했던 몇 주 뒤 상승을 이끌었다고 전했다. CNBC는 주가가 회복하고 유가가 오르는 가운데 국채 금리가 계속 올랐다고 전했다.",
+   "why": "주가가 오른 날 장기금리도 같이 올랐다. 미국 2년은 4.71%(12월 16일 기준, 4.67%), 10년은 4.971%(4.895%), 30년은 5.364%(5.298%)다. 공포 지수는 20.32(23.77)로 내렸고 달러 지수는 106.05(106.62)로 내렸다. 러셀 2000은 2,667.86(2,606.77)이다.",
+   "nums": ["S&P 500", "나스닥", "다우", "러셀 2000", "공포 지수(VIX)", "미국 2년", "미국 10년", "미국 30년", "달러 지수"],
+   "src": [
+    {"name": "블룸버그(AI 낙관 복귀, 기술주 급등)", "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-stock-futures-rally-as-tech-rebound-gathers-fresh-momentum"},
+    {"name": "FT(나스닥, 연말 AI주 랠리)", "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1"},
+    {"name": "CNBC(주가 회복·유가 상승 속 국채 금리 상승)", "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html"},
+    {"name": "WSJ(기술주 급등)", "url": "https://www.wsj.com/finance/stocks/tech-stocks-surge-5a3528f9?mod=rss_markets_main"}
+   ]
+  },
+  {
+   "kicker": "중앙은행",
+   "path": ["유럽 금리 인상", "영국 동결", "연준 인상 발언"],
+   "title": "ECB, 올해 세 번째 인상…기준금리 2.75%",
+   "body": "FT는 ECB가 기준금리를 0.25%포인트 올려 2.75%로 했고, 에너지 가격이 크게 내렸는데도 물가 전망을 올려 잡았다고 전했다. 블룸버그는 이란 전쟁이 물가를 밀어 올려 인플레이션이 목표를 크게 웃돈다며 올해 세 번째 인상이라고 전했고, ECB 관계자들이 추가 긴축 가능성을 열어 두고 있다고 관계자를 인용해 전했다. 영란은행은 정책금리를 4%로 유지했다. 블룸버그는 5대 4의 표결이었고 시장은 인상을 예상했다고 전했으며, 다음 회의인 2월 인상도 가능하다고 밝혔다고 전했다. 덴마크 중앙은행은 ECB를 따라 0.25%포인트 올렸다.",
+   "why": "유럽은 올렸고 영국은 멈췄지만 모두 인상 가능성을 닫지 않았다. 블룸버그는 클리블랜드 연은 해맥 총재가 내년에 몇 차례 더 금리를 올려야 한다고 말했다고 전했다. 시카고 연은 굴스비 총재는 앞으로 금리 경로가 물가가 목표로 내려오는 속도에 달렸다고 말했다. 유로/달러는 1.0728(1.0760), 달러 지수는 106.05(106.62)다.",
+   "nums": ["유로/달러", "달러 지수", "미국 2년", "미국 10년", "엔/달러"],
+   "src": [
+    {"name": "ECB(통화정책 결정)", "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"},
+    {"name": "FT(ECB, 2.75%로 인상)", "url": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1"},
+    {"name": "블룸버그(ECB 세 번째 인상)", "url": "https://www.bloomberg.com/news/articles/2026-12-17/ecb-hikes-for-third-time-to-combat-iran-war-boost-to-inflation"},
+    {"name": "영란은행(정책금리 4% 유지)", "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"},
+    {"name": "블룸버그(영란은행 동결, 2월 인상 가능)", "url": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-holds-rates-says-february-hike-is-possible"},
+    {"name": "블룸버그(연준 해맥, 내년 몇 차례 더 인상)", "url": "https://www.bloomberg.com/news/articles/2026-12-17/fed-s-hammack-says-a-few-more-rate-hikes-needed-in-2027"},
+    {"name": "블룸버그(연준 굴스비, 금리 경로는 물가 둔화 속도에 달려)", "url": "https://www.bloomberg.com/news/articles/2026-12-17/fed-s-goolsbee-says-fed-rate-path-depends-on-disinflation-pace"}
+   ]
+  },
+  {
+   "kicker": "부동산 · 물가",
+   "path": ["주택 지표 약세", "수입물가", "모기지 금리"],
+   "title": "11월 미국 주택착공 7.1% 감소…연율 119만 채",
+   "body": "미 센서스국은 11월 주택착공이 계절 조정 연율 119만 1천 채로 10월 수정치 128만 2천 채보다 7.1% 줄었다고 발표했다. WSJ는 경제학자 예상보다 큰 감소이고 1년 전보다 9.7% 줄었다고 전했다. 블룸버그는 기존주택 계약 지수가 높은 금리 때문에 사상 최저로 또 떨어졌다고 전했다. 같은 날 WSJ는 11월 수입물가가 0.8% 올랐다고 전했고, 블룸버그는 자본재 가격이 월간 기준 사상 최대로 올랐다고 전했다. 블룸버그는 신규 실업수당 청구가 사이버 공격으로 일부 주 시스템이 멈춘 영향에 1960년대 수준으로 떨어졌다고 전했다.",
+   "why": "집을 짓고 사는 쪽은 약해졌는데 수입 가격은 올랐다. 30년 모기지 금리는 7.15%(7.23%)이고 10년 기대 인플레이션은 2.09%(12월 16일 기준, 2.07%)다. 하이일드 스프레드는 3.89%(3.91%), 투자등급 스프레드는 1.03%(1.03%)다. 실업수당 청구 감소에는 일부 주 시스템이 멈춘 영향이 섞여 있다고 블룸버그는 전했다.",
+   "nums": ["30년 모기지", "10년 기대 인플레이션", "하이일드 스프레드", "투자등급 스프레드", "미국 10년"],
+   "src": [
+    {"name": "미 센서스(11월 신규 주택착공)", "url": "https://www.census.gov/construction/nrc/index.html"},
+    {"name": "WSJ(주택착공 예상보다 크게 감소)", "url": "https://www.wsj.com/economy/housing/u-s-housing-starts-fall-more-than-expected-650e200c?mod=rss_socialeconomyfeed"},
+    {"name": "블룸버그(기존주택 계약 사상 최저)", "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-pending-home-sales-fall-to-fresh-record-low-on-high-rates"},
+    {"name": "WSJ(11월 수입물가 상승)", "url": "https://www.wsj.com/economy/u-s-import-prices-increased-in-november-c95cd72d?mod=rss_markets_main"},
+    {"name": "블룸버그(자본재 수입가격 사상 최대 상승)", "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-import-prices-rise-on-record-increase-in-capital-goods-costs"},
+    {"name": "블룸버그(실업수당 청구, 사이버 공격 여파)", "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-jobless-claims-drop-to-181-000-amid-state-cyberattack-fallout"}
+   ]
+  }
+ ],
+ "geo": {
+  "lead": "유조선 공격이 이어져 유가가 올랐고, EU는 러시아 제재 22차 패키지를 채택했으며, 미국 의회는 중국산 차량 금지법을 통과시켰다.",
+  "nums": ["브렌트유", "WTI 유가", "달러 지수", "엔/달러", "금"],
+  "items": [
+   {"title": "유조선 공격 이어져 유가 3% 상승", "body": "CNBC는 하루 사이 페르시아만과 호르무즈 해협에서 최소 5척의 유조선이 공격받았다고 해상 안보 기관들을 인용해 전했다. 오일프라이스는 매일 이어지는 유조선 공격 보도가 공급 과잉 전망을 밀어냈다고 전했다.", "tag": "해운·유가", "by": "CNBC·오일프라이스", "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"},
+   {"title": "11월 해상 원유 수입 사상 최대", "body": "블룸버그는 중동 물량이 되살아나면서 지난달 전 세계 해상 원유 수입이 사상 최대로 늘었다고 두 해운·분석 업체를 인용해 전했다.", "tag": "유가·해운", "by": "블룸버그", "url": "https://www.bloomberg.com/news/articles/2026-12-17/world-imported-record-crude-last-month-as-gulf-oil-gushed"},
+   {"title": "EU, 러시아 제재 22차 패키지 채택", "body": "EU 집행위는 회원국이 22차 제재 패키지를 채택했다고 밝혔다. 오일프라이스는 그림자 선단 선박 74척을 더해 제재 대상이 735척이 됐고, 러시아에서 보험을 든 석유·LNG 유조선에 EU 해운 서비스가 금지된다고 전했다.", "tag": "제재·해운", "by": "EU 집행위·오일프라이스", "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2867"},
+   {"title": "미·중 무역 휴전 연장 모색", "body": "오일프라이스는 중국 상무부가 내년 1월 10일 끝나는 무역 휴전을 연장하기 위해 양국이 계속 협의하겠다고 밝혔다고 전했다. FT는 중국이 휴전 연장을 시사했다고 전했다.", "tag": "관세·무역", "by": "오일프라이스·FT", "url": "https://oilprice.com/Latest-Energy-News/World-News/China-US-to-Keep-Working-to-Extend-Trade-Truce.html"},
+   {"title": "미 의회, 중국산 차량 금지법 통과", "body": "CNBC는 의회가 '커넥티드 차량 안보법'을 통과시켜 트럼프 대통령에게 넘겼다고 전했다. 법은 중국 차량의 미국 내 운행을 막는 내용이다.", "tag": "관세·자동차", "by": "CNBC", "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"},
+   {"title": "미국 \"반도체 수출·대만 정책 불변\"", "body": "블룸버그는 한 미국 관리가 트럼프·시진핑 회담에 대한 중국 쪽 설명이 큰 변화를 시사했지만 미국의 반도체 수출 정책과 대만 지위는 바뀌지 않았다고 말했다고 전했다.", "tag": "수출통제", "by": "블룸버그", "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-policy-on-chip-exports-taiwan-unchanged-official-says"}
+  ]
+ },
+ "korea": {
+  "lead": "목요일 코스피는 5,153.66으로 2.26% 올랐고 외국인은 11월 국내 주식을 20조 원 가까이 순매도했다. 은행권에서는 해킹 피해가 이어져 금융당국이 소집에 나섰다.",
+  "nums": ["코스피", "코스닥", "원/달러", "엔/달러"],
+  "items": [
+   {"title": "코스피 2.26% 올라 5,153선 마감", "body": "매일경제는 코스피가 미국 반도체지수 5.99% 상승의 영향으로 2거래일 연속 올랐다고 전했다. 네이버 증권 집계로 외국인은 코스피에서 4,259억 원을 순매도했고 기관은 8,578억 원을 순매수했다.", "by": "매일경제", "url": "https://www.mk.co.kr/news/stock/12237217"},
+   {"title": "원/달러 이틀 새 28원 급등 뒤 숨 고르기", "body": "서울경제는 원/달러 환율이 이틀간 28원 급등한 뒤 17일 15시 30분 기준가 1,344.8원으로 5.2원 내렸다고 전했다.", "by": "서울경제", "url": "https://www.sedaily.com/article/20128032"},
+   {"title": "외국인, 11월 주식 19.9조 원 순매도", "body": "조선비즈는 금융감독원 집계로 외국인이 11월 국내 상장주식 19조 9,210억 원을 순매도해 3개월 연속 팔았고, 채권은 2개월 연속 순투자했다고 전했다.", "by": "조선비즈", "url": "https://biz.chosun.com/stock/stock_general/2026/12/18/P5LNUW47ZJBIDIBCU4UF47O46I/"},
+   {"title": "4대 은행 모두 해킹 피해…금융위 소집", "body": "연합뉴스는 국민·신한·하나은행에 이어 우리은행에서도 해킹에 따른 개인정보 유출이 발생했다고 전했다. 금융위원회는 다음 주 5대 금융지주와 은행을 소집할 예정이라고 전했다.", "by": "연합뉴스", "url": "https://www.yna.co.kr/view/AKR20261217145451002"},
+   {"title": "한은 \"세종 이전에 최소 9,600억 원\"", "body": "매일경제는 한국은행이 본점을 세종으로 옮기는 데 최소 9,600억 원이 들고, 화폐 수급 시설을 갖춘 본점 건물 신축에만 8년 이상 걸릴 것으로 추산했다고 전했다.", "by": "매일경제", "url": "https://www.mk.co.kr/news/economy/12237082"}
+  ]
+ },
+ "decisions": [
+  {"who": "유럽중앙은행", "title": "기준금리 0.25%포인트 인상 결정", "body": "FT에 따르면 기준금리는 2.75%다.", "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"},
+  {"who": "영란은행", "title": "정책금리 4% 유지", "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"},
+  {"who": "미 센서스국", "title": "11월 신규 주택착공 연율 119만 1천 채, 전월 대비 7.1% 감소", "url": "https://www.census.gov/construction/nrc/index.html"},
+  {"who": "EU 집행위원회", "title": "러시아 제재 22차 패키지 채택", "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2867"},
+  {"who": "EU 집행위원회", "title": "SAFE 잔여 127억 유로 잠정 배분 발표", "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2877"},
+  {"who": "통화감독청", "title": "2026년 3분기 모기지 성과 보고", "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-117.html"},
+  {"who": "연준", "title": "은행 규제 20여 개 고정 금액 기준 조정안 의견 수렴", "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"}
+ ],
+ "watch": [
+  "일본은행 금리 결정과 엔 환율",
+  "오늘 미국 옵션 만기(트리플 위칭) 전후 변동성",
+  "영란은행 2월 회의와 ECB 추가 긴축 논의",
+  "연준 인사들의 금리 인상 발언",
+  "호르무즈 일대 유조선 공격과 유가",
+  "미·중 무역 휴전 연장 협의",
+  "국내 은행권 해킹 대응과 금융위 소집"
+ ]
+}
