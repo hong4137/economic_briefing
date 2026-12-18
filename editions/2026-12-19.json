@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-19",
+ "date_label": "2026년 12월 19일 토요일",
+ "basis": "미국장 12월 18일(금) 마감 기준 · 수집 자료 12월 19일 06시 기준",
+ "stamp": {"day": "12.19", "sub": "土 · 아침판"},
+ "verdict": "일본도 금리를 올렸고 유가는 주간 5% 넘게 올랐다",
+ "verdict_sub": "일본은행이 정책금리를 1.25%에서 1.5%로 올렸다. 금요일 뉴욕증시는 S&P 500이 7,301.33(전일 7,196.60), 나스닥이 24,888.18(24,420.18), 다우가 49,574.63(48,973.79)으로 마감했다. 미국 10년 금리는 4.979%(4.971%), 브렌트유는 90.42달러(89.66)다. CNBC는 유조선 공격이 호르무즈 밖으로 번져 유가가 주간 5% 넘게 올랐다고 전했다. 서울에서는 코스피가 5,150.48로 0.06% 내렸다.",
+ "chain": [
+  "일본은행 1.5% 인상 · 위원 2명 반대",
+  "연준 윌리엄스 \"금리 더 올라야\"",
+  "S&P 500 7,301.33 · VIX 17.24",
+  "미국 10년 4.979% · 달러 지수 106.42",
+  "브렌트유 90.42 · 유조선 공격 확산",
+  "코스피 5,150.48 · 원/달러 1,341.89"
+ ],
+ "top": [
+  {
+   "kicker": "중앙은행",
+   "path": ["일본 금리 인상", "엔 환율", "일본 물가"],
+   "title": "일본은행 정책금리 1.5%로 인상…31년 만의 최고",
+   "body": "연합뉴스는 일본은행이 18일 금융정책결정회의에서 정책금리를 1.25% 수준에서 1.5% 수준으로 올렸다고 전했다. FT는 일본 물가 상승세가 1년 새 가장 빠르다고 전했다. 블룸버그는 올해 세 번째 인상으로 1989년 이후 한 해 인상 횟수가 가장 많고, 위원 2명이 인상에 반대했으며 엔은 인상 뒤에도 오름폭을 유지했다고 전했다. 연합뉴스는 11월 일본 근원 소비자물가가 2.6% 올라 목표 2%를 3개월째 웃돌았다고 전했다.",
+   "why": "미국에 이어 유로존과 일본까지 금리를 올렸다고 연합뉴스는 짚었다. 가격으로는 엔/달러가 161.80(162.14)으로 내렸고 닛케이 225는 60,482.35(59,765.96)다. 달러 지수는 106.42(106.05), 미국 10년 금리는 4.979%(4.971%)다.",
+   "nums": ["엔/달러", "닛케이 225", "달러 지수", "미국 10년"],
+   "src": [
+    {"name": "일본은행(통화정책회의 후 단기금융시장 운영 지침 변경)", "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"},
+    {"name": "연합뉴스(일본은행, 1.5%로 인상)", "url": "https://www.yna.co.kr/view/AKR20261218084752073"},
+    {"name": "FT(일본은행 31년 만의 최고 금리로 인상)", "url": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1"},
+    {"name": "블룸버그(위원 2명 반대 속 인상, 엔 강세 유지)", "url": "https://www.bloomberg.com/news/articles/2026-12-18/yen-pares-gains-after-boj-raises-rates-with-two-dissents"},
+    {"name": "닛케이 아시아(1.5% 인상, 1989년 이후 최다 인상)", "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989"}
+   ]
+  },
+  {
+   "kicker": "주식 · 채권",
+   "path": ["이틀 급등 뒤 상승", "연준 인사 발언", "국채 수익률"],
+   "title": "S&P 500 7,301.33 마감…마이크론 전망에도 올랐다",
+   "body": "블룸버그는 금요일 미국 증시가 이틀간 크게 오른 뒤 마이크론의 기대에 못 미친 매출 전망 때문에 출렁였다고 전했다. CNBC는 마이크론이 이번 분기 매출이 1년 전의 거의 세 배가 될 것이라고 내다봤다고 전했다. 뉴욕 연은 윌리엄스 총재는 CNBC 인터뷰에서 인공지능이 만드는 수요가 물가를 올리고 있어 금리가 더 올라야 할 것 같다고 말했다. 블룸버그는 미 국채 수익률이 올해도 현금 수익률에 못 미쳐 40여 년 만에 가장 긴 부진이라고 전했다.",
+   "why": "주가가 오른 날 장기금리도 소폭 올랐다. 미국 2년은 4.81%(12월 17일 기준, 4.71%), 10년은 4.979%(4.971%), 30년은 5.372%(5.364%)다. 공포 지수는 17.24(20.38)로 내렸고 러셀 2000은 2,687.17(2,667.86)이다.",
+   "nums": ["S&P 500", "나스닥", "다우", "러셀 2000", "공포 지수(VIX)", "미국 2년", "미국 10년", "미국 30년"],
+   "src": [
+    {"name": "블룸버그(마이크론 전망에 미 증시 주춤)", "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm"},
+    {"name": "CNBC(마이크론, AI 투자 불안 속 연말 안심 신호)", "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"},
+    {"name": "CNBC(윌리엄스, AI 물가에 금리 인상 필요)", "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"},
+    {"name": "블룸버그(윌리엄스, 금리 더 올라야)", "url": "https://www.bloomberg.com/news/articles/2026-12-18/fed-s-williams-says-interest-rates-likely-have-to-move-higher"},
+    {"name": "블룸버그(미 국채, 현금보다 못한 최악의 구간)", "url": "https://www.bloomberg.com/news/articles/2026-12-18/treasuries-trail-cash-in-worst-stretch-in-more-than-four-decades"}
+   ]
+  },
+  {
+   "kicker": "에너지 · 해운",
+   "path": ["유조선 공격", "전쟁 보험료", "원유 가격"],
+   "title": "유조선 공격 확산에 브렌트유 주간 5% 넘게 상승",
+   "body": "CNBC는 금요일 유가가 소폭 내렸지만 유조선 공격이 늘어 주간 5% 넘게 오를 흐름이라고 전했고, 이란의 유조선 공격이 호르무즈 해협 밖으로 번졌다고 전했다. 블룸버그는 이란이 공격 범위를 넓히면서 걸프에서 원유를 싣는 유조선의 전쟁 보험료가 이미 높은 수준에서 더 오르고 있다고 전했다. 미 국무부는 18일 이란의 석유제품·석유화학 거래에 관여한 대상에 제재를 가했다고 밝혔다.",
+   "why": "공급 과잉 전망보다 공급 안보 우려가 가격을 움직이고 있다고 오일프라이스는 전했다. 브렌트유는 90.42달러(89.66), WTI는 81.60달러(81.51)이고, 일주일 전 브렌트유는 84.77달러였다. 천연가스는 3.58달러(3.61)다.",
+   "nums": ["브렌트유", "WTI 유가", "천연가스"],
+   "src": [
+    {"name": "CNBC(브렌트유 90달러 근처, 유조선 공격 확산)", "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"},
+    {"name": "블룸버그(호르무즈 전쟁 보험료 상승)", "url": "https://www.bloomberg.com/news/articles/2026-12-18/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks"},
+    {"name": "오일프라이스(유가 주간 5% 상승 흐름)", "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html"},
+    {"name": "미 국무부(이란 석유제품 거래 제재)", "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/"}
+   ]
+  }
+ ],
+ "geo": {
+  "lead": "이란의 유조선 공격이 호르무즈 밖으로 번졌고, 미국은 이란 석유제품 거래를 제재했으며, EU는 러시아 그림자 선단 단속을 넓혔다.",
+  "nums": ["브렌트유", "WTI 유가", "달러 지수", "엔/달러", "금"],
+  "items": [
+   {"title": "유조선 공격, 호르무즈 밖으로 확산", "body": "CNBC는 이란의 유조선 공격이 호르무즈 해협을 넘어 번졌고 유가가 주간 5% 넘게 오를 흐름이라고 전했다.", "tag": "해운·유가", "by": "CNBC", "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"},
+   {"title": "호르무즈 전쟁 보험료 더 올랐다", "body": "블룸버그는 이란이 공격 범위를 넓히면서 걸프발 유조선의 보험료가 이미 높은 수준에서 더 오르고 있다고 전했다.", "tag": "해운·보험", "by": "블룸버그", "url": "https://www.bloomberg.com/news/articles/2026-12-18/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks"},
+   {"title": "미국, 이란 석유제품 거래 제재", "body": "미 국무부는 18일 이란의 석유제품·석유화학 거래에 관여한 여러 대상에 제재를 가했다고 밝혔다.", "tag": "제재·유가", "by": "미 국무부", "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/"},
+   {"title": "EU 해군, 러시아 그림자 선단 의심선 승선", "body": "블룸버그는 EU 해군이 아덴만에서 러시아 그림자 선단과 연관된 것으로 의심되는 유조선에 올랐다고 전했다. EU 관할 해역 밖에서도 제재 대상 선박을 겨냥하는 단속이다.", "tag": "제재·해운", "by": "블룸버그", "url": "https://www.bloomberg.com/news/articles/2026-12-18/eu-forces-board-another-russian-shadow-fleet-tanker-outside-bloc"},
+   {"title": "유럽, 1월 1일 러시아 LNG 공급 차단", "body": "블룸버그는 유럽이 두 번째로 큰 LNG 공급원을 끊게 되며, 가스 재고가 줄고 겨울 한복판이 남은 시점이라고 전했다.", "tag": "에너지·가스", "by": "블룸버그", "url": "https://www.bloomberg.com/news/videos/2026-12-18/europe-set-to-cut-off-russian-lng-supplies-on-jan-1-video"},
+   {"title": "엔비디아, 클라우드 업체에 수출통제 보고 요구", "body": "CNBC는 엔비디아가 AI 클라우드 업체에 수출통제 위반이 알려지거나 의심되면 보고하라고 요구했다고 입수한 문서를 인용해 전했다.", "tag": "수출통제", "by": "CNBC", "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"}
+  ]
+ },
+ "korea": {
+  "lead": "코스피는 0.06% 내린 5,150.48로 마감했고 국고채 금리는 올랐다. 한국은행 본점 지방 이전을 둘러싼 갈등이 커졌고, 서울 전역은 토지거래허가구역이 6개월 연장됐다.",
+  "nums": ["코스피", "코스닥", "원/달러", "엔/달러"],
+  "items": [
+   {"title": "코스피 0.06% 내려 5,150선 마감", "body": "연합뉴스는 코스피가 18일 소폭 내려 5,150.48에 마감했고 코스닥은 0.5% 올랐다고 전했다.", "by": "연합뉴스", "url": "https://www.yna.co.kr/view/AKR20261218124900008"},
+   {"title": "원/달러 이틀째 하락…1,338.1원", "body": "연합뉴스는 원/달러 환율이 유럽과 일본의 금리 인상에 따른 달러 약세로 이틀 연속 내려 15시 30분 기준가 1,338.1원이 됐다고 전했다.", "by": "연합뉴스", "url": "https://www.yna.co.kr/view/AKR20261218132100002"},
+   {"title": "국고채 금리 일제히 상승…3년물 3.543%", "body": "연합뉴스는 18일 국고채 금리가 일제히 올랐고 3년물이 연 3.543%였으며 외국인의 국채선물 매도가 이어졌다고 전했다.", "by": "연합뉴스", "url": "https://www.yna.co.kr/view/AKR20261218142500008"},
+   {"title": "한은 본점 이전 반발…직원 절반 집회", "body": "연합뉴스는 한국은행 직원 절반 이상이 본점 지방 이전에 반발해 29년 만에 장외집회에 나섰다고 전했다. 이재명 대통령은 정책 독립성이 예외의 근거가 될 수 없다고 말했다. 블룸버그 이코노믹스는 이전이 통화정책에는 영향이 없지만 신뢰성 위험을 낳을 수 있다고 짚었다.", "by": "연합뉴스", "url": "https://www.yna.co.kr/view/AKR20261218138600002"},
+   {"title": "서울 전역·경기 12곳 토허구역 6개월 연장", "body": "연합뉴스는 국토교통부가 작년 10·15 대책으로 지정한 서울 전역과 경기 12개 지역의 토지거래허가구역을 6개월 연장했다고 전했다.", "by": "연합뉴스", "url": "https://www.yna.co.kr/view/AKR20261218107100003"},
+   {"title": "물가지수 개편…올해 집세 상승률 1.1→1.4%", "body": "조선비즈는 국가데이터처가 전월세 조사를 현장조사에서 임대차 신고자료 활용으로 바꾸면서 올해 1~11월 집세 상승률이 1.1%에서 1.4%로 높아졌다고 전했다.", "by": "조선비즈", "url": "https://biz.chosun.com/policy/policy_sub/2026/12/18/FA6IE2PWBJGIPJVCSV5F4KYEMM/"}
+  ]
+ },
+ "decisions": [
+  {"who": "일본은행", "title": "12월 회의 후 단기금융시장 운영 지침 변경 공표", "body": "연합뉴스에 따르면 정책금리는 1.25%에서 1.5%로 올랐다.", "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"},
+  {"who": "미 국무부", "title": "이란 석유제품·석유화학 거래 제재", "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/"},
+  {"who": "유럽중앙은행", "title": "임금 추적지표 2027년 2.7% 공표", "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"},
+  {"who": "EU 집행위원회", "title": "철강 관세쿼터 배분 갱신", "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852"},
+  {"who": "미 경제분석국", "title": "2026년 3분기 국제거래·투자 포지션 발표", "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"},
+  {"who": "통화감독청", "title": "12월 집행조치 발표", "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-118.html"}
+ ],
+ "watch": [
+  "일본은행 추가 인상 신호와 엔 환율",
+  "연준 인사들의 금리 인상 발언",
+  "호르무즈 일대 유조선 공격과 유가",
+  "다음 주 금융위의 5대 금융지주·은행 소집",
+  "한국은행 본점 이전을 둘러싼 갈등",
+  "유럽의 러시아 LNG 공급 차단과 가스 가격"
+ ]
+}
