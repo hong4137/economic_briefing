@@ -1,0 +1,258 @@
+{
+ "date": "2026-12-22",
+ "date_label": "2026년 12월 22일 화요일",
+ "basis": "미국장 12월 21일(월) 마감 기준 · 수집 자료 12월 22일 06시 기준",
+ "stamp": {
+  "day": "12.22",
+  "sub": "火 · 아침판"
+ },
+ "verdict": "미 10년 금리 5% 넘었고 코스피는 2.7% 올랐다",
+ "verdict_sub": "월요일 뉴욕증시는 S&P 500이 7,349.16(전일 7,301.33), 나스닥이 25,017.28(24,888.18), 다우가 49,799.83(49,574.63)으로 마감했다. 미국 10년 금리는 5.01%(4.979%)로 5%를 넘었고 30년은 5.399%(5.372%)다. 브렌트유는 90.70달러(90.02)로 올랐고 호르무즈에서는 선박 공격이 이어졌다. 미 상원은 AI 칩 수출통제 법안을 통과시켰고 중국은 조치를 경고했다. 서울에서는 코스피가 5,290.34로 2.7% 올랐다.",
+ "chain": [
+  "미 상원 AI 칩 수출통제 법안 통과",
+  "미국 10년 5.01% · 30년 5.399%",
+  "S&P 500 7,349.16 · VIX 16.96",
+  "달러 지수 106.21 · 원/달러 1,333.07",
+  "브렌트유 90.70 · 호르무즈 선박 피격",
+  "코스피 5,290.34 · 외국인 4,757억 순매도"
+ ],
+ "top": [
+  {
+   "kicker": "채권 · 금리",
+   "path": [
+    "10년 금리 5%",
+    "물가 지표 대기",
+    "신용 스프레드"
+   ],
+   "title": "미국 10년 금리 5.01%…5% 선을 넘어섰다",
+   "body": "CNBC는 월요일 오전 미 국채 수익률이 거의 변동이 없었고, 투자자들이 휴일이 낀 짧은 주간과 핵심 물가 지표를 기다린다고 전했다. 블룸버그는 연준이 선호하는 물가 지표가 긴축 계획을 굳힐 것이라는 뉴스레터를 냈고, 월간 물가 압력은 식었지만 경제의 부담은 이어진다고 짚었다. WSJ는 AI 관련 부채의 높은 가산금리가 투자 붐이 꺼질 위험을 반영한다고 전했다.",
+   "why": "주가가 오른 날에도 장기금리는 올랐다. 미국 10년은 5.01%(4.979%), 30년은 5.399%(5.372%)이고 2년은 4.81%(12월 18일 기준, 4.81%)다. 하이일드 스프레드는 3.65%p(12월 18일 기준, 3.71)로 좁혀졌고 달러 지수는 106.21(106.29)이다.",
+   "nums": [
+    "미국 2년",
+    "미국 10년",
+    "미국 30년",
+    "하이일드 스프레드",
+    "달러 지수"
+   ],
+   "src": [
+    {
+     "name": "CNBC(휴일 주간 국채 수익률 보합)",
+     "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+    },
+    {
+     "name": "블룸버그(연준 선호 물가 지표, 긴축 계획 굳힐 것)",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-21/fed-s-favorite-inflation-gauge-to-cement-tightening-plans"
+    },
+    {
+     "name": "WSJ(AI 부채 경고 신호에 주식 투자자 긴장)",
+     "url": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=rss_markets_main"
+    }
+   ]
+  },
+  {
+   "kicker": "수출통제 · 반도체",
+   "path": [
+    "AI 칩 수출통제",
+    "중국 대응",
+    "반도체 수출"
+   ],
+   "title": "미 상원, AI 칩 수출통제 법안 3건 통과…중국 \"조치\" 경고",
+   "body": "SCMP는 미 상원이 일요일 엔비디아 사태 여파로 칩 수출을 조이는 법안 세 건을 통과시켰고 하원 승인이 남았다고 전했다. CNBC는 하원에서 관련 법안 표결이 예정됐고 상원은 만장일치로 처리했다고 전했다. BBC는 중국이 미국의 AI 칩 수출 제한 법안에 대해 조치를 취하겠다고 위협했다고 전했다. 가디언은 엔비디아 주가가 장전 거래에서 1.9% 오른 143.92달러였다고 전했다.",
+   "why": "수출통제는 반도체 기업의 중국 매출과 미중 무역 긴장에 닿는다. 가격으로는 나스닥이 25,017.28(24,888.18), 위안/달러가 6.7055(6.7052)다. 법안은 하원 표결이 남았다.",
+   "nums": [
+    "나스닥",
+    "S&P 500",
+    "위안/달러",
+    "코스피"
+   ],
+   "src": [
+    {
+     "name": "SCMP(상원, 엔비디아 사태 뒤 칩 수출 제한 통과)",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal"
+    },
+    {
+     "name": "CNBC(상원, 칩 수출통제 법안 승인 후 하원으로)",
+     "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+    },
+    {
+     "name": "BBC(중국, 미국의 AI 칩 수출 제한에 조치 경고)",
+     "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "알자지라(상원 칩 수출통제 통과)",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "kicker": "에너지 · 해운",
+   "path": [
+    "호르무즈 공격",
+    "원유 수급",
+    "유럽 가스"
+   ],
+   "title": "호르무즈서 선박 2척 또 피격…브렌트유 90.70달러",
+   "body": "알자지라는 이란이 압박에도 굴복하지 않겠다고 밝힌 가운데 호르무즈에서 선박 두 척이 더 공격받았다고 전했다. CNBC는 루비오 국무장관이 폭스뉴스 인터뷰에서 미국이 이란 전쟁 해결에 더 가까워졌느냐는 물음에 \"아니다\"라고 답했다고 전했다. 오일프라이스는 걸프 원유 수출이 환적 등으로 전쟁 전 수준에 가깝게 회복됐다고 전했고, 유럽 천연가스 TTF는 LNG 물량이 몰려 5.2% 내린 MWh당 72.50달러였다고 전했다.",
+   "why": "공격은 계속되지만 수출이 회복돼 가격 방향이 갈렸다. 브렌트유는 90.70달러(90.02), WTI는 82.02달러(81.25)로 올랐고 미국 천연가스는 3.483달러(3.571)로 내렸다. 중국의 11월 걸프 원유 수입은 연중 최고였다.",
+   "nums": [
+    "브렌트유",
+    "WTI 유가",
+    "천연가스",
+    "구리"
+   ],
+   "src": [
+    {
+     "name": "알자지라(호르무즈서 선박 2척 또 공격)",
+     "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss"
+    },
+    {
+     "name": "CNBC(루비오, 이란 전쟁 해결 가깝지 않다)",
+     "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html"
+    },
+    {
+     "name": "오일프라이스(호르무즈 통과 원유 수출 회복)",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html"
+    },
+    {
+     "name": "오일프라이스(유럽 가스 LNG 유입에 5% 하락)",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html"
+    }
+   ]
+  }
+ ],
+ "geo": {
+  "lead": "수출통제·관세·광산 가동 중단·원유 수입이 구리, 위안, 유가에 닿았다.",
+  "nums": [
+   "브렌트유",
+   "구리",
+   "위안/달러",
+   "유로/달러",
+   "달러 지수"
+  ],
+  "items": [
+   {
+    "title": "EU·영국, 전기차 관세 부과 또 미룬다",
+    "body": "FT는 EU와 영국이 전기차 관세를 미루는 계획을 승인했다고 전했다. 블룸버그는 브렉시트 이후 두 번째 유예로 압박받는 유럽 자동차 업계에 숨통을 틔운다고 전했다.",
+    "tag": "관세·자동차",
+    "by": "FT",
+    "url": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1"
+   },
+   {
+    "title": "앵글로아메리칸, 칠레 구리광산 10일 중단",
+    "body": "WSJ는 유출 사고 뒤 칠레 환경 당국이 산티아고 식수원에 영향이 있을 수 있다고 밝혀 가동을 10일간 멈췄다고 전했다. 구리는 5.493달러(5.383)다.",
+    "tag": "구리·공급",
+    "by": "WSJ",
+    "url": "https://www.wsj.com/business/anglo-american-suspends-operations-at-chilean-copper-mine-for-10-days-after-spill-e3dc3fab?mod=rss_worldnews"
+   },
+   {
+    "title": "중국의 걸프 원유 수입, 11월 연중 최고",
+    "body": "SCMP는 이란을 뺀 걸프 7개국에서의 11월 수입이 한 달 새 29% 가까이 늘어 2,534만 톤이 됐고 사우디 물량이 59.5% 늘었다고 전했다. 중국이 비축을 채우는 중이라고 짚었다.",
+    "tag": "유가·중국",
+    "by": "SCMP",
+    "url": "https://www.scmp.com/economy/china-economy/article/3378804/chinas-oil-imports-gulf-hit-year-high-saudi-shipments-595"
+   },
+   {
+    "title": "EU, 중국 낙농품 보복관세 WTO 제소",
+    "body": "SCMP는 EU가 유럽산 유제품에 매긴 중국의 보복성 관세를 세계무역기구에 제소했다고 전했다.",
+    "tag": "무역·관세",
+    "by": "SCMP",
+    "url": "https://www.scmp.com/news/world/europe/article/3378904/eu-hits-china-wto-challenge-over-retaliatory-duties-european-dairy-products"
+   },
+   {
+    "title": "아르헨티나, 중국 자금줄로 170억 달러 상환 방어",
+    "body": "FT는 아르헨티나 경제장관이 장기 채권 매도세 뒤 170억 달러의 채권 상환 자금이 마련됐다고 밝혔다고 전했다.",
+    "tag": "신흥국 채권",
+    "by": "FT",
+    "url": "https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b?syn-25a6b1a6=1"
+   }
+  ]
+ },
+ "korea": {
+  "lead": "코스피가 메모리 반도체 매도세 진정으로 올랐고, 11월 생산자물가는 내렸으며, 금감원장은 내년 가계대출 규제 유지를 말했다.",
+  "nums": [
+   "코스피",
+   "코스닥",
+   "원/달러",
+   "엔/달러"
+  ],
+  "items": [
+   {
+    "title": "코스피 2.7% 올라 5,290 마감",
+    "body": "연합뉴스는 메모리 반도체 업종에 쏠렸던 매도세가 진정 기미를 보여 21일 코스피가 3% 가까이 올랐다고 전했다. 코스닥은 759.19로 1.64% 올랐다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261221122851008"
+   },
+   {
+    "title": "외국인 4,757억 순매도…기관은 1조3,015억 순매수",
+    "body": "네이버 증권 집계로 21일 코스피 시장에서 외국인은 4,757억 원 순매도, 기관은 1조3,015억 원 순매수, 개인은 8,689억 원 순매도였다.",
+    "by": "연합뉴스(투자자별 매매동향)",
+    "url": "https://www.yna.co.kr/view/AKR20261221123500008"
+   },
+   {
+    "title": "11월 생산자물가 4개월 만에 하락",
+    "body": "연합뉴스는 농림수산품·공산품·서비스 가격이 함께 내려 생산자물가가 4개월 만에 내림세로 돌아섰고, 한국은행이 물가 상승 압력은 여전하다고 밝혔다고 전했다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261221149700002"
+   },
+   {
+    "title": "금감원장 \"내년 가계대출 총량관리 필요\"",
+    "body": "조선비즈는 이찬진 금융감독원장이 고금리가 이어져 지방 중소기업과 취약 차주가 어려워질 것이라며 은행에 대손충당금 적립과 자본 확충을 주문했다고 전했다.",
+    "by": "조선비즈",
+    "url": "https://biz.chosun.com/stock/stock_general/2026/12/21/MVTGKZDCMU3TQOJQGZRWGOBUGA/"
+   },
+   {
+    "title": "4대 금융지주 올 순익 20조 넘길 전망",
+    "body": "매일경제는 4대 금융지주의 연간 순이익이 처음으로 20조 원을 넘을 전망이며, 가계대출이 막히자 기업대출을 늘려 이자이익을 지켰다고 전했다.",
+    "by": "매일경제",
+    "url": "https://www.mk.co.kr/news/economy/12239552"
+   },
+   {
+    "title": "부실징후 기업 308곳…금융위기 이후 최대 증가",
+    "body": "매일경제는 올해 반도체 호황에도 부실징후 기업이 2009년 금융위기 이후 가장 많이 늘었다고 전했다.",
+    "by": "매일경제",
+    "url": "https://www.mk.co.kr/news/economy/12239572"
+   }
+  ]
+ },
+ "decisions": [
+  {
+   "who": "연준",
+   "title": "대형 은행 추가 자본요건 2027년 말까지 2026년 수준 유지",
+   "body": "개정 규정이 시행될 때까지 2026년 수준으로 유지한다고 밝혔다.",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+  },
+  {
+   "who": "유럽중앙은행",
+   "title": "거시건전성 정책 전략 갱신…방출 가능한 자본 완충 확대",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
+  },
+  {
+   "who": "유럽중앙은행",
+   "title": "레인 이사 \"2026년 12월 통화정책 결정\" 연설",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf"
+  },
+  {
+   "who": "미 재무부 해외자산통제국",
+   "title": "특별지정제재대상(SDN) 명단 추가 고시",
+   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25859/notice-of-ofac-sanctions-action"
+  },
+  {
+   "who": "EU 집행위원회",
+   "title": "개정 산림전용 규정 12월 30일 적용 시작",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893"
+  },
+  {
+   "who": "영란은행",
+   "title": "머니마켓위원회 12월 회의록 공개",
+   "url": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026"
+  }
+ ],
+ "watch": [
+  "이번 주 미국 핵심 물가 지표와 10년 금리 5% 안팎의 향방",
+  "미 하원의 AI 칩 수출통제 법안 표결과 중국의 대응",
+  "호르무즈 선박 공격과 브렌트유",
+  "휴일로 짧아진 이번 주 미국장",
+  "코스피 외국인 수급 방향",
+  "새해 가계대출 총량관리"
+ ]
+}
