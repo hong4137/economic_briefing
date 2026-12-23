@@ -52,6 +52,11 @@ def is_kr(sym):
 
 
 # ---------- 시세 ----------
+class Rows(list):
+    """[(날짜, 종가)] 에 holes(바로 앞 거래일 종가가 원자료에 없는 날짜들)를 붙인 것."""
+    holes = frozenset()
+
+
 def daily(sym, rng="3mo"):
     """[(날짜, 종가)] 최근 것까지. 미국·지수·환율은 야후, 한국 종목은 다음 금융(정규장 종가)."""
     if is_kr(sym):
@@ -64,8 +69,12 @@ def daily(sym, rng="3mo"):
     r = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{quote(sym)}?range={rng}&interval=1d")["chart"]["result"][0]
     off = r["meta"].get("gmtoffset", 0)
     cl = r["indicators"]["quote"][0]["close"]
-    rows = [(datetime.fromtimestamp(t + off, timezone.utc).strftime("%Y-%m-%d"), c)
-            for t, c in zip(r.get("timestamp") or [], cl) if c is not None]
+    rows = Rows((datetime.fromtimestamp(t + off, timezone.utc).strftime("%Y-%m-%d"), c)
+                for t, c in zip(r.get("timestamp") or [], cl) if c is not None)
+    # 원자료에 종가가 빈 거래일이 있으면, 그다음 날의 "하루 변화"는 이틀치가 된다(2026-12-24 나스닥100: 12-22 가 비어 12-23 이 −0.1% 로 실림, 실제는 +1.2%쯤).
+    ts = r.get("timestamp") or []
+    rows.holes = {datetime.fromtimestamp(ts[i] + off, timezone.utc).strftime("%Y-%m-%d")
+                  for i in range(1, min(len(ts), len(cl))) if cl[i] is not None and cl[i - 1] is None}
     return rows
 
 
@@ -199,6 +208,8 @@ def back(rows, n):
 def change(rows, n, unit):
     old = back(rows, n)
     if old is None:
+        return "—"
+    if n == 1 and rows[-1][0] in getattr(rows, "holes", ()):      # 앞 거래일 값이 비어 하루 변화를 셀 수 없다
         return "—"
     last = rows[-1][1]
     return f"{last - old:+.2f}%p" if unit == "%" else pct((last / old - 1) * 100)
