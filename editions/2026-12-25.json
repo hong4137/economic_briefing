@@ -1,0 +1,290 @@
+{
+ "date": "2026-12-25",
+ "date_label": "2026년 12월 25일 금요일",
+ "basis": "미국장 12월 24일(목) 마감 기준 · 수집 자료 12월 25일 06시 기준",
+ "stamp": {
+  "day": "12.25",
+  "sub": "金 · 성탄판"
+ },
+ "verdict": "미·중 휴전 연장에 뉴욕증시 올랐고 칩 통제법은 남았다",
+ "verdict_sub": "미국과 중국이 무역휴전을 2027년 7월 10일까지 6개월 늘렸다는 소식에 성탄 전야 뉴욕증시가 올랐다. S&P 500은 0.71% 올라 7,430.93, 나스닥은 0.63% 올라 25,187.15, 다우는 0.86% 올라 50,539.15로 마감했다. 다만 트럼프 대통령이 대중국 반도체 수출통제법에 서명하겠다고 밝혀 중국 대사관이 단호한 대응을 예고했고, 미국 10년 금리는 5.03%로 5%를 웃돌았다. 서울에서는 코스피가 0.44% 올라 5,246.43으로 마감했다.",
+ "chain": [
+  "미·중 휴전 7월 10일까지 연장",
+  "S&P 500 7,430.93 · VIX 14.82",
+  "미 칩 수출통제법 서명 방침 · 중국 \"단호 대응\"",
+  "미국 10년 5.03% · 30년 모기지 7.21%",
+  "브렌트유 90.80 · 미 경유 갤런당 5달러 아래",
+  "코스피 5,246.43 · 원/달러 1,333.10"
+ ],
+ "top": [
+  {
+   "kicker": "무역 · 관세",
+   "path": [
+    "무역휴전",
+    "관세 부담",
+    "공급망"
+   ],
+   "title": "미·중 무역휴전 6개월 연장…2027년 7월 10일까지",
+   "body": "알자지라는 베선트 재무장관과 그리어 무역대표부 대표가 휴전을 2027년 7월 10일까지 늘린다고 밝혔다고 전했다. SCMP는 중국 상무부가 지난주 마이애미에서 열린 시진핑 주석과 트럼프 대통령의 회담 뒤 1월 10일 만료를 앞두고 6개월 연장을 확인했다고 전했다. 블룸버그는 신흥국 증시와 통화가 올랐고 희토류 관련주는 내렸다고 전했다.",
+   "why": "관세 분쟁을 정리할 시간이 6개월 늘면서 공급 차질 우려가 한풀 꺾였다. 블룸버그는 화물주들에게는 불확실성이 이어진다고 짚었다. 가격으로는 위안/달러 6.6693(6.7052), 구리 5.5135(5.4110), 달러 지수 106.06(106.37)이다.",
+   "nums": [
+    "위안/달러",
+    "구리",
+    "달러 지수",
+    "원/달러"
+   ],
+   "src": [
+    {
+     "name": "알자지라(휴전 6개월 연장, 7월 10일까지)",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss"
+    },
+    {
+     "name": "SCMP(중국 상무부, 연장 확인)",
+     "url": "https://www.scmp.com/economy/article/3379213/china-confirms-6-month-us-trade-truce-extension-despite-tensions-over-chip-bill"
+    },
+    {
+     "name": "닛케이 아시아(7월 10일까지 연장)",
+     "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-and-china-extend-trade-truce-by-6-months-to-july-10"
+    },
+    {
+     "name": "블룸버그(신흥국 증시·통화 상승)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended"
+    }
+   ]
+  },
+  {
+   "kicker": "수출통제 · 반도체",
+   "path": [
+    "칩 수출통제법",
+    "중국 보복",
+    "장비 공급"
+   ],
+   "title": "트럼프 \"칩 수출통제법에 서명\"…중국 \"단호 대응\"",
+   "body": "연합뉴스는 트럼프 대통령이 24일 의회를 만장일치로 통과한 대중국 반도체 수출통제법안에 거부권을 쓰지 않고 서명하겠다고 말했다고 전했다. 주미 중국대사관은 법안에 반대하며 단호한 대응을 예고하는 성명을 냈다. 블룸버그는 ASML이 중국에 대한 칩 장비 수출 제한이 세계 반도체 부족을 키울 수 있다고 경고했고 EU가 예외를 요구하겠다고 밝혔다고 전했다.",
+   "why": "휴전은 연장됐지만 칩 통제법이 새 마찰의 불씨로 남았다. 블룸버그는 중국이 휴전은 늘리되 칩 통제에 대한 강한 경고를 거두지 않아 다시 대치할 위험이 남았다고 짚었다. 가격으로는 나스닥 25,187.15(25,028.96), 코스피 5,246.43(5,223.44)이다.",
+   "nums": [
+    "나스닥",
+    "코스피",
+    "위안/달러",
+    "구리"
+   ],
+   "src": [
+    {
+     "name": "연합뉴스(트럼프 \"칩 수출통제법안에 서명\")",
+     "url": "https://www.yna.co.kr/view/AKR20261225003600071"
+    },
+    {
+     "name": "연합뉴스(중국대사관 \"단호 대응\")",
+     "url": "https://www.yna.co.kr/view/AKR20261225006900071"
+    },
+    {
+     "name": "블룸버그(칩 통제, ASML 부족 경고)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk"
+    },
+    {
+     "name": "블룸버그(중국, 휴전 연장·칩 통제 경고)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-24/china-threatens-to-retaliate-against-us-over-latest-tech-curbs"
+    },
+    {
+     "name": "CNBC(ASML, 미 AI 칩 법안 반대 로비)",
+     "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+    }
+   ]
+  },
+  {
+   "kicker": "증시 · 금리 · 신용",
+   "path": [
+    "산타 랠리 기대",
+    "장기금리",
+    "신용 스프레드"
+   ],
+   "title": "뉴욕증시 3대 지수 올라…S&P 500 7,430.93 마감",
+   "body": "연합뉴스는 24일 뉴욕증시가 '산타 랠리' 기대감 속에 일제히 올라 마감했다고 전했다. 블룸버그는 S&P 500이 9월 초 이후 처음으로 두 주 연속 오를 흐름이라고 전했다. WSJ는 전날 예상보다 센 물가 지표를 소화하는 가운데 금리가 높게 유지됐다고 전했다. 마켓워치는 모기지 금리가 수개월째 7%를 웃돈다고 전했다.",
+   "why": "주가는 올랐지만 미국 10년 금리는 5.03%, 30년은 5.43%로 높다. 블룸버그는 침체 수준으로 벌어진 초고위험 회사채 스프레드를 \"잘못된 경보\"로 보는 분석가들이 있다고 전했다. 가격으로는 하이일드 스프레드 3.55%(12월 23일 기준), 투자등급 0.96%(12월 23일 기준), 30년 모기지 7.21%다.",
+   "nums": [
+    "S&P 500",
+    "다우",
+    "VIX",
+    "미국 10년",
+    "미국 30년",
+    "하이일드 스프레드",
+    "30년 모기지"
+   ],
+   "src": [
+    {
+     "name": "연합뉴스(뉴욕증시 상승 마감, 산타 랠리 기대)",
+     "url": "https://www.yna.co.kr/view/AKR20261225004151072"
+    },
+    {
+     "name": "블룸버그(S&P 500 두 주 연속 상승 흐름)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-brief-12-24-2026-video"
+    },
+    {
+     "name": "WSJ(무역휴전, 랠리 연장·금리 높게 유지)",
+     "url": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main"
+    },
+    {
+     "name": "블룸버그(초고위험 채권 스프레드 \"잘못된 경보\")",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-24/deep-junk-bond-spreads-at-recession-levels-seen-as-a-false-alarm"
+    },
+    {
+     "name": "마켓워치(모기지 금리 7% 웃돌아)",
+     "url": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories"
+    }
+   ]
+  }
+ ],
+ "geo": {
+  "lead": "트럼프의 이란 신중론에 유가가 엇갈렸고, 호르무즈 유조선 피해 보도와 미국 경유값 하락이 겹쳤다.",
+  "nums": [
+   "브렌트유",
+   "WTI 유가",
+   "천연가스",
+   "금",
+   "달러 지수"
+  ],
+  "items": [
+   {
+    "title": "트럼프 \"이란 즉각 공격 가능성 배제\"…WTI 0.4%↓",
+    "body": "연합뉴스는 24일 국제유가가 이란에 대한 즉각적인 군사행동 가능성을 배제한 트럼프 대통령 발언 속에 엇갈렸고 WTI가 0.4% 내렸다고 전했다. WTI는 80.93달러(81.29), 브렌트유는 90.80달러(90.65)다.",
+    "tag": "유가·중동",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261225006100072"
+   },
+   {
+    "title": "美 봉쇄 반년…이란 원유수출 사실상 '제로'",
+    "body": "조선비즈는 NYT를 인용해 2025년 하루 평균 170만 배럴로 추정되던 이란의 원유 수출이 미국 해상봉쇄 장기화로 거의 중단됐다고 전했다. 석유제품 수출액도 월 최대 3억 달러로 전쟁 이전 약 40억 달러에 크게 못 미친다.",
+    "tag": "유가·제재",
+    "by": "조선비즈(NYT 인용)",
+    "url": "https://biz.chosun.com/international/international_general/2026/12/24/S5TBRRHLUJELJDJ3OOTRHD3CCA/"
+   },
+   {
+    "title": "이란 군 \"호르무즈서 유조선 3척 기뢰 접촉\"",
+    "body": "알자지라는 이란 군 관계자들이 목요일 호르무즈 해협에서 적어도 유조선 3척이 기뢰에 부딪혔다고 말했다고 전했다. 같은 보도는 오만 앞바다에서 유조선이 피해를 입어 인도인 선원 2명이 실종됐다고 전했다. 한 매체 보도다.",
+    "tag": "해운·유조선",
+    "by": "알자지라",
+    "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss"
+   },
+   {
+    "title": "미국 경유 소매가, 7월 이후 처음 갤런당 5달러 밑",
+    "body": "연합뉴스는 미국 경유 소매 평균가격이 7월 이후 처음으로 갤런당 5달러 아래로 내려왔다고 전했다. 블룸버그는 미국 생산 증가와 따뜻한 날씨가 가격을 끌어내렸다며 물가 부담을 덜어 준다고 전했다.",
+    "tag": "유가·물가",
+    "by": "연합뉴스·블룸버그",
+    "url": "https://www.yna.co.kr/view/AKR20261225001500072"
+   },
+   {
+    "title": "美, 쿠바 민간 기업에 첫 제재",
+    "body": "블룸버그는 미국이 민간 소유 쿠바 기업을 처음으로 제재했다고 전했다. 신생 기업인들이 미국의 최대 압박 정책에 끌려 들어갈까 걱정한다고 전했다.",
+    "tag": "제재",
+    "by": "블룸버그",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-ramps-up-pressure-on-cuba-with-first-sanctions-on-private-business"
+   },
+   {
+    "title": "성탄 휴전, 우크라이나서 대체로 지켜져",
+    "body": "NYT는 트럼프 대통령이 중재한 세 차례 짧은 휴전 가운데 첫 휴전이 소규모 위반에도 숨 돌릴 틈을 줬지만 전쟁 전망 자체는 바꾸지 못했다고 전했다. EU 집행위는 유럽 정상들의 성명으로 휴전을 환영했다.",
+    "tag": "러시아·휴전",
+    "by": "NYT·EU 집행위",
+    "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
+   }
+  ]
+ },
+ "korea": {
+  "lead": "코스피는 이틀 연속 올라 5,246.43으로 마감했고, 기관이 1조 5천억 원 넘게 순매수했다.",
+  "nums": [
+   "코스피",
+   "코스닥",
+   "원/달러",
+   "엔/달러"
+  ],
+  "items": [
+   {
+    "title": "코스피 0.44% 올라 5,246.43…이틀 연속 상승",
+    "body": "연합뉴스는 미·중 무역휴전 6개월 연장에 투자자들이 안도하며 코스피가 성탄 연휴를 앞두고 올랐다고 전했다. 매일경제는 장 초반 5300선에 근접했다가 상승폭을 줄였고 코스닥은 내렸다고 전했다. 네이버 증권 집계로 코스피 시장에서 기관은 1조5,421억 원 순매수, 외국인은 3,987억 원 순매도, 개인은 1조1,889억 원 순매도였다. 코스닥은 737.23이다.",
+    "by": "연합뉴스·매일경제·네이버 증권 집계",
+    "url": "https://www.mk.co.kr/news/stock/12242371"
+   },
+   {
+    "title": "원/달러 1,330원대 중반으로 하락",
+    "body": "연합뉴스는 24일 원/달러 환율이 성탄 연휴를 앞두고 1,330원대 중반으로 내렸고 15시 30분 기준가는 3.5원 내린 1,335.4원이라고 전했다. 시세로는 1,333.10원(1,336.33)이다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261224121500002"
+   },
+   {
+    "title": "서울 아파트 매매수급, 수요·공급 동등 근접",
+    "body": "연합뉴스는 강남3구발 아파트값 약세가 이어지는 가운데 매매수급 지표도 서울 평균으로는 수요와 공급이 거의 같은 수준에 가까워졌다고 전했다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261224133300003"
+   },
+   {
+    "title": "한은, 1월 통안증권 최대 7.4조 발행",
+    "body": "연합뉴스는 한국은행이 다음 달 최대 7조4천억 원 규모의 통화안정증권을 발행할 계획이라고 24일 밝혔다고 전했다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261224148600002"
+   },
+   {
+    "title": "한은 노조, 본점 세종 이전 국정조사 요구",
+    "body": "조선비즈는 한국은행 노조가 24일 서울 본점에서 집회를 열고 지방 이전 추진 과정의 법률 검토와 경제적 타당성 분석, 의사결정 절차를 따지겠다며 국정조사를 요구했다고 전했다.",
+    "by": "조선비즈",
+    "url": "https://biz.chosun.com/policy/policy_sub/2026/12/24/AUCDJW5ZNVGIDEJBZA5GPCTCTY/"
+   },
+   {
+    "title": "올해 첫 수출 1조 달러…양극화는 역대 최악",
+    "body": "조선비즈는 올해 한국 수출이 처음으로 1조 달러를 넘었고 3분기 명목 GDP 성장률이 전년 동기 대비 29.7%로 47년 만에 가장 높았다고 전했다. 반도체가 성장을 이끌었지만 소득·주거·일자리 양극화 지표는 모두 역대 최악이었다고 짚었다.",
+    "by": "조선비즈",
+    "url": "https://biz.chosun.com/policy/policy_sub/2026/12/25/OYQJTGL435FALMFERGLPF2X3NU/"
+   }
+  ]
+ },
+ "decisions": [
+  {
+   "who": "백악관",
+   "title": "해외로 일자리를 돌리는 기업 대응 — 대통령 각서 서명",
+   "body": "상무·노동장관 등에게 사무직 일자리 해외 이전(오프쇼어링)을 막는 데 쓸 수 있는 대통령 권한을 찾으라고 지시했다.",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/"
+  },
+  {
+   "who": "백악관",
+   "title": "2026년 농업법(H.R. 11270) 12월 23일 서명",
+   "body": "농무부 사업과 SNAP·농가 지급·작물보험 등을 2031 회계연도까지 연장한다.",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/"
+  },
+  {
+   "who": "백악관",
+   "title": "SNAP 부정 방지 행정명령 서명",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/"
+  },
+  {
+   "who": "미 무역대표부(연방관보)",
+   "title": "미-호주 FTA 가격 기준 쇠고기 세이프가드 판단 고시",
+   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26229/determination-regarding-price-based-beef-safeguard-under-the-us-australia-free-trade-agreement"
+  },
+  {
+   "who": "유럽중앙은행",
+   "title": "슈나벨 집행이사, 프랑크푸르터 알게마이네 인터뷰",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+  },
+  {
+   "who": "일본은행",
+   "title": "우에다 총재, 게이단렌 연설 — AI와 일본 경제",
+   "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
+  },
+  {
+   "who": "일본은행",
+   "title": "11월 서비스 생산자물가지수 공표",
+   "url": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf"
+  },
+  {
+   "who": "미 재무부",
+   "title": "GENIUS Act 최종 규칙 — 주 단위 규제 체계 명확화, 과도기 면책 규정",
+   "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4377ee9"
+  }
+ ],
+ "watch": [
+  "미국 칩 수출통제법 서명 이후 중국의 대응",
+  "미·중 휴전 만료 시한(2027년 7월 10일)까지의 관세 협상",
+  "미국 10년 금리 5% 안팎의 향방",
+  "호르무즈 해협 유조선 피해와 브렌트유",
+  "이란 봉쇄와 쿠바 압박을 둘러싼 미국 결정",
+  "한은 본점 세종 이전을 둘러싼 논란"
+ ]
+}
