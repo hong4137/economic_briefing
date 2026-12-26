@@ -1,0 +1,367 @@
+{
+ "made_at": "2026-12-20T17:25+09:00",
+ "events": [
+  {
+   "name": "미국–이란 전쟁과 해협 이중 봉쇄 — 유조선 공격 최다",
+   "started": "2026-02",
+   "last_fact": "12월 14일(월) 이란 최고국가안보회의 사무총장 모흐센 레자이는 국영 TV에서 군이 미국 해상봉쇄를 깨라는 첫 명령을 받았다고 말했고, 미국이 이란의 7가지 조건을 서면으로 받아들여야 한다고 했다. 같은 날 트럼프는 분쟁을 끝내는 것이 우선이라고 말했다(https://www.iranintl.com/en/202612147071). 12월 16일 하루 동안 유조선 최소 8척이 공격받아 전쟁 뒤 하루 최다였고(로이터 인용, 8척 중 6척이 원유 운반선), 이라크 바스라 부근·푸자이라 앞바다·사우디 라스알카프지 동쪽 해상에서 피해가 났다. 오비탈 집계로 12월 13~16일 나흘간 14척이 맞았다. 영국 해사무역기구(UKMTO) 12월 18일 주간 개요는 해협 통행이 전쟁 전보다 약 80% 적고, 12월 16일까지 7일간 확인된 통과가 174척(나감 93, 들어옴 81)이라고 했다(https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/).",
+   "last_fact_date": "2026-12-18",
+   "source_url": "https://aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+   "next_date": "2027-01-01",
+   "next_what": "이란의 '이스라엘 기항 선박 호르무즈 통과 금지' 시행일(1월 1일, 지난주 장부). 정해진 협상 날짜는 없다. 새 미국 의회 개원 뒤 이란 전쟁 예산 문제 재논의 예정(지난주 장부).",
+   "unconfirmed": "공격 주체는 UKMTO가 밝히지 않았고, 이란 소행이라는 것은 로이터 해상안보 소식통과 오비탈 판단이다(이란은 답하지 않음). 이란 외무장관 아락치가 '메시지는 주고받지만 진지한 협상은 없다'고 했다는 것은 검색 요약으로만 보았다. 미 해군 부담 보도(NBC)는 원문을 열지 않았다."
+  },
+  {
+   "name": "유가 — 브렌트유 4개월 최저 뒤 반등, 90달러",
+   "started": "2026-03",
+   "last_fact": "브렌트유는 12월 18일 배럴당 90.02달러(하루 +0.40%), 한 달 -2.13%, 1년 +48.87%(CFD 기준). 12월 17일 반등 이틀 전 83달러대로 4개월 최저였다. 페이지의 12월 18일 기사는 중동 유조선 공격이 이어지며 주간 약 5% 상승을 앞두고 있다고 적었고, 국제에너지기구는 내년 공급 과잉을 전망한다고 적었다. 12월 11일 종가는 84.77달러였다(지난주 장부).",
+   "last_fact_date": "2026-12-18",
+   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+   "next_date": "",
+   "next_what": "OPEC+ 다음 회의 날짜는 확인하지 못했다. 생산 목표 결정 시한은 2027년 6월 6일(지난주 장부).",
+   "unconfirmed": "주간 상승률은 페이지 기사 문구('약 5%')뿐이고 공식 주간 종가는 확인하지 못했다. 같은 페이지 기사 하나는 12월 18일 90.5달러라고 적어 수치가 다르다. 가격은 CFD 기준이다."
+  },
+  {
+   "name": "미국 연준 — 12월 0.25%p 인상, 4.00~4.25%",
+   "started": "2026-09",
+   "last_fact": "12월 9일(미국) 연준은 정책금리를 0.25%p 올려 4.00~4.25%로 했다(12대 0). 11월 소비자물가 전년비 3.7%, 근원 2.9%; 11월 고용 -6천 명, 실업률 4.0%(모두 지난주 장부). 이번 주 새 결정은 없다. 연준 일정표(12월 9일 갱신)는 2027년 첫 회의를 1월 26~27일, 둘째를 3월 16~17일로 적고, 날짜는 직전 회의에서 확정될 때까지 잠정이라고 적었다. 12월 회의 의사록은 12월 30일 오후 2시(미 동부) 공개 예정.",
+   "last_fact_date": "2026-12-09",
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "next_date": "2026-12-23",
+   "next_what": "11월 PCE 물가·3분기 GDP 3차(12월 23일 22:30) → 의사록(12월 31일 04:00) → 12월 고용(1월 8일 22:30) → 12월 소비자물가(1월 13일 22:30) → 회의 결과(1월 28일 04:00) — 한국 시각.",
+   "unconfirmed": "점도표 중간값과 시장의 1월 인상 확률은 이번에도 원문으로 확인하지 못했다."
+  },
+  {
+   "name": "유럽·일본 중앙은행 — 같은 주 동시 인상",
+   "started": "2026-06",
+   "last_fact": "12월 17일 유럽중앙은행은 세 정책금리를 0.25%p 올렸다: 예금금리 2.75%, 기준(주요 재융자)금리 2.90%, 한계대출금리 3.15%, 12월 23일부터 적용. 11월 유로지역 물가 3.7%(10월 4.0%), 근원 2.4%; 직원 전망 물가 2026년 3.1%, 2027년 3.1%, 2028년 2.3%, 성장률 2026년 1.1%·2027년 1.4%. '특정 금리 경로를 미리 약속하지 않는다'고 했다. 12월 18일 일본은행은 정책금리를 1.25%에서 1.5%로 올렸다(7대 2, 1995년 이후 최고). 11월 근원 소비자물가 2.6%. 일본은행은 6월과 9월에도 올렸다(https://aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995).",
+   "last_fact_date": "2026-12-18",
+   "source_url": "https://ieu-monitoring.com/editorial/ecb-raises-key-interest-rates-by-25-basis-points-as-energy-shock-persists/1256958/",
+   "next_date": "2027-01-22",
+   "next_what": "일본은행 1월 21~22일 회의(22일 전망 보고서). 유럽중앙은행 다음 회의는 2월 3~4일(6주 밖).",
+   "unconfirmed": "유럽중앙은행 숫자는 결정문을 옮겨 실은 매체(ieu-monitoring)로 확인했다. 유럽중앙은행 원문 PDF는 열었으나 글자를 읽지 못했다. 일본은행 금리 적용일(12월 21일)은 검색 요약으로만 보았다."
+  },
+  {
+   "name": "한국 — 기준금리 3.25%, 물가지수 개편, 수출 역대 최대 행진",
+   "started": "2026-07",
+   "last_fact": "12월 18일 국가데이터처는 소비자물가지수 기준연도를 2020년에서 2025년으로 바꿨다(소프트웨어 구독료·클라우드·스마트워치 추가, 고사리·무상보육 유치원 납입금 제외). 새 기준으로 1~11월 누계 상승률 2.7%로 옛 지수와 같다. 12월·연간 물가는 31일 공표 예정. 12월 1~10일 수출 377억 달러(+83.4%), 반도체 181억 달러(+243.8%)(지난주 장부). 한국은행 기준금리 3.25%(11월 26일 인상, 지난주 장부).",
+   "last_fact_date": "2026-12-18",
+   "source_url": "https://news.mtn.co.kr/article/2026121811135886667",
+   "next_date": "2026-12-31",
+   "next_what": "12월·연간 소비자물가(12월 31일) → 12월 수출입동향(1월 1일 전후, 관례) → 한국은행 1월 14일 회의.",
+   "unconfirmed": "12월 1~20일 수출은 아직 발표 전이다(관세청 21일 전후 관례). 문화일보의 '378억 7,200만 달러' 기사는 어느 해 수치인지 확인하지 못해 쓰지 않았다."
+  },
+  {
+   "name": "미·중 무역 휴전과 301조 관세 제안",
+   "started": "2026-02",
+   "last_fact": "12월 15일 트럼프와 시진핑은 플로리다 트럼프 내셔널 도럴에서 약 2시간 반 만찬 회담을 했다(올해 네 번째). 어느 쪽도 1월 10일 만료되는 무역 휴전의 연장을 발표하지 않았다. 신화통신은 두 나라가 반도체에서 협력하기로 했다고 전했고, 중국 외교부는 트럼프가 '더 많은 칩을 중국에 수출할 의향'을 밝혔다고 했다(https://keyt.com/news/national-world/cnn-world/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijings-foreign-ministry-says/). 백악관 회담 요약은 그때까지 나오지 않았다. 미 무역대표부의 한국 등 14개 경제권 301조 관세 제안(한국 최대 15%)은 의견 마감 1월 5일, 공청회 1월 25일(지난주 장부).",
+   "last_fact_date": "2026-12-16",
+   "source_url": "https://nationthailand.com/business/trade/40074708",
+   "next_date": "2027-01-05",
+   "next_what": "301조 의견 마감(1월 5일) → 휴전 만료(1월 10일) → 301조 공청회(1월 25일, 미국 시각).",
+   "unconfirmed": "트럼프가 로이터 인터뷰에서 '발표가 곧 나올 것'이라고 했다는 것은 검색 요약으로만 보았다. 휴전 연장 기간·조건은 발표되지 않았다."
+  },
+  {
+   "name": "AI 투자 — 오라클·마이크론 실적, 엔비디아 조사",
+   "started": "2026-11",
+   "last_fact": "오라클(12월 14일): 2분기 매출 221억 달러(+38%), 클라우드 인프라 100억 달러(+146%), 잔여 계약(RPO) 6,380억 달러, 영업현금흐름 64억 달러, 잉여현금흐름 -244억 달러, 회계연도 설비투자 전망 900억~950억 달러 유지(https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion). 마이크론(12월 17일): 1분기 매출 636억 1천만 달러(전년 136억 4천만), 조정 주당이익 39.93달러, 2분기 매출 전망 680억±15억 달러·총이익률 약 87%, 자사주 매입 한도 360억 달러 증액. 엔비디아는 12월 9일 분기보고서에서 증권거래위원회·법무부·상무부 조사를 밝혔다(지난주 장부).",
+   "last_fact_date": "2026-12-17",
+   "source_url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/",
+   "next_date": "2027-01-28",
+   "next_what": "마이크로소프트·메타 4분기 실적(작년 1월 28일 발표 기준 추정, 회사 날짜 미발표).",
+   "unconfirmed": "마이크론 발표 뒤 시간외 주가 하락은 검색 요약으로만 보았다. 엔비디아·메가스피드 조사의 12월 새 소식은 원문(cryptobriefing)이 403으로 막혀 확인하지 못했다. 엔스케일의 공사 재개 소식은 찾지 못했다. 12월 18일 미국 지수 종가는 확인하지 못했다."
+  },
+  {
+   "name": "한국 증시 — 외국인 11거래일 연속 순매도",
+   "started": "2026-11",
+   "last_fact": "12월 18일 코스피 5,150.48(-0.06%), 코스닥 746.92(+0.47%). 코스피에서 외국인 6,104억 원 순매도(11거래일 연속), 기관 5,896억 원 순매수, 개인 817억 원 순매도. 원·달러 1,338.1원(-6.7원). 12월 16일 코스피는 4,883.31(-2.53%)로 출발해 5,039.69(+0.59%)로 마쳤고 외국인은 8,713억 원 순매도, 원·달러 1,350원(https://koreatimes.co.kr/economy/20261216/kospi-narrowly-holds-5000-as-foreign-investors-extend-selling-streak). 12월 11일에는 -5.36%였다(지난주 장부). 거래소는 12월 30일이 올해 마지막 거래일, 31일 휴장, 2027년 1월 4일 10시 개장이라고 정했다.",
+   "last_fact_date": "2026-12-18",
+   "source_url": "https://news.mtn.co.kr/article/2026121816012076604",
+   "next_date": "2026-12-29",
+   "next_what": "12월 결산법인 배당락(12월 29일, 28일까지 사야 배당) → 마지막 거래일 12월 30일 → 1월 4일 10시 개장.",
+   "unconfirmed": "증권시장안정펀드 증액 규모는 12월 1일 뒤 새 발표를 찾지 못했다. 12월 15일 종가 5,010.04와 외국인 순매도 규모는 매체마다 달라(2.8조 원 등) 쓰지 않았다."
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-21",
+   "time": "",
+   "region": "KR",
+   "title": "12월 1~20일 수출입 현황 (관세청, 날짜 추정)",
+   "importance": 3,
+   "confirmed": false,
+   "source_url": "",
+   "previous": "12월 1~10일 수출 377억 달러, +83.4%"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "",
+   "region": "EU",
+   "title": "유럽중앙은행 인상 금리 적용 시작 (예금 2.75%)",
+   "importance": 1,
+   "confirmed": true,
+   "source_url": "https://ieu-monitoring.com/editorial/ecb-raises-key-interest-rates-by-25-basis-points-as-energy-shock-persists/1256958/"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "22:30",
+   "region": "US",
+   "title": "3분기 국내총생산 3차 추정",
+   "importance": 3,
+   "confirmed": true,
+   "source_url": "https://www.bea.gov/news/schedule",
+   "previous": "2차 추정 연율 4.3% (지난 장부)"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "22:30",
+   "region": "US",
+   "title": "11월 개인소득·지출(PCE 물가)",
+   "importance": 4,
+   "confirmed": true,
+   "source_url": "https://www.bea.gov/news/schedule",
+   "previous": "10월 PCE 전년비 3.8%, 근원 3.3% (지난 장부)"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "",
+   "region": "US",
+   "title": "미국 증시 휴장 (크리스마스)",
+   "importance": 2,
+   "confirmed": true,
+   "source_url": "https://www.nyse.com/markets/hours-calendars"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "03:00",
+   "region": "US",
+   "title": "미국 증시 조기 폐장 (미국 24일 오후 1시)",
+   "importance": 1,
+   "confirmed": true,
+   "source_url": "https://www.nyse.com/markets/hours-calendars"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "",
+   "region": "KR",
+   "title": "12월 결산법인 배당 받을 마지막 매수일",
+   "importance": 2,
+   "confirmed": true,
+   "source_url": "https://news.bizwatch.co.kr/article/market/2026/12/17/0004"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "08:50",
+   "region": "JP",
+   "title": "일본은행 12월 회의 '주요 의견' 공개",
+   "importance": 1,
+   "confirmed": true,
+   "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "",
+   "region": "KR",
+   "title": "12월 결산법인 배당락일",
+   "importance": 2,
+   "confirmed": true,
+   "source_url": "https://news.bizwatch.co.kr/article/market/2026/12/17/0004"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "",
+   "region": "KR",
+   "title": "한국 증시 올해 마지막 거래일",
+   "importance": 2,
+   "confirmed": true,
+   "source_url": "https://news.bizwatch.co.kr/article/market/2026/12/17/0004"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "",
+   "region": "KR",
+   "title": "한국 증시 연말 휴장",
+   "importance": 2,
+   "confirmed": true,
+   "source_url": "https://news.bizwatch.co.kr/article/market/2026/12/17/0004"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "",
+   "region": "KR",
+   "title": "12월·연간 소비자물가 (2025년 기준 새 지수)",
+   "importance": 4,
+   "confirmed": true,
+   "source_url": "https://news.mtn.co.kr/article/2026121811135886667",
+   "previous": "11월 전년비 2.7%"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "04:00",
+   "region": "US",
+   "title": "연준 12월 회의 의사록 공개 (미국 30일 오후 2시)",
+   "importance": 3,
+   "confirmed": true,
+   "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "",
+   "region": "US",
+   "title": "미국 증시 휴장 (새해)",
+   "importance": 1,
+   "confirmed": true,
+   "source_url": "https://www.nyse.com/markets/hours-calendars"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "",
+   "region": "KR",
+   "title": "12월 수출입동향 (매월 1일 관례, 날짜 추정)",
+   "importance": 3,
+   "confirmed": false,
+   "source_url": "",
+   "previous": "11월 수출 1,216억 4천만 달러, +100.2%"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "",
+   "region": "ME",
+   "title": "이란, 이스라엘 기항 선박의 호르무즈 통과 금지 시행 (최대 24개월)",
+   "importance": 3,
+   "confirmed": true,
+   "source_url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+  },
+  {
+   "date": "2027-01-04",
+   "time": "",
+   "region": "US",
+   "title": "새 미국 의회 개원 (지난 장부)",
+   "importance": 2,
+   "confirmed": true,
+   "source_url": "https://newslantern.com/news/26647/2026-12-04/congress-has-one-week-left-to-avert-a-fourth-government-shutdown-with"
+  },
+  {
+   "date": "2027-01-04",
+   "time": "10:00",
+   "region": "KR",
+   "title": "한국 증시 새해 개장 (1시간 늦게, 프리마켓 없음)",
+   "importance": 2,
+   "confirmed": true,
+   "source_url": "https://news.bizwatch.co.kr/article/market/2026/12/17/0004"
+  },
+  {
+   "date": "2027-01-05",
+   "time": "",
+   "region": "US",
+   "title": "301조 관세 서면 의견·공청회 출석 신청 마감 (미국 시각)",
+   "importance": 3,
+   "confirmed": true,
+   "source_url": "https://www.hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301"
+  },
+  {
+   "date": "2027-01-07",
+   "time": "22:30",
+   "region": "US",
+   "title": "11월 무역수지",
+   "importance": 2,
+   "confirmed": true,
+   "source_url": "https://www.bea.gov/news/schedule/next-year"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "22:30",
+   "region": "US",
+   "title": "12월 고용 보고서",
+   "importance": 5,
+   "confirmed": true,
+   "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "previous": "11월 일자리 -6천 명, 실업률 4.0%"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "",
+   "region": "US",
+   "title": "미·중 무역 휴전 만료일 (12월 15일 회담에서 연장 발표 없음)",
+   "importance": 4,
+   "confirmed": true,
+   "source_url": "https://nationthailand.com/business/trade/40074708"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "22:30",
+   "region": "US",
+   "title": "12월 소비자물가(CPI)",
+   "importance": 5,
+   "confirmed": true,
+   "source_url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "previous": "11월 전년비 3.7%, 근원 2.9%"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "",
+   "region": "KR",
+   "title": "한국은행 통화정책방향 결정회의 (2027년 첫 회의)",
+   "importance": 5,
+   "confirmed": true,
+   "source_url": "https://biz.sbs.co.kr/amp/article/20000343023",
+   "previous": "3.25%"
+  },
+  {
+   "date": "2027-01-22",
+   "time": "",
+   "region": "JP",
+   "title": "일본은행 금융정책결정회의 결과·전망 보고서 (1월 21~22일)",
+   "importance": 4,
+   "confirmed": true,
+   "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+   "previous": "1.5% (12월 18일 인상)"
+  },
+  {
+   "date": "2027-01-25",
+   "time": "",
+   "region": "US",
+   "title": "301조 관세 공청회 (미 동부 오전 10시)",
+   "importance": 3,
+   "confirmed": true,
+   "source_url": "https://www.hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "",
+   "region": "US",
+   "title": "코닝 4분기 실적 (작년 1월 마지막 주 기준 추정, 미발표)",
+   "importance": 2,
+   "confirmed": false,
+   "source_url": ""
+  },
+  {
+   "date": "2027-01-27",
+   "time": "08:50",
+   "region": "JP",
+   "title": "일본은행 12월 회의 의사록",
+   "importance": 1,
+   "confirmed": true,
+   "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  },
+  {
+   "date": "2027-01-28",
+   "time": "",
+   "region": "US",
+   "title": "마이크로소프트·메타 4분기 실적 (작년 1월 28일 기준 추정, 미발표)",
+   "importance": 4,
+   "confirmed": false,
+   "source_url": ""
+  },
+  {
+   "date": "2027-01-28",
+   "time": "04:00",
+   "region": "US",
+   "title": "연준 회의 결과 발표 (1월 26~27일, 일정표상 잠정)",
+   "importance": 5,
+   "confirmed": true,
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "previous": "4.00~4.25%"
+  }
+ ]
+}
