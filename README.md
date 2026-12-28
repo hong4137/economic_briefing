@@ -12,3 +12,7 @@
 - 결과: `data` 가지 — https://raw.githubusercontent.com/hong4137/economic_briefing/data/raw.json
 - 실행: 밖에서 정시에 `workflow_dispatch` 로 깨운다. GitHub 의 예약 실행은 안전망이다.
 - `probe/` — 수집 위치를 정할 때 쓴 접속 시험.
+
+## 화면 디자인
+
+SharkTalk 디자인 꾸러미 st-v1.1 (`docs/st-v1.css`, 아이콘, `docs/site.webmanifest`). 꾸러미 파일은 고치지 않는다. `template.html` 을 고친 뒤 지난 판에도 입히려면 `python tools/restyle_docs.py`.
