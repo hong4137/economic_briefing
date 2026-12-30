@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-31",
+ "date_label": "2026년 12월 31일 목요일",
+ "basis": "미국장 12월 30일(수) 마감 기준 · 연준 의사록은 미국장 마감 뒤 공개 · 금리·신용 일부는 12월 29일 값 · 수집 자료 12월 31일 06시 기준",
+ "stamp": {
+  "day": "12.31",
+  "sub": "木 · 아침판"
+ },
+ "verdict": "연준 위원 전원 12월 인상 찬성…유가는 美 재고에 하락",
+ "verdict_sub": "연준 의사록은 위원 전원이 12월 금리 인상을 지지했고 거의 모두 추가 인상이 적절하다고 봤다고 밝혔다. 미국 원유 재고가 500만 배럴 늘어 브렌트유는 86.98달러, WTI는 77.07달러로 내렸고 천연가스는 2.762달러로 내렸다. 나스닥은 24,729.82로 내렸고, 코스피는 올해 마지막 거래일에 5,177.80으로 1.16% 내려 마감했다.",
+ "chain": [
+  "연준 12월 인상 전원 찬성",
+  "미국 10년 5.056% · 30년 5.471%",
+  "달러 지수 106.99 · 엔/달러 162.39",
+  "美 원유 재고 500만 배럴↑ · 브렌트 86.98",
+  "코스피 5,177.8 · 원/달러 1,335.36"
+ ],
+ "top": [
+  {
+   "kicker": "중앙은행 · 연준",
+   "path": [
+    "연준 의사록",
+    "추가 인상 공감",
+    "국채금리·달러"
+   ],
+   "title": "연준 의사록 \"위원 전원 12월 금리 인상 찬성\"",
+   "body": "연준이 공개한 12월 8~9일 FOMC 의사록에 대해 블룸버그는 모든 위원이 12월 금리 인상을 지지했고, 거의 모든 참가자가 기본 전망에서 추가 인상이 적절할 것이라고 판단했다고 전했다. 연합뉴스는 추가 금리 인상에 대한 공감대가 있었고 '빅스텝' 언급도 나왔다고 전했다. 블룸버그는 에릭 로젠그렌 전 보스턴 연은 총재가 2027년에 연준이 세 번 올릴 가능성이 두 번보다 크다고 말했다고 전했다.",
+   "why": "의사록이 추가 인상 쪽으로 기울어 있다는 점은 단기 금리와 달러에 닿는 경로다. 가격으로는 미국 2년 4.85%(4.85%), 10년 5.056%(5.064%), 30년 5.471%(5.46%), 달러 지수 106.99(106.81)이다. 마켓워치는 10년물이 2001년 이후 처음으로 5% 위에서 한 해를 마칠 전망이라고 전했다.",
+   "nums": [
+    "미국 2년",
+    "미국 10년",
+    "미국 30년",
+    "달러 지수"
+   ],
+   "src": [
+    {
+     "name": "연준(FOMC 12월 8~9일 회의 의사록)",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+    },
+    {
+     "name": "블룸버그(연준 의사록, 위원 전원 12월 인상 지지)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video"
+    },
+    {
+     "name": "연합뉴스(12월 FOMC서 추가 금리인상 공감대)",
+     "url": "https://www.yna.co.kr/view/AKR20261231007100072"
+    },
+    {
+     "name": "마켓워치(10년물 2001년 이후 처음 5% 위 마감 전망)",
+     "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "kicker": "에너지 · 원유",
+   "path": [
+    "美 원유 재고",
+    "중동 긴장",
+    "국제유가"
+   ],
+   "title": "美 원유 재고 500만 배럴 늘어…브렌트유 86.98달러로 하락",
+   "body": "WSJ는 EIA 집계로 미국 상업용 원유 재고가 500만 배럴 늘었고, 시장 조사에서는 90만 배럴 감소가 예상됐다고 전했다. 연합뉴스는 30일 국제유가가 중동 긴장에도 미국 재고 급증에 3% 안팎 급락했다고 전했다. 오일프라이스는 전날 API 추정치도 850만 배럴 증가였다고 전했다.",
+   "why": "재고가 예상과 반대로 늘면 공급 여유가 커졌다는 신호가 돼 유가에 닿는 경로다. 가격으로는 브렌트유 86.98달러(89.37), WTI 77.07달러(78.93), 천연가스 2.762달러(3.08)이다. 오일프라이스는 이란이 호르무즈 인근에서 유조선 두 척이 폭발했다고 밝혔다고 전했다.",
+   "nums": [
+    "브렌트유",
+    "WTI 유가",
+    "천연가스",
+    "금"
+   ],
+   "src": [
+    {
+     "name": "WSJ(미국 원유 재고, 주간 큰 폭 증가)",
+     "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-large-weekly-increase-d411da78?mod=rss_markets_main"
+    },
+    {
+     "name": "연합뉴스(국제유가, 중동긴장에도 美재고 급증에 3%안팎 급락)",
+     "url": "https://www.yna.co.kr/view/AKR20261231008000072"
+    },
+    {
+     "name": "오일프라이스(美 원유 재고 급증이 후티 공격 가려)",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html"
+    },
+    {
+     "name": "블룸버그(12월 30일 원유 시장 소식)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30"
+    }
+   ]
+  },
+  {
+   "kicker": "주식 · 한국",
+   "path": [
+    "올해 마지막 거래일",
+    "외국인 순매도",
+    "코스피 하락"
+   ],
+   "title": "올해 마지막 거래일 코스피 1.16% 내린 5,177.80 마감",
+   "body": "연합뉴스는 코스피가 30일 60.64포인트(1.16%) 내린 5,177.80으로 올해 거래를 마쳤고, 코스닥은 17.31포인트(2.27%) 오른 779.11에 마감했다고 전했다. 연합뉴스는 삼성전자와 SK하이닉스가 2%대 하락했다고 전했다. 네이버 증권 투자자별 매매동향(KRX 정규시장)으로 코스피에서 외국인은 2,408억 원 순매도, 기관은 9,307억 원 순매도, 개인은 1조 1,490억 원 순매수했다.",
+   "why": "대형 반도체주가 내리고 외국인이 판 날에 코스닥만 오른 모습이다. 가격으로는 코스피 5,177.80(5,238.44), 코스닥 779.11(761.80), 원/달러 1,335.36(1,337.14), 닛케이 225 61,060.46(60,755.81)이다. 블룸버그는 삼성전자가 AI 우려 속에 2000년 이후 최악의 분기를 향하고 있다고 전했다.",
+   "nums": [
+    "코스피",
+    "코스닥",
+    "원/달러",
+    "닛케이 225"
+   ],
+   "src": [
+    {
+     "name": "연합뉴스([속보] 코스피 5,177.8로 올해 거래 마감)",
+     "url": "https://www.yna.co.kr/view/AKR20261230132200008"
+    },
+    {
+     "name": "연합뉴스(삼전닉스 2%대 하락, 최고치 대비 크게 하락)",
+     "url": "https://www.yna.co.kr/view/AKR20261230148100008"
+    },
+    {
+     "name": "블룸버그(삼성전자, AI 우려 속 26년 만의 최악 분기)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts"
+    },
+    {
+     "name": "조선비즈(원·달러 환율 2.7원 오른 1333원, 외국인 코스피 순매도)",
+     "url": "https://biz.chosun.com/policy/policy_sub/2026/12/30/CKJ3HTZW2ZDVVI7EQLWRJJNPOE/"
+    }
+   ]
+  }
+ ],
+ "geo": {
+  "lead": "쿠바 공습 여파는 LNG 해상 경로에, 호르무즈 피격은 유가·해운에, 엔화 개입설은 환율에 닿았다.",
+  "nums": [
+   "브렌트유",
+   "WTI 유가",
+   "천연가스",
+   "엔/달러"
+  ],
+  "items": [
+   {
+    "title": "LNG선 2척, 쿠바 공습 뒤 플로리다 해협 우회",
+    "body": "오일프라이스는 케이플러 자료를 인용해 LNG 운반선 두 척이 플로리다 해협으로 가다 유카탄 해협 쪽으로 경로를 바꿨다고 전했다. 블룸버그는 플로리다 해협이 미국 LNG 수출의 주요 통로라고 전했다.",
+    "tag": "해운·천연가스",
+    "by": "오일프라이스·블룸버그",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html"
+   },
+   {
+    "title": "이란 혁명수비대 \"호르무즈 인근 유조선 폭발\"",
+    "body": "오일프라이스는 이란 혁명수비대 해군이 이란 허가 없이 호르무즈 경로를 쓴 유조선 두 척이 폭발했다고 밝혔다고 전했다. 연합뉴스는 혁명수비대가 유조선 3척이 기뢰에 부딪혀 폭발했다고 밝혔다고 전했다. 이란 측 발표만 전해진 내용이다.",
+    "tag": "해운·유가",
+    "by": "오일프라이스·연합뉴스",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html"
+   },
+   {
+    "title": "알루미늄 18개월 최저…공급 개선에 수요 의문",
+    "body": "블룸버그는 공급 전망이 계속 나아지는 가운데 AI 투자에 대한 의문이 다시 커져 산업용 금속 수요를 눌러 알루미늄이 18개월 최저로 내렸다고 전했다. 구리는 5.482달러(5.378)다.",
+    "tag": "원자재",
+    "by": "블룸버그",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/aluminum-slumps-to-18-month-low-on-glut-forecast-and-ai-jitters"
+   },
+   {
+    "title": "엔화 한때 0.4% 강세…日 개입설 번져",
+    "body": "블룸버그는 연말 한산한 거래에서 엔화가 달러 대비 한때 0.4%까지 강해져 일본 당국이 개입했다는 추측이 나왔다고 전했다. 엔/달러는 162.387(162.583)이다.",
+    "tag": "환율",
+    "by": "블룸버그",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/yen-s-sudden-spike-puts-traders-on-alert-for-intervention"
+   },
+   {
+    "title": "이란 \"한국, 청해부대 연장 결정 책임져야\"",
+    "body": "연합뉴스는 한국 국회가 청해부대 작전구역을 이란에 가까운 해역으로 넓히는 파견 연장 수정안을 가결하자 이란 정부가 '근시안적 결정'이라며 책임을 물었다고 전했다.",
+    "tag": "해운",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261230011751009"
+   },
+   {
+    "title": "달러, 2024년 이후 최고의 한 해로 마감",
+    "body": "블룸버그는 달러가 매파적 연준과 강한 성장 기대 속에 2024년 이후 최고의 한 해를 마무리하고 있다고 전했다. 달러 지수는 106.99(106.81)이다.",
+    "tag": "환율",
+    "by": "블룸버그",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains"
+   }
+  ]
+ },
+ "korea": {
+  "lead": "코스피는 마지막 거래일에 내렸고, 공정위는 네이버·두나무 결합을 막았으며, 11월 미분양은 늘고 인허가는 줄었다.",
+  "nums": [
+   "코스피",
+   "코스닥",
+   "원/달러",
+   "미국 10년"
+  ],
+  "items": [
+   {
+    "title": "공정위, 네이버·두나무 기업결합 금지",
+    "body": "조선비즈는 공정거래위원회가 두 회사의 기업결합을 금지하기로 했다고 전했다. 신고 13개월 만의 결정이며 공정위는 8개 시장에서 독과점이 심해질 수 있다고 판단했다. 연합뉴스는 두나무 주가가 장외시장에서 장중 30% 급락했다고 전했다.",
+    "by": "조선비즈·연합뉴스",
+    "url": "https://biz.chosun.com/policy/policy_sub/2026/12/30/TKBQ7FEGSVG73FP5U3VXXCSQ2A/"
+   },
+   {
+    "title": "국고채 금리 대체로 하락…3년물 연 3.511%",
+    "body": "연합뉴스는 30일 국고채 금리가 대체로 하락했다고 전했고, 종합 기사는 외국인 선물 매수의 영향이라고 전했다. 3년물은 장중 연 3.507%도 보였다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261230148551008"
+   },
+   {
+    "title": "원/달러 9거래일 연속 1,330원대 마감",
+    "body": "조선비즈는 원/달러 환율이 주간 거래를 1,333원으로 마쳐 직전 거래일보다 2.7원 올랐고, 18일 이후 9거래일 연속 1,330원대라고 전했다. 연말 달러 매도 물량이 줄었다고 조선비즈는 전했다. 가격 층 기준은 1,335.36(1,337.14)이다.",
+    "by": "조선비즈",
+    "url": "https://biz.chosun.com/policy/policy_sub/2026/12/30/CKJ3HTZW2ZDVVI7EQLWRJJNPOE/"
+   },
+   {
+    "title": "11월 미분양 6만8,901가구…인허가 80% 급감",
+    "body": "조선비즈는 국토교통부 11월 주택통계로 전국 미분양이 전월보다 1,489가구(2.2%) 늘었고, 지방이 5만2,335가구로 전체의 약 76%라고 전했다. 인허가는 1년 전의 5분의 1 수준으로 줄었다.",
+    "by": "조선비즈",
+    "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/31/M273NDZIZ5FXVLVKAY5JYK6JSU/"
+   },
+   {
+    "title": "동탄 집값 올해 31.6%↑…서울의 4.3배",
+    "body": "조선비즈는 KB부동산 자료로 올해 1월 대비 12월 동탄구 매매가격지수가 31.60% 올랐고 전세는 21.8% 올랐다고 전했다. 같은 기간 서울은 7.41%, 경기도는 5.98%다.",
+    "by": "조선비즈",
+    "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/30/SV7FE7TNNREBBFHUMRAIJ3HASI/"
+   },
+   {
+    "title": "정책 주택대출 연체액 3년 새 45% 급증",
+    "body": "조선비즈는 주택금융공사 자료를 국민의힘 박대출 의원실이 입수했다며, 서민 내 집 마련용 정책 주택담보대출의 연체액이 3년 새 45% 늘었다고 전했다.",
+    "by": "조선비즈",
+    "url": "https://biz.chosun.com/stock/stock_general/2026/12/30/GJSTSMBSHA4GENLCMVSTIOBRME/"
+   }
+  ]
+ },
+ "decisions": [
+  {
+   "who": "연준",
+   "title": "FOMC 12월 8~9일 회의 의사록 공개",
+   "body": "블룸버그는 위원 전원이 12월 금리 인상을 지지했다고 전했다.",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+  },
+  {
+   "who": "공정거래위원회",
+   "title": "네이버파이낸셜·두나무 기업결합 금지 결정",
+   "body": "공정거래법 9조와 14조에 따른 조치라고 조선비즈는 전했다.",
+   "url": "https://biz.chosun.com/policy/policy_sub/2026/12/30/TKBQ7FEGSVG73FP5U3VXXCSQ2A/"
+  },
+  {
+   "who": "미 상무부 산업안보국(BIS)",
+   "title": "배터리 수입 232조 안보 조사 의견 접수 마감 2027년 1월 15일로 연장",
+   "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26454/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of"
+  },
+  {
+   "who": "미 통화감독청(OCC)",
+   "title": "2026년 3분기 은행 트레이딩 수익 보고",
+   "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-120.html"
+  },
+  {
+   "who": "미 백악관",
+   "title": "'아메리카 방패' 국가들의 쿠바 관련 공동선언 공개",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/"
+  }
+ ],
+ "watch": [
+  "연준 의사록 이후 미국 10년 금리의 5% 안팎 흐름",
+  "미국 원유 재고 증가 이후 유가와 호르무즈 선박 피격",
+  "美 민주당의 쿠바 추가공격 금지 결의안 표결 추진(연합뉴스 보도: 내달 5일)",
+  "일본 당국의 환율 개입 여부",
+  "네이버·두나무 결합 금지 이후 후속 절차",
+  "새해 첫 증시 개장식(내달 4일)과 코스피 새해 첫 거래"
+ ]
+}
