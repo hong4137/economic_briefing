@@ -41,8 +41,9 @@ a{color:inherit}
 .up{color:var(--up)} .dn{color:var(--dn)} .fl{color:var(--fl)}
 
 /* 머리띠: 꾸러미 .st-head. 바로가기 띠가 위에 붙으므로 머리띠는 붙이지 않는다 */
-.st-head{position:relative;z-index:21}
-.st-head>.st-wrap{max-width:1120px;padding:0 24px}
+/* 기준 설명이 세 줄이 되는 날에는 머리띠가 따라 늘어난다 */
+.st-head{position:relative;z-index:21;height:auto}
+.st-head>.st-wrap{max-width:1120px;height:auto;min-height:calc(var(--st-head-h) - 1px);padding:8px 24px}
 a.st-service{text-decoration:none;flex:none} a.st-service b{font-weight:inherit;color:var(--st-text)}
 .tagline{font-size:11px;letter-spacing:2px;color:var(--st-text-muted);white-space:nowrap}
 .basis{font-size:12px;color:var(--st-text-muted);margin-left:auto;text-align:right;line-height:1.45}
