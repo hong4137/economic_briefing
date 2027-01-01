@@ -1,0 +1,232 @@
+{
+ "date": "2027-01-02",
+ "date_label": "2027년 1월 2일 토요일",
+ "basis": "미국 시세는 12월 31일(목) 마감 기준 · 새해 첫날(1월 1일) 소식 포함 · 한국 증시는 12월 30일 마감 값 · 수집 자료 1월 2일 06시 기준",
+ "stamp": {
+  "day": "01.02",
+  "sub": "土 · 아침판"
+ },
+ "verdict": "새해에도 이란 불안…美 10년 5.20%·달러 107.44",
+ "verdict_sub": "미국 시장에서 새로 나온 종가는 없다. 트럼프 대통령은 이란에 '임박한 것은 없다'고 말했지만 영국은 이란 주재 직원을 일시 철수했고 WTI는 80.87달러(76.36)로 올랐다. 미국은 캐나다산 승용차·부품 관세를 올렸고, 미국 10년 국채금리는 5.20%, 달러 지수는 107.44에 머물렀다.",
+ "chain": [
+  "이란 재공격설 · 영국 직원 철수",
+  "WTI 80.87 · 브렌트 87.06",
+  "미국 10년 5.20% · 달러 107.44",
+  "캐나다 차·부품 관세 인상",
+  "S&P 500 7,265.61 · 나스닥 24,493.17"
+ ],
+ "top": [
+  {
+   "kicker": "에너지 · 지정학",
+   "path": [
+    "이란 재공격설",
+    "호르무즈·홍해",
+    "국제유가"
+   ],
+   "title": "트럼프 \"이란에 임박한 것 없다\"…WTI 80.87달러",
+   "body": "BBC와 FT는 트럼프 대통령이 이란에 대해 '임박한 것은 없다'고 말했다고 전했다. 새 공격을 검토한다는 보도가 나온 뒤였고, 이란이 '전투 준비가 됐다'고 한 데 대해 트럼프 대통령은 이란이 '말썽을 부린다'고 했다고 BBC는 전했다. 영국 외무부는 이란 주재 직원을 일시 철수했다고 밝혔다고 BBC와 연합뉴스가 전했다. NYT와 FT는 이란이 이집트·파키스탄·카타르·사우디·튀르키예 관리들을 테헤란에 불러 회의를 연다고 전했다.",
+   "why": "중동 군사 충돌 가능성은 원유 공급 경로를 거쳐 유가에 닿는다. 가격으로는 WTI 80.87달러(76.36), 브렌트유 87.06달러(87.03), 천연가스 2.689달러(2.748), 공포 지수(VIX) 17.69(16.82)이다. 새해 첫날은 미국 시장에 새 종가가 없어 위 값은 12월 31일 마감 기준이다.",
+   "nums": [
+    "WTI 유가",
+    "브렌트유",
+    "천연가스",
+    "공포 지수(VIX)"
+   ],
+   "src": [
+    {
+     "name": "BBC(트럼프 \"임박한 것 없다\")",
+     "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC(영국, 이란 주재 대사관 직원 일시 철수)",
+     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "연합뉴스(영국, 이란 공관서 외교관 일시 철수)",
+     "url": "https://www.yna.co.kr/view/AKR20270102003500085"
+    },
+    {
+     "name": "NYT(이란, 지역 강국 초청 회담 개최)",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html"
+    }
+   ]
+  },
+  {
+   "kicker": "무역 · 자동차",
+   "path": [
+    "캐나다산 차·부품 관세",
+    "북미 자동차 공급망",
+    "무역 갈등"
+   ],
+   "title": "美, 캐나다산 승용차·부품 관세 인상…카니 보복 저울질",
+   "body": "백악관은 캐나다가 보복 관세를 매겼다며 캐나다산 승용차와 핵심 자동차 부품 관세를 올리는 포고문에 서명했다고 팩트시트에 밝혔다. 블룸버그는 이 조치가 마크 카니 캐나다 총리에게 수십억 달러 규모의 문제라고 전했고, NYT는 카니 총리가 맞대응을 고민 중이라고 전했다. 연합뉴스는 트럼프 대통령이 미국에 자동차 공장을 새로 짓거나 늘리는 기업에 10% 우대관세를 준다고 전했다.",
+   "why": "자동차 관세는 북미 부품·완성차 교역과 기업 비용에 닿는 경로다. 가격으로는 S&P 500 7,265.61(7,331.44), 나스닥 24,493.17(24,729.82), 다우 49,520.78(49,962.51), 러셀 2000 2,621.44(2,645.18)이다. 인상 폭은 수집된 요약에 없어 옮기지 않는다.",
+   "nums": [
+    "S&P 500",
+    "나스닥",
+    "다우",
+    "러셀 2000"
+   ],
+   "src": [
+    {
+     "name": "백악관(캐나다산 승용차·부품 관세 인상 팩트시트)",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+    },
+    {
+     "name": "블룸버그(자동차 부품 관세, 카니에 수십억 달러 문제)",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney"
+    },
+    {
+     "name": "NYT(카니, 맞대응 저울질)",
+     "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
+    },
+    {
+     "name": "연합뉴스(자동차 공장 신·증설 기업에 10% 우대관세)",
+     "url": "https://www.yna.co.kr/view/AKR20270101067500009"
+    }
+   ]
+  },
+  {
+   "kicker": "채권 · 환율",
+   "path": [
+    "높은 장기금리",
+    "달러 강세",
+    "대출·주택 금리"
+   ],
+   "title": "美 10년 국채금리 5.20%로 해 마무리…달러 107.44",
+   "body": "새해 첫날은 미국 시장의 새 종가가 없어 12월 31일 값이 그대로 이어진다. 블룸버그는 라가르드 ECB 총재가 물가가 목표 2%에서 여전히 멀리 있는 채로 2027년을 맞는다고 전했다. 블룸버그는 월가가 꼽는 2027년 위험이 AI 혼란에서 부채 위기까지 걸쳐 있다고 전했고, 연합뉴스는 월가의 새해 비상 시나리오로 AI발 금융위기와 유가 30달러 붕괴를 전했다.",
+   "why": "장기 금리와 달러는 대출금리와 수입 가격에 닿는다. 가격으로는 미국 2년 4.83%(4.85%), 10년 5.20%(5.056%), 30년 5.581%(5.471%), 달러 지수 107.44(107.00), 10년 기대 인플레이션 2.2%(2.16%), 30년 모기지 7.25%(7.21%), 하이일드 스프레드 3.56(3.51)이다.",
+   "nums": [
+    "미국 2년",
+    "미국 10년",
+    "미국 30년",
+    "달러 지수"
+   ],
+   "src": [
+    {
+     "name": "블룸버그(라가르드, 물가 목표에서 먼 채 2027년 진입)",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/lagarde-2027-inflation-european-central-bank-ecb-goal"
+    },
+    {
+     "name": "블룸버그(월가의 2027년 위험)",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump"
+    },
+    {
+     "name": "연합뉴스(AI발 금융위기와 유가 30달러 붕괴?)",
+     "url": "https://www.yna.co.kr/view/AKR20270102001100072"
+    }
+   ]
+  }
+ ],
+ "geo": {
+  "lead": "이란 재공격설은 영국의 공관 철수와 역내 회담으로, 후티 공격은 리야드로, 중국은 자동차 보복 예고와 헝다 파산으로 번졌다.",
+  "nums": [
+   "WTI 유가",
+   "브렌트유",
+   "위안/달러",
+   "금"
+  ],
+  "items": [
+   {
+    "title": "이란, 5개국 초청 테헤란 회담 예고",
+    "body": "NYT와 FT는 이란 외무부가 이집트·파키스탄·카타르·사우디·튀르키예 관리와 테헤란에서 만난다고 전했다. 트럼프 대통령이 몇 달간 교착된 뒤 공격 재개를 검토하는 시점이라고 NYT는 전했다.",
+    "tag": "유가·해운",
+    "by": "NYT·FT",
+    "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html"
+   },
+   {
+    "title": "예멘 후티 공격, 리야드까지 닿았다",
+    "body": "NYT는 후티의 미사일·드론 공격으로 리야드에서 수십 명이 죽거나 다쳤다고 전했다. CNBC는 사우디 주도 연합이 홍해 남부에서 후티 기뢰 26개를 제거했다고 전했다.",
+    "tag": "해운·유가",
+    "by": "NYT·CNBC",
+    "url": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html"
+   },
+   {
+    "title": "中, 중국차 美판매 금지법에 보복 예고",
+    "body": "연합뉴스는 중국 정부가 트럼프 대통령의 중국산 자동차 판매 금지법 서명에 반발해 '적시에' 조치를 발표하겠다고 밝혔다고 전했다.",
+    "tag": "무역·자동차",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20270101043951083"
+   },
+   {
+    "title": "중국 법원, 헝다 본토 핵심 법인 파산 선고",
+    "body": "블룸버그와 FT는 중국 법원이 헝다그룹의 본토 핵심 부동산 법인에 파산을 선고했다고 전했다. FT는 헝다가 2021년 해외 채권에서 부도를 냈다고 전했다. 위안/달러는 6.654(6.705)다.",
+    "tag": "위안·부동산",
+    "by": "블룸버그·FT",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt"
+   }
+  ]
+ },
+ "korea": {
+  "lead": "지난해 수출이 1조1931억달러로 사상 최대를 기록했고, 새해 들어 전세대출 규제가 강화됐으며 5대 은행 정기예금은 12월에 28조원 넘게 빠졌다.",
+  "nums": [
+   "코스피",
+   "코스닥",
+   "원/달러",
+   "엔/달러"
+  ],
+  "items": [
+   {
+    "title": "작년 수출 1조1931억달러…사상 최대",
+    "body": "매일경제는 지난해 한국 수출액이 사상 처음 1조1900억달러를 넘었고 전년보다 68% 이상 늘었다고 전했다. 12월 수출도 월간 기준 역대 최대라고 전했다.",
+    "by": "매일경제",
+    "url": "https://www.mk.co.kr/news/economy/12247628"
+   },
+   {
+    "title": "오늘부터 1주택자 전세대출 규제 강화",
+    "body": "매일경제는 수도권·규제지역 아파트를 실거주하지 않는 1주택자의 신규 전세대출을 막고 만기 연장을 제한하며, 전세대출 보증비율을 10%포인트 줄인다고 전했다.",
+    "by": "매일경제",
+    "url": "https://www.mk.co.kr/news/economy/12247626"
+   },
+   {
+    "title": "5대 은행 정기예금 12월에 28조 이탈",
+    "body": "매일경제는 12월 5대 시중은행 정기예금이 28조원 넘게 빠졌다고 전했다. 결산을 앞둔 기업이 빼갔고 개인 자금은 금리가 오르자 들어왔다고 전했다.",
+    "by": "매일경제",
+    "url": "https://www.mk.co.kr/news/economy/12247625"
+   },
+   {
+    "title": "휘발윳값 33주째 하락…경유 1,800원 밑",
+    "body": "연합뉴스는 전국 주유소 휘발유 가격이 33주 연속 내려 L당 1천800원 선에 바짝 다가섰고, 경유는 10개월 만에 1천800원을 밑돌았다고 전했다.",
+    "by": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20270101064700003"
+   },
+   {
+    "title": "전기차 세제 혜택 최대 193만원 줄어든다",
+    "body": "매일경제는 올해부터 전기차 구매 세제 혜택이 지난해보다 최대 193만원 줄고 하이브리드차 혜택도 축소된다고 전했다. 연합뉴스는 테슬라가 새해 첫날 모델Y·모델3 가격을 최대 170만원 올렸다고 전했다.",
+    "by": "매일경제·연합뉴스",
+    "url": "https://www.mk.co.kr/news/economy/12247803"
+   }
+  ]
+ },
+ "decisions": [
+  {
+   "who": "미 백악관",
+   "title": "캐나다산 승용차·부품 관세 인상 포고문 서명",
+   "body": "팩트시트는 캐나다의 보복 관세에 대응하는 조치라고 밝혔다.",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/"
+  },
+  {
+   "who": "미 백악관",
+   "title": "자동차·부품 수입 조정 및 미국 내 투자 촉진 포고문",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/"
+  },
+  {
+   "who": "유럽연합 집행위",
+   "title": "EU-인도네시아 포괄적경제동반자협정 잠정 적용 시작",
+   "body": "1월 1일부터 투자보호협정과 함께 잠정 적용된다.",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2912"
+  },
+  {
+   "who": "미 백악관",
+   "title": "쿠바 정권 관련 단체·개인에 공산주의통제법 조사·집행 각서",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/"
+  }
+ ],
+ "watch": [
+  "이란 공격 재개 여부와 WTI·브렌트 흐름",
+  "이번 주 미국 새해 첫 거래일의 10년 금리(5%대)와 달러 지수",
+  "캐나다의 맞대응 여부와 중국의 자동차 보복 조치 내용",
+  "새해 첫 코스피 거래와 원/달러",
+  "전세대출 규제 뒤 은행 대출 문턱과 예금 흐름"
+ ]
+}
